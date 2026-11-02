@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2.0",
+  "role": "guo-teacher",
+  "version": "v3.0",
+  "angle": "three-quarter",
+  "canonicalOrientation": "face turns toward image right; larger near eye at image left",
+  "status": "user-approved-sc04-pair",
+  "approvalRecord": "../approval.json",
+  "author": "Victor使用Codex制作",
+  "characterMaster": "../../郭老师_角色母版_v1.0_日漫风格.png",
+  "characterMasterSha256": "690948c4f88c4b3358ee8323d2d1b3d20d510866c99554989ced15fc81848059",
+  "candidateProof": "not-distributed-provenance",
+  "candidateProofSha256": "8083059117258884059a02b2f06e1787b7f167ba82895e18296df3ba4ea18f3b",
+  "candidateProofStatus": "199-frame 1080x1920 30fps H264/AAC decoded; user approved v3.1 on 2026-10-21; full-film caption/micro-action scope not covered",
+  "angleReference": "not-distributed-provenance",
+  "method": "Independent ImageGen generation constrained by Guo master and SC04-A angle; no front-cel squeezing or mirroring",
+  "sourceControls": [
+    "source-controls/eyes-atlas.png",
+    "source-controls/eyes-alpha-edit.png",
+    "source-controls/eyes-perspective-edit.png",
+    "source-controls/mouth-atlas.png"
+  ],
+  "sceneEyeProof": "not-distributed-provenance",
+  "sceneMouthProof": "not-distributed-provenance",
+  "eyeRegistration": "not-distributed-provenance",
+  "mouthRegistration": "not-distributed-provenance",
+  "perspectiveCorrection": "ImageGen widened far eye after actual scene composite revealed excess foreshortening. Static comparison and v3.1 continuous proof accepted by user.",
+  "states": {
+    "eyes": {
+      "OPEN": "eyes/OPEN.png",
+      "HALF": "eyes/HALF.png",
+      "CLOSED": "eyes/CLOSED.png"
+    },
+    "mouth": {
+      "REST": "mouth/REST.png",
+      "MBP": "mouth/MBP.png",
+      "AH": "mouth/AH.png",
+      "EE": "mouth/EE.png",
+      "O": "mouth/O.png",
+      "U": "mouth/U.png"
+    }
+  },
+  "extractionRecords": [
+    "eyes/extraction.json",
+    "mouth/extraction.json"
+  ],
+  "releaseGate": "Check skin-free alpha, near/far eye perspective, all-state anatomy anchors, actual SC04-A composites and candidate/frozen-audio continuity proof; no C1 claim yet",
+  "mouthGeometry": {
+    "path": "mouth/geometry.json",
+    "sha256": "e0c64c69699e42f948f1064708e72aed4da8b066dc01805241f718d6915dd760",
+    "referenceState": "REST",
+    "sameTransformForAllStates": true,
+    "offsetsAlreadyBaked": true
+  },
+  "masterProportions": {
+    "path": "../../measurements/face-proportions.json",
+    "sha256": "2255f4c5e8b86090462139caa8ddd8cc9b3e27359115f0b4a7508af3d67c508c"
+  },
+  "eyeUsage": {
+    "referenceState": "OPEN",
+    "rule": "Pair-wide one matrix, unchanged for OPEN/HALF/CLOSED. Anatomical source/target references must be recorded in each shot, never inferred from lash/crease extrema or bbox center."
+  },
+  "usageRule": "rules/facial-library-usage.md"
+}

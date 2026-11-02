@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 2,
+  "status": "candidate-static-review",
+  "role": "chen-manager",
+  "view": "three-quarter",
+  "canvasPixels": [
+    512,
+    256
+  ],
+  "coordinateSystem": "x-right-y-down",
+  "sharedAnchorPixels": [
+    250.5,
+    131
+  ],
+  "fixedRigAnchor": [
+    250.5,
+    131
+  ],
+  "restState": "REST",
+  "restCornersPixels": [
+    [
+      204,
+      133
+    ],
+    [
+      297,
+      129
+    ]
+  ],
+  "restCornerDistancePixels": 93.086,
+  "anatomicalCornerAnnotation": "manual visual estimate of source lip corners, not alpha bbox",
+  "cornerUncertaintyPixels": 4,
+  "stateOffsetsBakedIntoCommonCanvas": true,
+  "singleRestTransformForAllStates": true,
+  "masterProportions": "../../../measurements/face-proportions.json",
+  "masterProportionsSha256": "df661179253a19fbe3db123b23a419fb2dbc11326741009970893b193815c9fb",
+  "motherMouthCornerWidthOriginalPixels": 39.0512,
+  "motherFaceWidthOriginalPixels": 98.0358,
+  "motherMouthToFaceWidth": 0.3983,
+  "states": {
+    "REST": {
+      "cornersPixels": [
+        [
+          204,
+          133
+        ],
+        [
+          297,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 93.086,
+      "mouthLeft": [
+        204,
+        133
+      ],
+      "mouthRight": [
+        297,
+        129
+      ],
+      "mouthCornerWidthPx": 93.086,
+      "apertureHeightPx": 0,
+      "widthRelativeToRest": 1.0,
+      "angleDegrees": -2.46,
+      "centerOpeningHeightPixels": 0,
+      "midpointPixels": [
+        250.5,
+        131.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        0.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        201,
+        117,
+        301,
+        138
+      ],
+      "file": "REST.png",
+      "sha256": "36959f0d5ae1a218261601e12a505d4a94bd45c0bdd02d9cfb8663d29f83bf58",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "36959f0d5ae1a218261601e12a505d4a94bd45c0bdd02d9cfb8663d29f83bf58",
+      "motherSource": "../../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "motherSourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "MBP": {
+      "cornersPixels": [
+        [
+          205,
+          133
+        ],
+        [
+          296,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 91.088,
+      "mouthLeft": [
+        205,
+        133
+      ],
+      "mouthRight": [
+        296,
+        129
+      ],
+      "mouthCornerWidthPx": 91.088,
+      "apertureHeightPx": 0,
+      "widthRelativeToRest": 0.9785,
+      "angleDegrees": -2.52,
+      "centerOpeningHeightPixels": 0,
+      "midpointPixels": [
+        250.5,
+        131.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        0.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        202,
+        119,
+        300,
+        138
+      ],
+      "file": "MBP.png",
+      "sha256": "5012526cc067fc0e8aa6bc0dc2308fc0b69eddec693a2f533f31371d89d6e7cb",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "5012526cc067fc0e8aa6bc0dc2308fc0b69eddec693a2f533f31371d89d6e7cb",
+      "motherSource": "../../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "motherSourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "AH": {
+      "cornersPixels": [
+        [
+          211,
+          133
+        ],
+        [
+          302,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 91.088,
+      "mouthLeft": [
+        211,
+        133
+      ],
+      "mouthRight": [
+        302,
+        129
+      ],
+      "mouthCornerWidthPx": 91.088,
+      "apertureHeightPx": 17,
+      "widthRelativeToRest": 0.9785,
+      "angleDegrees": -2.52,
+      "centerOpeningHeightPixels": 17,
+      "midpointPixels": [
+        256.5,
+        131.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        6.0,
+        0.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        210,
+        119,
+        302,
+        145
+      ],
+      "file": "AH.png",
+      "sha256": "8facfeae88645517d3d4f312ea6865d5667d595f929f387c65b8e6625ec033ab",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "8facfeae88645517d3d4f312ea6865d5667d595f929f387c65b8e6625ec033ab",
+      "motherSource": "../../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "motherSourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "method": "approved mother expression AH pixel extraction, 6-degree angle correction",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "EE": {
+      "cornersPixels": [
+        [
+          206,
+          132
+        ],
+        [
+          306,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 100.045,
+      "mouthLeft": [
+        206,
+        132
+      ],
+      "mouthRight": [
+        306,
+        129
+      ],
+      "mouthCornerWidthPx": 100.045,
+      "apertureHeightPx": 3,
+      "widthRelativeToRest": 1.0748,
+      "angleDegrees": -1.72,
+      "centerOpeningHeightPixels": 3,
+      "midpointPixels": [
+        256.0,
+        130.5
+      ],
+      "midpointOffsetFromRestPixels": [
+        5.5,
+        -0.5
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        206,
+        124,
+        306,
+        136
+      ],
+      "file": "EE.png",
+      "sha256": "874deba34a4c9b6503f1d6cbb00499a240ca1bc660beae06f453deb722e64099",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "874deba34a4c9b6503f1d6cbb00499a240ca1bc660beae06f453deb722e64099",
+      "motherSource": "../../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "motherSourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "method": "approved mother expression AH pixel extraction, mouth-only compression",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "O": {
+      "cornersPixels": [
+        [
+          239,
+          131
+        ],
+        [
+          270,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 31.064,
+      "mouthLeft": [
+        239,
+        131
+      ],
+      "mouthRight": [
+        270,
+        129
+      ],
+      "mouthCornerWidthPx": 31.064,
+      "apertureHeightPx": 14,
+      "widthRelativeToRest": 0.3337,
+      "angleDegrees": -3.69,
+      "centerOpeningHeightPixels": 14,
+      "midpointPixels": [
+        254.5,
+        130.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        4.0,
+        -1.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        238,
+        120,
+        271,
+        143
+      ],
+      "file": "O.png",
+      "sha256": "117ee1d3adeb8351f2f2e8950c841f7587dba55973c12b5608b14adb44833eae",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "117ee1d3adeb8351f2f2e8950c841f7587dba55973c12b5608b14adb44833eae",
+      "motherSource": "../../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "motherSourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "U": {
+      "cornersPixels": [
+        [
+          242,
+          131
+        ],
+        [
+          268,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 26.077,
+      "mouthLeft": [
+        242,
+        131
+      ],
+      "mouthRight": [
+        268,
+        129
+      ],
+      "mouthCornerWidthPx": 26.077,
+      "apertureHeightPx": 10,
+      "widthRelativeToRest": 0.2801,
+      "angleDegrees": -4.4,
+      "centerOpeningHeightPixels": 10,
+      "midpointPixels": [
+        255.0,
+        130.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        4.5,
+        -1.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        240,
+        123,
+        268,
+        141
+      ],
+      "file": "U.png",
+      "sha256": "74317a8b6a53b631eac0d550ab40fa7c9a26ff1002a1241ba795bf72e9c6b3e7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "74317a8b6a53b631eac0d550ab40fa7c9a26ff1002a1241ba795bf72e9c6b3e7",
+      "motherSource": "../../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "motherSourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "staticSceneTest": "candidate-visual-review"
+    }
+  }
+}

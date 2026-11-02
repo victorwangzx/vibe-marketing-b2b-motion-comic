@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "author": "Victor使用Codex制作",
+  "views": {
+    "front": {
+      "source": "../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCanvas": [
+        1135,
+        1386
+      ],
+      "landmarksOriginalPixels": {
+        "mouthLeft": [
+          223,
+          423
+        ],
+        "mouthRight": [
+          332,
+          404
+        ],
+        "eyeAxisLeft": [
+          210,
+          315
+        ],
+        "eyeAxisRight": [
+          314,
+          295
+        ],
+        "faceWidthXExtents": [
+          164,
+          407
+        ],
+        "noseBase": [
+          263,
+          385
+        ],
+        "chinTip": [
+          269,
+          513
+        ],
+        "crop": [
+          130,
+          250,
+          430,
+          530
+        ]
+      },
+      "faceWidthLeft": [
+        164.0,
+        435.3269230769231
+      ],
+      "faceWidthRight": [
+        407.0,
+        388.59615384615387
+      ],
+      "faceWidthSection": "Line through closed-mouth corner midpoint parallel to original master eye-center axis; visible skin/face-outline endpoints, excludes ears/hair/background",
+      "localHorizontal": [
+        0.9820064469806473,
+        -0.18884739365012448
+      ],
+      "localDown": [
+        0.18884739365012448,
+        0.9820064469806473
+      ],
+      "headRollDegrees": -10.8855,
+      "mouthAngleDegrees": -9.888,
+      "faceWidthPx": 247.4526,
+      "mouthCornerWidthPx": 110.6436,
+      "noseBaseToMouthPx": 30.7255,
+      "mouthToChinPx": 96.1044,
+      "noseBaseToChinPx": 126.8299,
+      "mouthLateralOffsetFromNosePx": 8.8569,
+      "ratios": {
+        "mouthToFaceWidth": 0.4471,
+        "mouthToChinOverFaceWidth": 0.3884,
+        "noseToMouthOverFaceWidth": 0.1242,
+        "mouthToChinOverNoseToChin": 0.7577
+      },
+      "annotationUncertaintyPx": 3,
+      "mouthToFaceWidthConservativeInterval": [
+        0.399152754126272,
+        0.49851535590286
+      ],
+      "measurementStatus": "model-visual-reviewed-approximate-original-raster",
+      "limitations": [
+        "View-specific 2D apparent geometry. Do not mix front/three-quarter or mirror a directional view.",
+        "Rounded coordinates/ratios do not imply subpixel measurement accuracy.",
+        "Ratio checks diagnose placement/scene mismatch; they do not prove identity or perfect fit."
+      ],
+      "annotationOverlay": "not-distributed-provenance",
+      "annotationOverlaySha256": "dfbeb1da981c12b9146df43b4a728b5943862e4221596311940d8eef0558b9d5"
+    },
+    "three-quarter": {
+      "source": "../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCanvas": [
+        1135,
+        1386
+      ],
+      "landmarksOriginalPixels": {
+        "mouthLeft": [
+          792,
+          278
+        ],
+        "mouthRight": [
+          831,
+          276
+        ],
+        "eyeAxisLeft": [
+          794,
+          231
+        ],
+        "eyeAxisRight": [
+          831,
+          230
+        ],
+        "faceWidthXExtents": [
+          746,
+          844
+        ],
+        "noseBase": [
+          819,
+          264
+        ],
+        "chinTip": [
+          809,
+          316
+        ],
+        "crop": [
+          727,
+          195,
+          856,
+          335
+        ]
+      },
+      "faceWidthLeft": [
+        746.0,
+        278.77027027027026
+      ],
+      "faceWidthRight": [
+        844.0,
+        276.1216216216216
+      ],
+      "faceWidthSection": "Line through closed-mouth corner midpoint parallel to original master eye-center axis; visible skin/face-outline endpoints, excludes ears/hair/background",
+      "localHorizontal": [
+        0.9996349698728535,
+        -0.02701716134791496
+      ],
+      "localDown": [
+        0.02701716134791496,
+        0.9996349698728535
+      ],
+      "headRollDegrees": -1.5482,
+      "mouthAngleDegrees": -2.9357,
+      "faceWidthPx": 98.0358,
+      "mouthCornerWidthPx": 39.0512,
+      "noseBaseToMouthPx": 12.7926,
+      "mouthToChinPx": 38.9182,
+      "noseBaseToChinPx": 51.7108,
+      "mouthLateralOffsetFromNosePx": -7.8485,
+      "ratios": {
+        "mouthToFaceWidth": 0.3983,
+        "mouthToChinOverFaceWidth": 0.397,
+        "noseToMouthOverFaceWidth": 0.1305,
+        "mouthToChinOverNoseToChin": 0.7526
+      },
+      "annotationUncertaintyPx": 2,
+      "mouthToFaceWidthConservativeInterval": [
+        0.3220517294643173,
+        0.48396427382708307
+      ],
+      "measurementStatus": "model-visual-reviewed-approximate-original-raster",
+      "limitations": [
+        "View-specific 2D apparent geometry. Do not mix front/three-quarter or mirror a directional view.",
+        "Rounded coordinates/ratios do not imply subpixel measurement accuracy.",
+        "Ratio checks diagnose placement/scene mismatch; they do not prove identity or perfect fit."
+      ],
+      "annotationOverlay": "not-distributed-provenance",
+      "annotationOverlaySha256": "eb7ad7d2c1d8abbbdb1e780ab5eebb13a119977f09b09f4477dd57b349f92260"
+    }
+  }
+}

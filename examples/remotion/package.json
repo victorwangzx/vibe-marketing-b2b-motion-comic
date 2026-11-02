@@ -1,0 +1,22 @@
+{
+  "name": "motion-comic-example",
+  "version": "3.9.0",
+  "private": true,
+  "description": "Workspace-level shared Remotion runtime for Codex video deliverables.",
+  "type": "module",
+  "scripts": {
+    "remotion": "remotion",
+    "version": "remotion --version"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.522",
+    "remotion": "4.0.522",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "typescript": "5.9.2"
+  }
+}

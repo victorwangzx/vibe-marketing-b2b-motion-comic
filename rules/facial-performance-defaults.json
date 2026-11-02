@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "scope": "restrained-2d-motion-comic-neutral-performance",
+  "authority": "Production defaults, not a universal physiological optimum. Existing explicit project approvals override these defaults.",
+  "blink": {
+    "meanIntervalSeconds": 5.5,
+    "intervalRangeSeconds": [
+      4.0,
+      7.0
+    ],
+    "firstBlinkWindowSeconds": [
+      3.5,
+      5.5
+    ],
+    "shortGroupNoBlinkBelowSeconds": 4.4,
+    "headTailHoldSeconds": 0.65,
+    "cutAvoidSeconds": 0.45,
+    "emphasisAvoidSeconds": 0.3,
+    "nominalDurationSeconds": 0.39,
+    "closingSeconds": 0.12,
+    "closedHoldSeconds": 0.08,
+    "openingSeconds": 0.19,
+    "countFormula": "Round-half-up(visible audio-timeline duration / mean interval), capped by first-delay/minimum-gap/end-margin capacity; report audio-only count separately. Cut/word constraints can leave an unmet target; never force extra blinks near a join.",
+    "clockMode": "role-global-audio-clock",
+    "continuousAcrossCameraCuts": true,
+    "resetAtShotStart": false,
+    "fixedModuloLoopForbidden": true,
+    "preferSemanticPauses": true,
+    "quantization": "Quantize absolute event boundaries to actual fps once; preserve nominal phase seconds and report actual exposure frames.",
+    "rollingWindowSeconds": 10.0,
+    "maxBlinksPerRollingWindow": 2,
+    "idealFirstWindowFraction": 0.4,
+    "targetJitterAmplitudeSeconds": 0.8,
+    "lastBlinkTargetTailSeconds": 1.25
+  },
+  "defaultFps": 30
+}

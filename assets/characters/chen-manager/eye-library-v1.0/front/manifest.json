@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "role": "chen-manager",
+  "view": "front",
+  "version": "v1.0",
+  "scope": "eyes-only-independent-elements",
+  "status": "static-eye-assets-checked-new-scene-registration-required",
+  "master": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+  "sourceLibraryRetired": "not-distributed-provenance",
+  "states": {
+    "OPEN": {
+      "file": "eyes/OPEN.png",
+      "sha256": "9439fe9707aeb0871dc1adbd7e322df753a0cdc6d5c81b506fd7d81147710b59"
+    },
+    "HALF": {
+      "file": "eyes/HALF.png",
+      "sha256": "868f61953af5fb9fdb858b7793103c09fa29754095051c63c96311365c42adc1"
+    },
+    "CLOSED": {
+      "file": "eyes/CLOSED.png",
+      "sha256": "ef46fe9ddc58a2cbc09c9000adff82f2c3ad28218c50db2ef807884ca4ef917c"
+    }
+  },
+  "registration": "Use OPEN pair as one unit; same transform for HALF/CLOSED; scene/C1 required",
+  "author": "Victor"
+}

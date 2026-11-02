@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "role": "victor",
+  "view": "three-quarter",
+  "units": "Native PNG pixels; origin top-left, x right, y down",
+  "restState": "REST",
+  "fixedRigAnchor": [
+    753.5,
+    892.0
+  ],
+  "restCornerWidthPx": 231.8642,
+  "restAngleDegrees": -4.9483,
+  "sourceFaceProportions": "../../../measurements/face-proportions.json",
+  "originalMasterRestWidthPx": 40.1123,
+  "masterRestToLibraryRestScale": 0.173,
+  "states": {
+    "REST": {
+      "file": "REST.png",
+      "sha256": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633",
+      "canvasPixels": [
+        1254,
+        1254
+      ],
+      "componentAlphaBounds": [
+        606,
+        825,
+        901,
+        969
+      ],
+      "mouthLeft": [
+        638.0,
+        902.0
+      ],
+      "mouthRight": [
+        869.0,
+        882.0
+      ],
+      "mouthCornerWidthPx": 231.8642,
+      "widthRatioToRest": 1.0,
+      "mouthAngleDegrees": -4.9483,
+      "angleDeltaFromRestDegrees": 0.0,
+      "cornerMidpoint": [
+        753.5,
+        892.0
+      ],
+      "fixedRigAnchor": [
+        753.5,
+        892.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        0.0
+      ],
+      "midpointOffsetInRestAxes": {
+        "along": 0.0,
+        "down": 0.0
+      },
+      "offsetStorage": "Observed offsets already baked in full source canvas; do not add these offsets a second time",
+      "apertureTop": [
+        754.0,
+        892.0
+      ],
+      "apertureBottom": [
+        754.0,
+        892.0
+      ],
+      "apertureSection": "Visible inner-lip opening at vertical section through corner midpoint; includes teeth and tongue, excludes outer lip and hair",
+      "apertureHeightPx": 0.0,
+      "apertureHeightToRestWidth": 0.0,
+      "cornerUncertaintyPx": 3,
+      "apertureUncertaintyPx": 2,
+      "definition": "Outer visible lip-commissure ink endpoints; for oval states without distinct lip corners, lateral aperture endpoints. This is 2D apparent width at this view, not 3D anatomical width.",
+      "measurementMethod": "Existing corner annotations or dark-ink candidate points, individually visually reviewed on actual exported PNG; inner lip boundaries chosen from annotated image and native center-column RGB/alpha samples",
+      "reviewStatus": "model-visual-review-complete-not-human-approval"
+    },
+    "MBP": {
+      "file": "MBP.png",
+      "sha256": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633",
+      "canvasPixels": [
+        1254,
+        1254
+      ],
+      "componentAlphaBounds": [
+        606,
+        825,
+        901,
+        969
+      ],
+      "mouthLeft": [
+        638.0,
+        902.0
+      ],
+      "mouthRight": [
+        869.0,
+        882.0
+      ],
+      "mouthCornerWidthPx": 231.8642,
+      "widthRatioToRest": 1.0,
+      "mouthAngleDegrees": -4.9483,
+      "angleDeltaFromRestDegrees": 0.0,
+      "cornerMidpoint": [
+        753.5,
+        892.0
+      ],
+      "fixedRigAnchor": [
+        753.5,
+        892.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        0.0
+      ],
+      "midpointOffsetInRestAxes": {
+        "along": 0.0,
+        "down": 0.0
+      },
+      "offsetStorage": "Observed offsets already baked in full source canvas; do not add these offsets a second time",
+      "apertureTop": [
+        754.0,
+        892.0
+      ],
+      "apertureBottom": [
+        754.0,
+        892.0
+      ],
+      "apertureSection": "Visible inner-lip opening at vertical section through corner midpoint; includes teeth and tongue, excludes outer lip and hair",
+      "apertureHeightPx": 0.0,
+      "apertureHeightToRestWidth": 0.0,
+      "cornerUncertaintyPx": 3,
+      "apertureUncertaintyPx": 2,
+      "definition": "Outer visible lip-commissure ink endpoints; for oval states without distinct lip corners, lateral aperture endpoints. This is 2D apparent width at this view, not 3D anatomical width.",
+      "measurementMethod": "Existing corner annotations or dark-ink candidate points, individually visually reviewed on actual exported PNG; inner lip boundaries chosen from annotated image and native center-column RGB/alpha samples",
+      "reviewStatus": "model-visual-review-complete-not-human-approval"
+    },
+    "AH": {
+      "file": "AH.png",
+      "sha256": "c8604e2983abc623f7387ecaaa8c2635208d6a2efceb0fb58c8d3300f14fa0aa",
+      "canvasPixels": [
+        1254,
+        1254
+      ],
+      "componentAlphaBounds": [
+        615,
+        825,
+        897,
+        1000
+      ],
+      "mouthLeft": [
+        660.0,
+        911.0
+      ],
+      "mouthRight": [
+        857.0,
+        894.0
+      ],
+      "mouthCornerWidthPx": 197.7321,
+      "widthRatioToRest": 0.8528,
+      "mouthAngleDegrees": -4.9321,
+      "angleDeltaFromRestDegrees": 0.0162,
+      "cornerMidpoint": [
+        758.5,
+        902.5
+      ],
+      "fixedRigAnchor": [
+        753.5,
+        892.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        5.0,
+        10.5
+      ],
+      "midpointOffsetInRestAxes": {
+        "along": 4.0757,
+        "down": 10.8922
+      },
+      "offsetStorage": "Observed offsets already baked in full source canvas; do not add these offsets a second time",
+      "apertureTop": [
+        758.0,
+        891.0
+      ],
+      "apertureBottom": [
+        758.0,
+        937.0
+      ],
+      "apertureSection": "Visible inner-lip opening at vertical section through corner midpoint; includes teeth and tongue, excludes outer lip and hair",
+      "apertureHeightPx": 45.8297,
+      "apertureHeightToRestWidth": 0.1977,
+      "cornerUncertaintyPx": 3,
+      "apertureUncertaintyPx": 2,
+      "definition": "Outer visible lip-commissure ink endpoints; for oval states without distinct lip corners, lateral aperture endpoints. This is 2D apparent width at this view, not 3D anatomical width.",
+      "measurementMethod": "Existing corner annotations or dark-ink candidate points, individually visually reviewed on actual exported PNG; inner lip boundaries chosen from annotated image and native center-column RGB/alpha samples",
+      "reviewStatus": "model-visual-review-complete-not-human-approval"
+    },
+    "EE": {
+      "file": "EE.png",
+      "sha256": "23e7fb53a543b7b00e9a0a958f32ab124560de34b8d21b3be19eff4b3f3350b0",
+      "canvasPixels": [
+        1254,
+        1254
+      ],
+      "componentAlphaBounds": [
+        606,
+        825,
+        900,
+        979
+      ],
+      "mouthLeft": [
+        636.0,
+        903.0
+      ],
+      "mouthRight": [
+        869.0,
+        882.0
+      ],
+      "mouthCornerWidthPx": 233.9444,
+      "widthRatioToRest": 1.009,
+      "mouthAngleDegrees": -5.1501,
+      "angleDeltaFromRestDegrees": -0.2017,
+      "cornerMidpoint": [
+        752.5,
+        892.5
+      ],
+      "fixedRigAnchor": [
+        753.5,
+        892.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        -1.0,
+        0.5
+      ],
+      "midpointOffsetInRestAxes": {
+        "along": -1.0394,
+        "down": 0.4119
+      },
+      "offsetStorage": "Observed offsets already baked in full source canvas; do not add these offsets a second time",
+      "apertureTop": [
+        752.0,
+        895.0
+      ],
+      "apertureBottom": [
+        752.0,
+        914.0
+      ],
+      "apertureSection": "Visible inner-lip opening at vertical section through corner midpoint; includes teeth and tongue, excludes outer lip and hair",
+      "apertureHeightPx": 18.9233,
+      "apertureHeightToRestWidth": 0.0816,
+      "cornerUncertaintyPx": 3,
+      "apertureUncertaintyPx": 2,
+      "definition": "Outer visible lip-commissure ink endpoints; for oval states without distinct lip corners, lateral aperture endpoints. This is 2D apparent width at this view, not 3D anatomical width.",
+      "measurementMethod": "Existing corner annotations or dark-ink candidate points, individually visually reviewed on actual exported PNG; inner lip boundaries chosen from annotated image and native center-column RGB/alpha samples",
+      "reviewStatus": "model-visual-review-complete-not-human-approval"
+    },
+    "O": {
+      "file": "O.png",
+      "sha256": "9d31a311c2e24d7fe237f35bb2f4eda051e46ac4f6f5ad9ca4301de9bdcc1849",
+      "canvasPixels": [
+        1254,
+        1254
+      ],
+      "componentAlphaBounds": [
+        644,
+        825,
+        884,
+        1004
+      ],
+      "mouthLeft": [
+        703.0,
+        922.5
+      ],
+      "mouthRight": [
+        839.0,
+        912.0
+      ],
+      "mouthCornerWidthPx": 136.4047,
+      "widthRatioToRest": 0.5883,
+      "mouthAngleDegrees": -4.4148,
+      "angleDeltaFromRestDegrees": 0.5335,
+      "cornerMidpoint": [
+        771.0,
+        917.25
+      ],
+      "fixedRigAnchor": [
+        753.5,
+        892.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        17.5,
+        25.25
+      ],
+      "midpointOffsetInRestAxes": {
+        "along": 15.2568,
+        "down": 26.6654
+      },
+      "offsetStorage": "Observed offsets already baked in full source canvas; do not add these offsets a second time",
+      "apertureTop": [
+        771.0,
+        897.0
+      ],
+      "apertureBottom": [
+        771.0,
+        933.0
+      ],
+      "apertureSection": "Visible inner-lip opening at vertical section through corner midpoint; includes teeth and tongue, excludes outer lip and hair",
+      "apertureHeightPx": 35.8932,
+      "apertureHeightToRestWidth": 0.1548,
+      "cornerUncertaintyPx": 3,
+      "apertureUncertaintyPx": 2,
+      "definition": "Outer visible lip-commissure ink endpoints; for oval states without distinct lip corners, lateral aperture endpoints. This is 2D apparent width at this view, not 3D anatomical width.",
+      "measurementMethod": "Existing corner annotations or dark-ink candidate points, individually visually reviewed on actual exported PNG; inner lip boundaries chosen from annotated image and native center-column RGB/alpha samples",
+      "reviewStatus": "model-visual-review-complete-not-human-approval"
+    },
+    "U": {
+      "file": "U.png",
+      "sha256": "6535ce0c448702f5fbf809cc509f3c43ccc365ccfcd609d21f3a6aacfb2d0cbd",
+      "canvasPixels": [
+        1254,
+        1254
+      ],
+      "componentAlphaBounds": [
+        638,
+        825,
+        887,
+        989
+      ],
+      "mouthLeft": [
+        682.0,
+        908.5
+      ],
+      "mouthRight": [
+        846.0,
+        899.0
+      ],
+      "mouthCornerWidthPx": 164.2749,
+      "widthRatioToRest": 0.7085,
+      "mouthAngleDegrees": -3.3153,
+      "angleDeltaFromRestDegrees": 1.6331,
+      "cornerMidpoint": [
+        764.0,
+        903.75
+      ],
+      "fixedRigAnchor": [
+        753.5,
+        892.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        10.5,
+        11.75
+      ],
+      "midpointOffsetInRestAxes": {
+        "along": 9.4473,
+        "down": 12.6119
+      },
+      "offsetStorage": "Observed offsets already baked in full source canvas; do not add these offsets a second time",
+      "apertureTop": [
+        764.0,
+        896.0
+      ],
+      "apertureBottom": [
+        764.0,
+        922.0
+      ],
+      "apertureSection": "Visible inner-lip opening at vertical section through corner midpoint; includes teeth and tongue, excludes outer lip and hair",
+      "apertureHeightPx": 25.9565,
+      "apertureHeightToRestWidth": 0.1119,
+      "cornerUncertaintyPx": 3,
+      "apertureUncertaintyPx": 2,
+      "definition": "Outer visible lip-commissure ink endpoints; for oval states without distinct lip corners, lateral aperture endpoints. This is 2D apparent width at this view, not 3D anatomical width.",
+      "measurementMethod": "Existing corner annotations or dark-ink candidate points, individually visually reviewed on actual exported PNG; inner lip boundaries chosen from annotated image and native center-column RGB/alpha samples",
+      "reviewStatus": "model-visual-review-complete-not-human-approval"
+    }
+  },
+  "registrationPolicy": {
+    "mode": "single-similarity-transform-from-rest-corners",
+    "sameTransformForAllStates": true,
+    "singleMouthAndHairCel": true,
+    "perStateWidthNormalizationForbidden": true,
+    "bboxCenteringForbidden": true,
+    "storedOffsetsAlreadyBaked": true
+  },
+  "sourceScaleLimits": "Source raster/effective pixels still constrain scene close-ups; measurement metadata does not authorize upscaling.",
+  "measurementContact": "not-distributed-provenance",
+  "measurementContactSha256": "3e1ffcf58bcab3bf336bc24e79c0abbcba5fec1b04dbf5414fca818ce4e72e2d",
+  "faceProportionsSha256": "69762d3f74be42455f933d4fa529f6cc7e887be86c2c5d88980184b86b32e275"
+}

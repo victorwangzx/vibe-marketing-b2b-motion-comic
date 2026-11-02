@@ -1,0 +1,142 @@
+{
+  "status": "candidate-native-extraction-not-scene-approved",
+  "role": "victor",
+  "view": "front",
+  "sharedSourcePreserved": true,
+  "method": "Native mouth RGB alpha separation; hair matte skin decontamination with reconstruction error recorded. No face/head/neck/clothes and no drawn anatomy.",
+  "states": [
+    {
+      "state": "REST",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "ff5037230719fd62d467067c0f8f908523ff32198f2c06f825d3bbd795e4abfe",
+      "path": "not-distributed-provenance",
+      "sha256": "8b19f08d940d3ac20a44e5d40178b21d1c414c9ef8bf268c9128989bb40965ef",
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        474,
+        844,
+        807,
+        988
+      ],
+      "mouthRGBExactSource": true,
+      "hairRGBUnmixedOnly": true,
+      "maximumHairReconstructionRGBError": 0.9176470588235404,
+      "mouthPath": "not-distributed-provenance",
+      "hairPath": "not-distributed-provenance"
+    },
+    {
+      "state": "MBP",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "ff5037230719fd62d467067c0f8f908523ff32198f2c06f825d3bbd795e4abfe",
+      "path": "not-distributed-provenance",
+      "sha256": "8b19f08d940d3ac20a44e5d40178b21d1c414c9ef8bf268c9128989bb40965ef",
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        474,
+        844,
+        807,
+        988
+      ],
+      "mouthRGBExactSource": true,
+      "hairRGBUnmixedOnly": true,
+      "maximumHairReconstructionRGBError": 0.9176470588235404,
+      "mouthPath": "not-distributed-provenance",
+      "hairPath": "not-distributed-provenance"
+    },
+    {
+      "state": "AH",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "2240c4b681191dc06b33783722bd0140f479110a6df3071b2b70450b602f4d86",
+      "path": "not-distributed-provenance",
+      "sha256": "aca686abd8ff398b9d0c118f9d6ebdce13eb77f9e1a02cc539a325590c094455",
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        488,
+        844,
+        798,
+        1019
+      ],
+      "mouthRGBExactSource": true,
+      "hairRGBUnmixedOnly": true,
+      "maximumHairReconstructionRGBError": 0.9176470588235404,
+      "mouthPath": "not-distributed-provenance",
+      "hairPath": "not-distributed-provenance"
+    },
+    {
+      "state": "EE",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "bcf43196ae1e96750d59c98d05405615333c570ea6e5335256bb293fb1ab613e",
+      "path": "not-distributed-provenance",
+      "sha256": "634b41ca9a307c76570696ec31143c04614d36a07e700fff60db0ad9dd13d4bf",
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        478,
+        844,
+        806,
+        1010
+      ],
+      "mouthRGBExactSource": true,
+      "hairRGBUnmixedOnly": true,
+      "maximumHairReconstructionRGBError": 0.8627450980392268,
+      "mouthPath": "not-distributed-provenance",
+      "hairPath": "not-distributed-provenance"
+    },
+    {
+      "state": "O",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "cb7700420cdd0a178cc35304278c55b9c29843b60af0843139a0d83b16ad2f19",
+      "path": "not-distributed-provenance",
+      "sha256": "f948c80fb5fa198d13874df373a3a2e1d5bd2c889b7bed095cb8f69526bb47ca",
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        505,
+        844,
+        777,
+        1018
+      ],
+      "mouthRGBExactSource": true,
+      "hairRGBUnmixedOnly": true,
+      "maximumHairReconstructionRGBError": 0.8941176470588346,
+      "mouthPath": "not-distributed-provenance",
+      "hairPath": "not-distributed-provenance"
+    },
+    {
+      "state": "U",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "e2286f266e54fd386cbe536a006e48bd84826eaef696009060fbcbecd45746a4",
+      "path": "not-distributed-provenance",
+      "sha256": "1dbdc5639f01e75217108945ec6d0394b54b03530d67160a1b9218bb0433043a",
+      "nativeCanvas": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        502,
+        844,
+        789,
+        1014
+      ],
+      "mouthRGBExactSource": true,
+      "hairRGBUnmixedOnly": true,
+      "maximumHairReconstructionRGBError": 0.9176470588235404,
+      "mouthPath": "not-distributed-provenance",
+      "hairPath": "not-distributed-provenance"
+    }
+  ],
+  "registration": "Project scene must provide its own fixed anatomical transform."
+}

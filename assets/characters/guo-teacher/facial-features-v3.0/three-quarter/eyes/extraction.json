@@ -1,0 +1,93 @@
+{
+  "source": "not-distributed-provenance",
+  "sourceSha256": "89cb126fa2cd921859c492587da76818dd2820c0c1375a5846d3aa596fc36785",
+  "sourceSize": [
+    1774,
+    887
+  ],
+  "alphaCutoff": 180,
+  "operation": "crop, low-alpha cleanup, anatomy registration; no drawing, recoloring or upscaling",
+  "states": [
+    {
+      "state": "OPEN",
+      "path": "OPEN.png",
+      "sha256": "12242e6997fc0ee427216987ffc561d17a1583d17e350503dbaad6e61e9d1180",
+      "sourceBox": [
+        250,
+        0,
+        1650,
+        330
+      ],
+      "place": [
+        0,
+        0
+      ],
+      "contentBBox": [
+        7,
+        53,
+        1289,
+        330
+      ],
+      "effectivePixels": [
+        1282,
+        277
+      ],
+      "resized": false,
+      "status": "candidate-scene-proof-required"
+    },
+    {
+      "state": "HALF",
+      "path": "HALF.png",
+      "sha256": "28539674338ea5abe55504e6ee201868ed6e6773071201dcc332826471183acf",
+      "sourceBox": [
+        250,
+        340,
+        1650,
+        640
+      ],
+      "place": [
+        0,
+        60
+      ],
+      "contentBBox": [
+        9,
+        89,
+        1274,
+        327
+      ],
+      "effectivePixels": [
+        1265,
+        238
+      ],
+      "resized": false,
+      "status": "candidate-scene-proof-required"
+    },
+    {
+      "state": "CLOSED",
+      "path": "CLOSED.png",
+      "sha256": "ec43d22cbf42e3fbead58d1a612ba35c9c223023571178e106e67a7556c89e4b",
+      "sourceBox": [
+        250,
+        660,
+        1650,
+        887
+      ],
+      "place": [
+        0,
+        140
+      ],
+      "contentBBox": [
+        29,
+        159,
+        1288,
+        319
+      ],
+      "effectivePixels": [
+        1259,
+        160
+      ],
+      "resized": false,
+      "status": "candidate-scene-proof-required"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "version": "2.0",
+  "status": "passed-static-C0-at-tested-scale",
+  "role": "li-principal",
+  "view": "three-quarter",
+  "createdAt": "2026-11-02",
+  "canvasPixels": [
+    512,
+    256
+  ],
+  "approvedMother": "../../李校长_角色母版_v1.0_日漫风格.png",
+  "approvedMotherSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+  "geometry": "mouth/geometry.json",
+  "geometrySha256": "b3464212e1fca9c823941f965c4ffccd0245df7b8bda1a7d3678fd833119b2a6",
+  "sceneStaticTest": {
+    "shot": "SC03-A",
+    "bare": "not-distributed-provenance",
+    "bareSha256": "e4870ce9f9dc7b96b39354baebd2f98c1d32d5b587a5f46df726f5c3784b660f",
+    "contact": "not-distributed-provenance",
+    "status": "passed-static-C0-at-tested-scale"
+  },
+  "states": {
+    "REST": {
+      "file": "mouth/REST.png",
+      "sha256": "6c39f21dce57b41a7efdf1bae59b910257cef6142ab7d3fefa5c54d46e38d503",
+      "sourceMaster": "../../李校长_角色母版_v1.0_日漫风格.png",
+      "sourceMasterSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "6c39f21dce57b41a7efdf1bae59b910257cef6142ab7d3fefa5c54d46e38d503",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "MBP": {
+      "file": "mouth/MBP.png",
+      "sha256": "73d41f35e37a14ff79a12054a8ff7eeaac2d420b1e1e974793b457abd0e07562",
+      "sourceMaster": "../../李校长_角色母版_v1.0_日漫风格.png",
+      "sourceMasterSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "73d41f35e37a14ff79a12054a8ff7eeaac2d420b1e1e974793b457abd0e07562",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "AH": {
+      "file": "mouth/AH.png",
+      "sha256": "485d619512963f80a3b1dbeae5598f1711885d95f9e42b33959790ffa2739c35",
+      "sourceMaster": "../../李校长_角色母版_v1.0_日漫风格.png",
+      "sourceMasterSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "485d619512963f80a3b1dbeae5598f1711885d95f9e42b33959790ffa2739c35",
+      "method": "approved mother expression AH pixel extraction, 6-degree angle correction",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "EE": {
+      "file": "mouth/EE.png",
+      "sha256": "23977d1636c288879a303524cb931e9664be6f5d67f02c670def95c18c695067",
+      "sourceMaster": "../../李校长_角色母版_v1.0_日漫风格.png",
+      "sourceMasterSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "23977d1636c288879a303524cb931e9664be6f5d67f02c670def95c18c695067",
+      "method": "approved mother expression AH pixel extraction, mouth-only compression",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "O": {
+      "file": "mouth/O.png",
+      "sha256": "ece4d887431a7417138e9dd0cd970ab2629fc93d796d106f2f54c2fec381ce52",
+      "sourceMaster": "../../李校长_角色母版_v1.0_日漫风格.png",
+      "sourceMasterSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "ece4d887431a7417138e9dd0cd970ab2629fc93d796d106f2f54c2fec381ce52",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "U": {
+      "file": "mouth/U.png",
+      "sha256": "5145c0c59539a4d102f90fdd8ba390619f74869065f89dead0d5ee0c347ac3e5",
+      "sourceMaster": "../../李校长_角色母版_v1.0_日漫风格.png",
+      "sourceMasterSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "5145c0c59539a4d102f90fdd8ba390619f74869065f89dead0d5ee0c347ac3e5",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "status": "passed-static-C0-at-tested-scale"
+    }
+  },
+  "eyeLibrary": "../../eye-library-v1.0/three-quarter",
+  "staticQaRecord": "not-distributed-provenance",
+  "staticQaRecordSha256": "b0ff3f5841c39a9fbda76b94bbc56b4acddaf38fb0a91aca6a1bcac1f0981b45",
+  "hdReadiness": "not-distributed-provenance",
+  "native1080VideoProof": "pending-per-shot",
+  "performanceC1Proof": "pending-per-speaking-shot",
+  "useRule": "Read geometry and original mother proportions; fit REST once and use one matrix for all six states. Recheck each actual native-1080-or-larger shot and frozen-audio C1 before final video."
+}

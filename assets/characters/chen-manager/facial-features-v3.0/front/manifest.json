@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "version": "3.0",
+  "status": "passed-static-C0-at-tested-scale",
+  "role": "chen-manager",
+  "view": "front",
+  "createdAt": "2026-11-02",
+  "canvasPixels": [
+    512,
+    256
+  ],
+  "approvedMother": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+  "approvedMotherSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+  "geometry": "mouth/geometry.json",
+  "geometrySha256": "1399e03b6cc783d3e17f3b260c06f9a37c3a951e1ba1dc37be6f6d3e3c1e9f9a",
+  "sceneStaticTest": {
+    "shot": "SC06-B",
+    "bare": "not-distributed-provenance",
+    "bareSha256": "e64571a53808e0f6ff0ff0aecc33a9c307199bea42773ed8752e2352d9fb3515",
+    "contact": "not-distributed-provenance",
+    "status": "passed-static-C0-at-tested-scale"
+  },
+  "states": {
+    "REST": {
+      "file": "mouth/REST.png",
+      "sha256": "fa1ba94e17b9a53975ab8bcb99581b0ec1948f936bc488924c538769434d229e",
+      "sourceMaster": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceMasterSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "fa1ba94e17b9a53975ab8bcb99581b0ec1948f936bc488924c538769434d229e",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "MBP": {
+      "file": "mouth/MBP.png",
+      "sha256": "50a2199b5e7fb8b6c51eaa8646b920a4ec50acbf220a3d208b1cf4e2fda0b0c3",
+      "sourceMaster": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceMasterSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "50a2199b5e7fb8b6c51eaa8646b920a4ec50acbf220a3d208b1cf4e2fda0b0c3",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "AH": {
+      "file": "mouth/AH.png",
+      "sha256": "4c31675290e0653941da0cf15c145e0292b23ceaa3dcd13709b39de26317fdce",
+      "sourceMaster": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceMasterSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "4c31675290e0653941da0cf15c145e0292b23ceaa3dcd13709b39de26317fdce",
+      "method": "approved front mother-crop constrained edit, mouth-only extraction; EE compressed from AH",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "EE": {
+      "file": "mouth/EE.png",
+      "sha256": "12962c29c06d54a7b0cda10d9f5afce00d07f8f44fe373028097243c0f844b76",
+      "sourceMaster": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceMasterSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "12962c29c06d54a7b0cda10d9f5afce00d07f8f44fe373028097243c0f844b76",
+      "method": "approved front mother-crop constrained edit, mouth-only extraction; EE compressed from AH",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "O": {
+      "file": "mouth/O.png",
+      "sha256": "22b7dcd7af47318f42ee8a793f531e2896f8645e6ad8de4ce0dc8bd752a2d59c",
+      "sourceMaster": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceMasterSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "22b7dcd7af47318f42ee8a793f531e2896f8645e6ad8de4ce0dc8bd752a2d59c",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "status": "passed-static-C0-at-tested-scale"
+    },
+    "U": {
+      "file": "mouth/U.png",
+      "sha256": "dbac1f43fbd786b6eb29fa9eddb28bd908dc24735ae3bdc0e9e258bb9a535461",
+      "sourceMaster": "../../陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceMasterSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "dbac1f43fbd786b6eb29fa9eddb28bd908dc24735ae3bdc0e9e258bb9a535461",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "status": "passed-static-C0-at-tested-scale"
+    }
+  },
+  "eyeLibrary": "../../eye-library-v1.0/front",
+  "staticQaRecord": "not-distributed-provenance",
+  "staticQaRecordSha256": "b0ff3f5841c39a9fbda76b94bbc56b4acddaf38fb0a91aca6a1bcac1f0981b45",
+  "hdReadiness": "not-distributed-provenance",
+  "native1080VideoProof": "pending-per-shot",
+  "performanceC1Proof": "pending-per-speaking-shot",
+  "useRule": "Read geometry and original mother proportions; fit REST once and use one matrix for all six states. Recheck each actual native-1080-or-larger shot and frozen-audio C1 before final video."
+}

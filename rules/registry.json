@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "skill": "vibe-marketing-b2b-motion-comic",
+  "version": "3.9.0",
+  "scopes": [
+    "design",
+    "copy",
+    "cover",
+    "character",
+    "scene",
+    "audio",
+    "edit",
+    "render",
+    "delivery",
+    "server",
+    "recovery"
+  ],
+  "rules": [
+    {
+      "id": "audio-authority",
+      "file": "rules/audio-authority.md",
+      "scopes": [
+        "audio"
+      ],
+      "requires": [
+        "pronunciation-standard",
+        "speech-breath-design"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "9ca79fc4e0cc5b1e3e4874955aca68808d1bb27249052f39ae2a208f5146c7ec"
+    },
+    {
+      "id": "caption-panel-geometry",
+      "file": "rules/caption-panel-geometry.md",
+      "scopes": [
+        "edit"
+      ],
+      "requires": [
+        "caption-segmentation",
+        "text-safe-area"
+      ],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "a5c95a9c6c33340fecc94f11e17e426659df2fcbdd4992faebad9a6528b7367e"
+    },
+    {
+      "id": "caption-segmentation",
+      "file": "rules/caption-segmentation.md",
+      "scopes": [
+        "edit"
+      ],
+      "requires": [
+        "text-safe-area"
+      ],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "cb8e0c63e2053e290af2f73f4ad66f99545aba5103a16ef0192866143f1e265d"
+    },
+    {
+      "id": "character-design",
+      "file": "rules/character-design.md",
+      "scopes": [
+        "character",
+        "scene"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "65ae49a47003211c60bf6d8528acd6bdbfc3ef8c95e50cadcc144b854da586a8"
+    },
+    {
+      "id": "character-viseme-eyeline-standard",
+      "file": "rules/character-viseme-eyeline-standard.md",
+      "scopes": [
+        "character",
+        "scene",
+        "edit"
+      ],
+      "requires": [
+        "character-design",
+        "facial-library-usage",
+        "facial-performance-defaults"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "e9f3b37b10a63ef39c691c7f6e51c0c11ec5e8be07fe3b5f38b71aa827774f98"
+    },
+    {
+      "id": "comic-layout-and-delivery",
+      "file": "rules/comic-layout-and-delivery.md",
+      "scopes": [
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "6b35689d4d0268cf052466d33664ab1daa26d9bb33cd1a755a2176cb227e5b34"
+    },
+    {
+      "id": "cover-delivery",
+      "file": "rules/cover-delivery.md",
+      "scopes": [
+        "cover"
+      ],
+      "requires": [
+        "cover-style-defaults"
+      ],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "f25db09862a5dca5a65c8c28eae14fd0aa73b1ebe3c664198ed49c32bc31afda"
+    },
+    {
+      "id": "cover-publishing",
+      "file": "rules/cover-publishing.md",
+      "scopes": [
+        "copy",
+        "cover"
+      ],
+      "requires": [
+        "xiaohongshu-taboo",
+        "cover-delivery"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "523d9cffd14154abccabe400f5d4b659f0dd2113fd80a2d568a24b9defbc4256"
+    },
+    {
+      "id": "decision-lock",
+      "file": "rules/decision-lock.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "970ff75d1966854ed2585c16471b4babf40903e8a4fdfa81d39a68b67d9e3f9c"
+    },
+    {
+      "id": "design-template",
+      "file": "rules/design-template.md",
+      "scopes": [
+        "design"
+      ],
+      "requires": [
+        "dialogue-oralization",
+        "scene-blocking-continuity"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "539637750881a4a551ac515524a3483d662be9954116385f8f62aeb029f928ae"
+    },
+    {
+      "id": "editing-motion",
+      "file": "rules/editing-motion.md",
+      "scopes": [
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "c9c2aae60d94250e33dbfde34823e668b708b5f9066187508497a7683e3315ec"
+    },
+    {
+      "id": "execution-contract",
+      "file": "rules/execution-contract.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "e396dbbbf4a4ed796244da63d37380610e7df0d00c1e76083a54315e75327995"
+    },
+    {
+      "id": "hook-design",
+      "file": "rules/hook-design.md",
+      "scopes": [
+        "design",
+        "copy"
+      ],
+      "requires": [
+        "story-design",
+        "decision-lock",
+        "xiaohongshu-taboo"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "78f6a1e306e5b2f2ae154507446fd54c63f6e97c6db343ee893f6e1788cb46ec"
+    },
+    {
+      "id": "kokoro-english-policy",
+      "file": "rules/kokoro-english-policy.md",
+      "scopes": [
+        "audio"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "3d8c14979e4225c15be1465cfaa5c6954df93ac10286db8cd97db953715d6825"
+    },
+    {
+      "id": "local-viseme-shortfilm",
+      "file": "rules/local-viseme-shortfilm.md",
+      "scopes": [
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "8ef5c80a5362d4326c87a8d31ccadd68fa1066041635c6f3405ec4a10ad5f3a7"
+    },
+    {
+      "id": "module-contract",
+      "file": "rules/module-contract.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [
+        "dialogue-oralization",
+        "complete-delivery-checklist"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "18c46b368289fe0c6b3b7a847e7f1bf162b9958bdee2148efb65a8e735d1c02c"
+    },
+    {
+      "id": "pronunciation-standard",
+      "file": "rules/pronunciation-standard.md",
+      "scopes": [
+        "audio"
+      ],
+      "requires": [
+        "kokoro-english-policy",
+        "dialogue-oralization"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "82178cd2a64ba173ccc3ecf16c78ce1a69aeaf2dd8c10d2f9da71a21955fbbf2"
+    },
+    {
+      "id": "render-verification",
+      "file": "rules/render-verification.md",
+      "scopes": [
+        "render",
+        "delivery"
+      ],
+      "requires": [
+        "text-safe-area",
+        "complete-delivery-checklist"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "72df67855c324ba82f0557aa2e65c062342c50737a4fdfa70ae5e097e67ad8a2"
+    },
+    {
+      "id": "scene-continuity",
+      "file": "rules/scene-continuity.md",
+      "scopes": [
+        "scene",
+        "edit"
+      ],
+      "requires": [
+        "character-design",
+        "character-viseme-eyeline-standard",
+        "text-typography",
+        "text-safe-area",
+        "scene-blocking-continuity"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "cf442401046b6bf0538a4def95f99a334875aaea85d6dedadfb189193e0d385a"
+    },
+    {
+      "id": "speech-breath-design",
+      "file": "rules/speech-breath-design.md",
+      "scopes": [
+        "audio"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "7a9d414631dd9e3ca28d4d9a4bfb11b487f46144df58f869436ff39a2ea65409"
+    },
+    {
+      "id": "story-design",
+      "file": "rules/story-design.md",
+      "scopes": [
+        "design",
+        "scene"
+      ],
+      "requires": [
+        "dialogue-oralization"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "8496d084c5b21daa46b2afe2aab8d63189fd4b8c341d4f53f9ab30d183ed3ba2"
+    },
+    {
+      "id": "text-typography",
+      "file": "rules/text-typography.md",
+      "scopes": [
+        "cover",
+        "edit"
+      ],
+      "requires": [
+        "text-safe-area"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "dea5670604f8a9eb074148be501cc886e82959f92a4207f3b8b36e103e117963"
+    },
+    {
+      "id": "workflow",
+      "file": "rules/workflow.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [
+        "complete-delivery-checklist"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "624a491a1746e1c277d6ee8121eaad6c973355dd2a957504bf1af023d9e736a7"
+    },
+    {
+      "id": "xiaohongshu-taboo",
+      "file": "rules/xiaohongshu-taboo.md",
+      "scopes": [
+        "copy",
+        "cover",
+        "design"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "629c755f7af314718778bc81f56345a97b9d46a3456d31273434287fbd56ece7"
+    },
+    {
+      "id": "text-safe-area",
+      "file": "rules/text-safe-area.md",
+      "scopes": [
+        "design",
+        "scene",
+        "edit",
+        "render",
+        "delivery"
+      ],
+      "requires": [
+        "execution-contract"
+      ],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "4fb62cf9fa2760444562a35c8ad21d07602719a03f423d185b624e7f21ca872c"
+    },
+    {
+      "id": "facial-library-usage",
+      "file": "rules/facial-library-usage.md",
+      "scopes": [
+        "character",
+        "scene",
+        "edit"
+      ],
+      "requires": [
+        "character-design",
+        "decision-lock",
+        "module-contract",
+        "facial-performance-defaults"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "d20ffad2d5cd6910202de839f11b10e044be60574d253506b6ec31c179302c49"
+    },
+    {
+      "id": "facial-performance-defaults",
+      "file": "rules/facial-performance-defaults.json",
+      "scopes": [
+        "character",
+        "scene",
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "b2238d34fdac9610513bfc568a69ac0d71e8751195dd4b84ee74a7df1ae91129"
+    },
+    {
+      "id": "cover-style-defaults",
+      "file": "rules/cover-style-defaults.json",
+      "scopes": [
+        "cover"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "e937df25e69df6ec48f29ed66d70deaab5ed6fc4a7342ddc81248ff2f9892799"
+    },
+    {
+      "id": "dialogue-oralization",
+      "file": "rules/dialogue-oralization.md",
+      "scopes": [
+        "design",
+        "copy"
+      ],
+      "requires": [
+        "decision-lock"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "1a514fc5988a94389386a46885b10dc27e0f82eb2e1783fa7cf4710e6b65326a"
+    },
+    {
+      "id": "scene-blocking-continuity",
+      "file": "rules/scene-blocking-continuity.md",
+      "scopes": [
+        "scene",
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "d35c490cf5cf50e13e7c5e0206557cfcbbea21e3878279353abd2a88e9776b38"
+    },
+    {
+      "id": "complete-delivery-checklist",
+      "file": "rules/complete-delivery-checklist.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "373ab10ee09a03d30e0dd866a3b79750ed52fcab2438da31dc746146c5ce950f"
+    }
+  ],
+  "legacyPaths": {
+    "references/cover-delivery.md": "rules/cover-delivery.md",
+    "references/kokoro-english-policy.md": "rules/kokoro-english-policy.md",
+    "references/text-typography.md": "rules/text-typography.md",
+    "references/pronunciation-standard.md": "rules/pronunciation-standard.md",
+    "references/caption-segmentation.md": "rules/caption-segmentation.md",
+    "references/editing-motion.md": "rules/editing-motion.md",
+    "references/character-viseme-eyeline-standard.md": "rules/character-viseme-eyeline-standard.md",
+    "references/design-template.md": "rules/design-template.md",
+    "references/cover-publishing.md": "rules/cover-publishing.md",
+    "references/render-verification.md": "rules/render-verification.md",
+    "references/comic-layout-and-delivery.md": "rules/comic-layout-and-delivery.md",
+    "references/module-contract.md": "rules/module-contract.md",
+    "references/xiaohongshu-taboo.md": "rules/xiaohongshu-taboo.md",
+    "references/character-design.md": "rules/character-design.md",
+    "references/speech-breath-design.md": "rules/speech-breath-design.md",
+    "references/scene-continuity.md": "rules/scene-continuity.md",
+    "references/caption-panel-geometry.md": "rules/caption-panel-geometry.md",
+    "references/local-viseme-shortfilm.md": "rules/local-viseme-shortfilm.md",
+    "references/reference-index.md": "rules/index.md",
+    "references/audio-authority.md": "rules/audio-authority.md",
+    "references/decision-lock.md": "rules/decision-lock.md",
+    "references/hook-design.md": "rules/hook-design.md",
+    "references/story-design.md": "rules/story-design.md"
+  },
+  "sharedToolSnapshots": [
+    {
+      "file": "scripts/validate-rule-execution.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "14d944cc5e21fdd8186dd2b4c4858f11dc95e419bed3fbc41df2006f5d17de5a"
+    },
+    {
+      "file": "scripts/init-rule-execution.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "c8753747eae0617e3ab1a0f4bb06a978cdbd30f5603ff1b85a0cdc710d24a605"
+    },
+    {
+      "file": "scripts/self-test-rule-execution.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "5de854d088f331d573c4fb59b4ed687caf55a5c9071831779fda254713f00a75"
+    },
+    {
+      "file": "scripts/validate-dialogue-breath.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "0519e6b291dadb24bae33860bc6095f35f81f63d4502da16fe65c1d97d739d8a"
+    },
+    {
+      "file": "scripts/self-test-dialogue-breath.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "4f129a3fe212d404d20231505bc4e5ff92d0b7a5cd84f22ca11649e31b39035f"
+    },
+    {
+      "file": "scripts/caption-policy.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "1469d0402bda4fcf9825618e975c99eb4371b8b18d75752502b9f98c62053826"
+    },
+    {
+      "file": "scripts/self-test-caption-policy.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "3e99feebc786759d76761ab87dc08a4ab17f99263b8eba1d95a59cb11dd56ecd"
+    },
+    {
+      "file": "scripts/validate-shot-durations.mjs",
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "4397b82d3e53b7fe5bc08d2ff5802771e512d552c215e1985d38910fbbd0aced"
+    },
+    {
+      "file": "scripts/self-test-shot-durations.mjs",
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "fe8f8af2a3da0cd4f3f9d2a2a8bb216bc8e689abcaf6efd3962df34727f38f36"
+    },
+    {
+      "file": "scripts/validate-cover-panels.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "ca8f9802a5bfe1ca0f1a751df59dde6bbf3d655a96a7f055ca4061e03d440254"
+    },
+    {
+      "file": "scripts/self-test-cover-panels.mjs",
+      "owner": "vibe-marketing-b2b",
+      "sha256": "a162b479975563ca656e57b2f4e5a497b9d2e7c5042825507532476e9f9cef57"
+    }
+  ]
+}

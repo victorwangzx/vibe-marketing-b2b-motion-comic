@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 2,
+  "status": "candidate-static-review",
+  "role": "li-principal",
+  "view": "three-quarter",
+  "canvasPixels": [
+    512,
+    256
+  ],
+  "coordinateSystem": "x-right-y-down",
+  "sharedAnchorPixels": [
+    256,
+    127
+  ],
+  "fixedRigAnchor": [
+    256,
+    127
+  ],
+  "restState": "REST",
+  "restCornersPixels": [
+    [
+      214,
+      127
+    ],
+    [
+      298,
+      127
+    ]
+  ],
+  "restCornerDistancePixels": 84.0,
+  "anatomicalCornerAnnotation": "manual visual estimate of source lip corners, not alpha bbox",
+  "cornerUncertaintyPixels": 4,
+  "stateOffsetsBakedIntoCommonCanvas": true,
+  "singleRestTransformForAllStates": true,
+  "masterProportions": "../../../measurements/face-proportions.json",
+  "masterProportionsSha256": "35f83aa0f802b9cefd5821515846b2e7d7a5ebcf1d298af192a37fde91c1cad0",
+  "motherMouthCornerWidthOriginalPixels": 39.0128,
+  "motherFaceWidthOriginalPixels": 88.0227,
+  "motherMouthToFaceWidth": 0.4432,
+  "states": {
+    "REST": {
+      "cornersPixels": [
+        [
+          214,
+          127
+        ],
+        [
+          298,
+          127
+        ]
+      ],
+      "cornerDistancePixels": 84.0,
+      "mouthLeft": [
+        214,
+        127
+      ],
+      "mouthRight": [
+        298,
+        127
+      ],
+      "mouthCornerWidthPx": 84.0,
+      "apertureHeightPx": 0,
+      "widthRelativeToRest": 1.0,
+      "angleDegrees": 0.0,
+      "centerOpeningHeightPixels": 0,
+      "midpointPixels": [
+        256.0,
+        127.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        0.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        206,
+        112,
+        305,
+        146
+      ],
+      "file": "REST.png",
+      "sha256": "6c39f21dce57b41a7efdf1bae59b910257cef6142ab7d3fefa5c54d46e38d503",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "6c39f21dce57b41a7efdf1bae59b910257cef6142ab7d3fefa5c54d46e38d503",
+      "motherSource": "../../../李校长_角色母版_v1.0_日漫风格.png",
+      "motherSourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "MBP": {
+      "cornersPixels": [
+        [
+          215,
+          127
+        ],
+        [
+          297,
+          127
+        ]
+      ],
+      "cornerDistancePixels": 82.0,
+      "mouthLeft": [
+        215,
+        127
+      ],
+      "mouthRight": [
+        297,
+        127
+      ],
+      "mouthCornerWidthPx": 82.0,
+      "apertureHeightPx": 0,
+      "widthRelativeToRest": 0.9762,
+      "angleDegrees": 0.0,
+      "centerOpeningHeightPixels": 0,
+      "midpointPixels": [
+        256.0,
+        127.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        0.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        207,
+        113,
+        304,
+        146
+      ],
+      "file": "MBP.png",
+      "sha256": "73d41f35e37a14ff79a12054a8ff7eeaac2d420b1e1e974793b457abd0e07562",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "73d41f35e37a14ff79a12054a8ff7eeaac2d420b1e1e974793b457abd0e07562",
+      "motherSource": "../../../李校长_角色母版_v1.0_日漫风格.png",
+      "motherSourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "method": "mother REST pixel extraction/constraint deformation",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "AH": {
+      "cornersPixels": [
+        [
+          211,
+          131
+        ],
+        [
+          302,
+          127
+        ]
+      ],
+      "cornerDistancePixels": 91.088,
+      "mouthLeft": [
+        211,
+        131
+      ],
+      "mouthRight": [
+        302,
+        127
+      ],
+      "mouthCornerWidthPx": 91.088,
+      "apertureHeightPx": 19,
+      "widthRelativeToRest": 1.0844,
+      "angleDegrees": -2.52,
+      "centerOpeningHeightPixels": 19,
+      "midpointPixels": [
+        256.5,
+        129.0
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.5,
+        2.0
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        210,
+        117,
+        303,
+        145
+      ],
+      "file": "AH.png",
+      "sha256": "485d619512963f80a3b1dbeae5598f1711885d95f9e42b33959790ffa2739c35",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "485d619512963f80a3b1dbeae5598f1711885d95f9e42b33959790ffa2739c35",
+      "motherSource": "../../../李校长_角色母版_v1.0_日漫风格.png",
+      "motherSourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "method": "approved mother expression AH pixel extraction, 6-degree angle correction",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "EE": {
+      "cornersPixels": [
+        [
+          206,
+          130
+        ],
+        [
+          306,
+          127
+        ]
+      ],
+      "cornerDistancePixels": 100.045,
+      "mouthLeft": [
+        206,
+        130
+      ],
+      "mouthRight": [
+        306,
+        127
+      ],
+      "mouthCornerWidthPx": 100.045,
+      "apertureHeightPx": 3,
+      "widthRelativeToRest": 1.191,
+      "angleDegrees": -1.72,
+      "centerOpeningHeightPixels": 3,
+      "midpointPixels": [
+        256.0,
+        128.5
+      ],
+      "midpointOffsetFromRestPixels": [
+        0.0,
+        1.5
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        206,
+        124,
+        306,
+        136
+      ],
+      "file": "EE.png",
+      "sha256": "23977d1636c288879a303524cb931e9664be6f5d67f02c670def95c18c695067",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "23977d1636c288879a303524cb931e9664be6f5d67f02c670def95c18c695067",
+      "motherSource": "../../../李校长_角色母版_v1.0_日漫风格.png",
+      "motherSourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "method": "approved mother expression AH pixel extraction, mouth-only compression",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "O": {
+      "cornersPixels": [
+        [
+          239,
+          130
+        ],
+        [
+          271,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 32.016,
+      "mouthLeft": [
+        239,
+        130
+      ],
+      "mouthRight": [
+        271,
+        129
+      ],
+      "mouthCornerWidthPx": 32.016,
+      "apertureHeightPx": 16,
+      "widthRelativeToRest": 0.3811,
+      "angleDegrees": -1.79,
+      "centerOpeningHeightPixels": 16,
+      "midpointPixels": [
+        255.0,
+        129.5
+      ],
+      "midpointOffsetFromRestPixels": [
+        -1.0,
+        2.5
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        237,
+        119,
+        272,
+        142
+      ],
+      "file": "O.png",
+      "sha256": "ece4d887431a7417138e9dd0cd970ab2629fc93d796d106f2f54c2fec381ce52",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "ece4d887431a7417138e9dd0cd970ab2629fc93d796d106f2f54c2fec381ce52",
+      "motherSource": "../../../李校长_角色母版_v1.0_日漫风格.png",
+      "motherSourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "staticSceneTest": "candidate-visual-review"
+    },
+    "U": {
+      "cornersPixels": [
+        [
+          243,
+          130
+        ],
+        [
+          268,
+          129
+        ]
+      ],
+      "cornerDistancePixels": 25.02,
+      "mouthLeft": [
+        243,
+        130
+      ],
+      "mouthRight": [
+        268,
+        129
+      ],
+      "mouthCornerWidthPx": 25.02,
+      "apertureHeightPx": 11,
+      "widthRelativeToRest": 0.2979,
+      "angleDegrees": -2.29,
+      "centerOpeningHeightPixels": 11,
+      "midpointPixels": [
+        255.5,
+        129.5
+      ],
+      "midpointOffsetFromRestPixels": [
+        -0.5,
+        2.5
+      ],
+      "offsetBakedIntoCanvas": true,
+      "visibleAlphaBBoxPixels": [
+        240,
+        121,
+        269,
+        140
+      ],
+      "file": "U.png",
+      "sha256": "5145c0c59539a4d102f90fdd8ba390619f74869065f89dead0d5ee0c347ac3e5",
+      "sourceCandidate": "not-distributed-provenance",
+      "sourceCandidateSha256": "5145c0c59539a4d102f90fdd8ba390619f74869065f89dead0d5ee0c347ac3e5",
+      "motherSource": "../../../李校长_角色母版_v1.0_日漫风格.png",
+      "motherSourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+      "method": "approved same-view mother-crop constrained O edit, mouth-only extraction; U size variant",
+      "staticSceneTest": "candidate-visual-review"
+    }
+  }
+}

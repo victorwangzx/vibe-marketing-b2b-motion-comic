@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Portable numeric blink tests; no personal assets, actual voice or C1 claim."""
+from pathlib import Path
+import argparse,json,importlib.util,subprocess
+p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True);root=Path(__file__).resolve().parents[1];spec=importlib.util.spec_from_file_location('planner',root/'scripts/plan-character-blinks.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);policy=root/'rules/facial-performance-defaults.json';rows=[]
+for duration in [3,5,8,10,15,20,30,60]:
+ cfg={'role':'numeric-fixture-role','continuityGroup':'duration-'+str(duration),'fps':30,'allowSyntheticDuration':True,'durationSeconds':duration,'timelineOriginSeconds':10,'seed':'duration-'+str(duration)}
+ if duration>=10:cfg['shots']=[{'id':'A','startSeconds':0,'endSeconds':duration/2,'view':'three-quarter'},{'id':'B','startSeconds':duration/2,'endSeconds':duration,'view':'front'}]
+ plan=module.plan(cfg,policy);assert plan==module.plan(cfg,policy);assert plan['status']=='planned';centers=[e['centerAudioSeconds'] for e in plan['events']];assert all(4-1e-6<=y-x<=7+1e-6 for x,y in zip(centers,centers[1:]));assert all(centers[i]-centers[i-2]>=10-1e-6 for i in range(2,len(centers)))
+ for e in plan['events']:
+  begin=e['startGlobalSeconds']-10;end=e['endGlobalSeconds']-10;assert all(not(begin<c+.45 and end>c-.45) for c in plan['cutSeconds']);assert abs(e['effectiveDurationSeconds']-.39)<=1/30+.001
+ f=a.output/('plan-'+str(duration)+'s.json');f.write_text(json.dumps(plan,ensure_ascii=False,indent=2));rows.append({'seconds':duration,'count':len(plan['events'])})
+blocked=module.plan({'role':'numeric-fixture-role','continuityGroup':'blocked','allowSyntheticDuration':True,'durationSeconds':10,'emphasisWindows':[[0,10]]},policy);assert blocked['status'].startswith('unmet')
+follow=module.plan({'role':'numeric-fixture-role','continuityGroup':'inherit','allowSyntheticDuration':True,'durationSeconds':8,'timelineOriginSeconds':20,'previousBlinksGlobalSeconds':[12,18]},policy);assert follow['events'] and 4<=follow['events'][0]['centerGlobalSeconds']-18<=7
+visibility=[]
+for shots in [[{'id':'hidden','startSeconds':0,'endSeconds':20,'view':'front','visible':False},{'id':'shown','startSeconds':20,'endSeconds':30,'view':'front'}],[{'id':'A','startSeconds':0,'endSeconds':5,'view':'front'},{'id':'hidden','startSeconds':5,'endSeconds':15,'view':'front','visible':False},{'id':'B','startSeconds':15,'endSeconds':30,'view':'three-quarter'}]]:
+ plan=module.plan({'role':'numeric-fixture-role','continuityGroup':'visibility-'+str(len(visibility)),'allowSyntheticDuration':True,'durationSeconds':30,'shots':shots,'seed':'visibility'},policy);assert plan['status']=='planned';visibility.append({'visibleSeconds':plan['visibleDurationSeconds'],'count':plan['plannedVisibleCount']})
+code="""import {readFileSync} from 'node:fs';import {pathToFileURL} from 'node:url';const {eyeStateAtFrame}=await import(pathToFileURL(process.argv[1]).href);const p=JSON.parse(readFileSync(process.argv[2]));for(const e of p.events)for(const [phase,span] of Object.entries(e.phaseFrames))for(let f=span[0];f<span[1];f++)if(eyeStateAtFrame(p,f)!==(phase==='CLOSED'?'CLOSED':'HALF'))throw Error('phase mismatch');const e=p.events.find(x=>x.shotId==='B');const globalFrame=e.phaseFrames.CLOSED[0],cutFrame=Math.round((p.timelineOriginSeconds+15)*p.fps);if(eyeStateAtFrame(p,globalFrame)!=='CLOSED'||eyeStateAtFrame(p,globalFrame-cutFrame)==='CLOSED')throw Error('local-reset negative not detected');"""
+subprocess.run(['node','--input-type=module','-e',code,str(root/'scripts/eye-state-at-frame.mjs'),str(a.output/'plan-30s.json')],check=True)
+report={'passed':True,'durationCases':rows,'offscreenCases':visibility,'unmetTargetReported':True,'carryHistoryPassed':True,'globalFramePhasesChecked':True,'localResetNegativeDetected':True,'scope':'Synthetic numeric tests only; no actual audio/scene/C1'};(a.output/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False))

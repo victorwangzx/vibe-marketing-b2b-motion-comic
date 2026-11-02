@@ -1,0 +1,1432 @@
+{
+  "version": "3.9.0",
+  "sources": [
+    {
+      "source": "skill/LICENSE",
+      "target": "LICENSE",
+      "sourceSha256": "08673165a959867ea7acb7db26c090406d9a71e08128cfa0773b789825aee557"
+    },
+    {
+      "source": "skill/README.md",
+      "target": "README.md",
+      "sourceSha256": "83970f8943ee06b3f148d1bb834410708d70548274803cb225d71a59d2494937"
+    },
+    {
+      "source": "skill/SKILL.md",
+      "target": "SKILL.md",
+      "sourceSha256": "bfc30699e77d3f3273310988c5fbf44b0528992bdad2fe80388bafc1cb5ff995"
+    },
+    {
+      "source": "skill/references/hook-research.md",
+      "target": "references/hook-research.md",
+      "sourceSha256": "adce42a9b39edc1fee5d049b0fbf05936d187b358fef708a53a326f667a201c5"
+    },
+    {
+      "source": "skill/references/standalone.md",
+      "target": "references/standalone.md",
+      "sourceSha256": "7130fd91bad151b09f603674ccb3fdadc10e432e8a4f085706ff24c3716e424f"
+    },
+    {
+      "source": "skill/references/comic-research.md",
+      "target": "references/comic-research.md",
+      "sourceSha256": "36dd7e884c248aa0532e1084ebc5e4d0b53f1d944c85bb0239160c935fdd4488"
+    },
+    {
+      "source": "skill/agents/openai.yaml",
+      "target": "agents/openai.yaml",
+      "sourceSha256": "11e8ab36a4c5fecb17d93f12411723c54bc114d9ea2cce6434635c3ef8ff46d3"
+    },
+    {
+      "source": "skill/scripts/self-test-blink-continuity.py",
+      "target": "scripts/self-test-blink-continuity.py",
+      "sourceSha256": "c4b73827efe2f99bf87aee7fb4d8ffda499f5326e88d484089506ec374e6341a"
+    },
+    {
+      "source": "skill/scripts/validate-cover-panels.mjs",
+      "target": "scripts/validate-cover-panels.mjs",
+      "sourceSha256": "ca8f9802a5bfe1ca0f1a751df59dde6bbf3d655a96a7f055ca4061e03d440254"
+    },
+    {
+      "source": "skill/scripts/validate-shot-durations.mjs",
+      "target": "scripts/validate-shot-durations.mjs",
+      "sourceSha256": "4397b82d3e53b7fe5bc08d2ff5802771e512d552c215e1985d38910fbbd0aced"
+    },
+    {
+      "source": "skill/scripts/validate-speaking-cuts.mjs",
+      "target": "scripts/validate-speaking-cuts.mjs",
+      "sourceSha256": "54c1084456bbb3d2c91f6d7d2438e9dccbcaeb1110d6a4470309dc0cf2334da6"
+    },
+    {
+      "source": "skill/scripts/self-test-cover-panels.mjs",
+      "target": "scripts/self-test-cover-panels.mjs",
+      "sourceSha256": "a162b479975563ca656e57b2f4e5a497b9d2e7c5042825507532476e9f9cef57"
+    },
+    {
+      "source": "skill/scripts/validate-dialogue-breath.mjs",
+      "target": "scripts/validate-dialogue-breath.mjs",
+      "sourceSha256": "0519e6b291dadb24bae33860bc6095f35f81f63d4502da16fe65c1d97d739d8a"
+    },
+    {
+      "source": "skill/scripts/init-rule-execution.mjs",
+      "target": "scripts/init-rule-execution.mjs",
+      "sourceSha256": "c8753747eae0617e3ab1a0f4bb06a978cdbd30f5603ff1b85a0cdc710d24a605"
+    },
+    {
+      "source": "skill/scripts/plan-character-blinks.py",
+      "target": "scripts/plan-character-blinks.py",
+      "sourceSha256": "a7648bc04ce2d7bb2fc92d7fc74182ca83c712e12d6a19500f4173d8c1ecc8b9"
+    },
+    {
+      "source": "skill/scripts/validate-facial-library-contract.mjs",
+      "target": "scripts/validate-facial-library-contract.mjs",
+      "sourceSha256": "5cb45cdf6e2952a3b3449262e4a79ca73368016413026bdfc3f54749ada893f6"
+    },
+    {
+      "source": "skill/scripts/self-test-rule-execution.mjs",
+      "target": "scripts/self-test-rule-execution.mjs",
+      "sourceSha256": "5de854d088f331d573c4fb59b4ed687caf55a5c9071831779fda254713f00a75"
+    },
+    {
+      "source": "skill/scripts/self-test-dialogue-breath.mjs",
+      "target": "scripts/self-test-dialogue-breath.mjs",
+      "sourceSha256": "4f129a3fe212d404d20231505bc4e5ff92d0b7a5cd84f22ca11649e31b39035f"
+    },
+    {
+      "source": "skill/scripts/self-test-caption-policy.mjs",
+      "target": "scripts/self-test-caption-policy.mjs",
+      "sourceSha256": "3e99feebc786759d76761ab87dc08a4ab17f99263b8eba1d95a59cb11dd56ecd"
+    },
+    {
+      "source": "skill/scripts/check_text_lock.py",
+      "target": "scripts/check_text_lock.py",
+      "sourceSha256": "5223433280d976207b92e799045959f4dd35454f02651fdb6baad5d60389c81f"
+    },
+    {
+      "source": "skill/scripts/validate-rule-execution.mjs",
+      "target": "scripts/validate-rule-execution.mjs",
+      "sourceSha256": "14d944cc5e21fdd8186dd2b4c4858f11dc95e419bed3fbc41df2006f5d17de5a"
+    },
+    {
+      "source": "skill/scripts/eye-state-at-frame.mjs",
+      "target": "scripts/eye-state-at-frame.mjs",
+      "sourceSha256": "fdb32f5f1f842b776f3af2d12fd5530b0fcd4ec26755dd8adc0607861acc880b"
+    },
+    {
+      "source": "skill/scripts/self-test-shot-durations.mjs",
+      "target": "scripts/self-test-shot-durations.mjs",
+      "sourceSha256": "00a537ac2cb4a23894bc233274cca194ab8236911a584601fb57ce1c6cef512e"
+    },
+    {
+      "source": "skill/scripts/caption-policy.mjs",
+      "target": "scripts/caption-policy.mjs",
+      "sourceSha256": "1469d0402bda4fcf9825618e975c99eb4371b8b18d75752502b9f98c62053826"
+    },
+    {
+      "source": "skill/rules/cover-delivery.md",
+      "target": "rules/cover-delivery.md",
+      "sourceSha256": "f25db09862a5dca5a65c8c28eae14fd0aa73b1ebe3c664198ed49c32bc31afda"
+    },
+    {
+      "source": "skill/rules/kokoro-english-policy.md",
+      "target": "rules/kokoro-english-policy.md",
+      "sourceSha256": "3d8c14979e4225c15be1465cfaa5c6954df93ac10286db8cd97db953715d6825"
+    },
+    {
+      "source": "skill/rules/registry.json",
+      "target": "rules/registry.json",
+      "sourceSha256": "b5fc5b5cd94cfbfa9fd36c9b616c703ff84ab7ec74c9c045f2d6afadd7f7a5f0"
+    },
+    {
+      "source": "skill/rules/text-typography.md",
+      "target": "rules/text-typography.md",
+      "sourceSha256": "dea5670604f8a9eb074148be501cc886e82959f92a4207f3b8b36e103e117963"
+    },
+    {
+      "source": "skill/rules/pronunciation-standard.md",
+      "target": "rules/pronunciation-standard.md",
+      "sourceSha256": "82178cd2a64ba173ccc3ecf16c78ce1a69aeaf2dd8c10d2f9da71a21955fbbf2"
+    },
+    {
+      "source": "skill/rules/caption-segmentation.md",
+      "target": "rules/caption-segmentation.md",
+      "sourceSha256": "cb8e0c63e2053e290af2f73f4ad66f99545aba5103a16ef0192866143f1e265d"
+    },
+    {
+      "source": "skill/rules/editing-motion.md",
+      "target": "rules/editing-motion.md",
+      "sourceSha256": "c9c2aae60d94250e33dbfde34823e668b708b5f9066187508497a7683e3315ec"
+    },
+    {
+      "source": "skill/rules/character-viseme-eyeline-standard.md",
+      "target": "rules/character-viseme-eyeline-standard.md",
+      "sourceSha256": "e9f3b37b10a63ef39c691c7f6e51c0c11ec5e8be07fe3b5f38b71aa827774f98"
+    },
+    {
+      "source": "skill/rules/design-template.md",
+      "target": "rules/design-template.md",
+      "sourceSha256": "539637750881a4a551ac515524a3483d662be9954116385f8f62aeb029f928ae"
+    },
+    {
+      "source": "skill/rules/scene-blocking-continuity.md",
+      "target": "rules/scene-blocking-continuity.md",
+      "sourceSha256": "d35c490cf5cf50e13e7c5e0206557cfcbbea21e3878279353abd2a88e9776b38"
+    },
+    {
+      "source": "skill/rules/cover-publishing.md",
+      "target": "rules/cover-publishing.md",
+      "sourceSha256": "4db698e6b0dd7699af8e5c70790706ca954dcbbc9134934cd97dd476aa06ae0d"
+    },
+    {
+      "source": "skill/rules/render-verification.md",
+      "target": "rules/render-verification.md",
+      "sourceSha256": "72df67855c324ba82f0557aa2e65c062342c50737a4fdfa70ae5e097e67ad8a2"
+    },
+    {
+      "source": "skill/rules/comic-layout-and-delivery.md",
+      "target": "rules/comic-layout-and-delivery.md",
+      "sourceSha256": "6b35689d4d0268cf052466d33664ab1daa26d9bb33cd1a755a2176cb227e5b34"
+    },
+    {
+      "source": "skill/rules/module-contract.md",
+      "target": "rules/module-contract.md",
+      "sourceSha256": "18c46b368289fe0c6b3b7a847e7f1bf162b9958bdee2148efb65a8e735d1c02c"
+    },
+    {
+      "source": "skill/rules/xiaohongshu-taboo.md",
+      "target": "rules/xiaohongshu-taboo.md",
+      "sourceSha256": "629c755f7af314718778bc81f56345a97b9d46a3456d31273434287fbd56ece7"
+    },
+    {
+      "source": "skill/rules/dialogue-oralization.md",
+      "target": "rules/dialogue-oralization.md",
+      "sourceSha256": "1a514fc5988a94389386a46885b10dc27e0f82eb2e1783fa7cf4710e6b65326a"
+    },
+    {
+      "source": "skill/rules/workflow.md",
+      "target": "rules/workflow.md",
+      "sourceSha256": "624a491a1746e1c277d6ee8121eaad6c973355dd2a957504bf1af023d9e736a7"
+    },
+    {
+      "source": "skill/rules/character-design.md",
+      "target": "rules/character-design.md",
+      "sourceSha256": "65ae49a47003211c60bf6d8528acd6bdbfc3ef8c95e50cadcc144b854da586a8"
+    },
+    {
+      "source": "skill/rules/speech-breath-design.md",
+      "target": "rules/speech-breath-design.md",
+      "sourceSha256": "7a9d414631dd9e3ca28d4d9a4bfb11b487f46144df58f869436ff39a2ea65409"
+    },
+    {
+      "source": "skill/rules/facial-performance-defaults.json",
+      "target": "rules/facial-performance-defaults.json",
+      "sourceSha256": "b2238d34fdac9610513bfc568a69ac0d71e8751195dd4b84ee74a7df1ae91129"
+    },
+    {
+      "source": "skill/rules/scene-continuity.md",
+      "target": "rules/scene-continuity.md",
+      "sourceSha256": "cf442401046b6bf0538a4def95f99a334875aaea85d6dedadfb189193e0d385a"
+    },
+    {
+      "source": "skill/rules/execution-contract.md",
+      "target": "rules/execution-contract.md",
+      "sourceSha256": "e396dbbbf4a4ed796244da63d37380610e7df0d00c1e76083a54315e75327995"
+    },
+    {
+      "source": "skill/rules/index.md",
+      "target": "rules/index.md",
+      "sourceSha256": "49fc9fa719dbaa25a3a444e5425a7afe274ada5385d9d70fa355abbbd13ae598"
+    },
+    {
+      "source": "skill/rules/caption-panel-geometry.md",
+      "target": "rules/caption-panel-geometry.md",
+      "sourceSha256": "a5c95a9c6c33340fecc94f11e17e426659df2fcbdd4992faebad9a6528b7367e"
+    },
+    {
+      "source": "skill/rules/local-viseme-shortfilm.md",
+      "target": "rules/local-viseme-shortfilm.md",
+      "sourceSha256": "8ef5c80a5362d4326c87a8d31ccadd68fa1066041635c6f3405ec4a10ad5f3a7"
+    },
+    {
+      "source": "skill/rules/text-safe-area.md",
+      "target": "rules/text-safe-area.md",
+      "sourceSha256": "4fb62cf9fa2760444562a35c8ad21d07602719a03f423d185b624e7f21ca872c"
+    },
+    {
+      "source": "skill/rules/audio-authority.md",
+      "target": "rules/audio-authority.md",
+      "sourceSha256": "14ea5838457d6fe0b626529207cba357e3ee9739697104dbb5b967eebf0f11e8"
+    },
+    {
+      "source": "skill/rules/decision-lock.md",
+      "target": "rules/decision-lock.md",
+      "sourceSha256": "970ff75d1966854ed2585c16471b4babf40903e8a4fdfa81d39a68b67d9e3f9c"
+    },
+    {
+      "source": "skill/rules/facial-library-usage.md",
+      "target": "rules/facial-library-usage.md",
+      "sourceSha256": "d20ffad2d5cd6910202de839f11b10e044be60574d253506b6ec31c179302c49"
+    },
+    {
+      "source": "skill/rules/hook-design.md",
+      "target": "rules/hook-design.md",
+      "sourceSha256": "78f6a1e306e5b2f2ae154507446fd54c63f6e97c6db343ee893f6e1788cb46ec"
+    },
+    {
+      "source": "skill/rules/story-design.md",
+      "target": "rules/story-design.md",
+      "sourceSha256": "8496d084c5b21daa46b2afe2aab8d63189fd4b8c341d4f53f9ab30d183ed3ba2"
+    },
+    {
+      "source": "skill/rules/complete-delivery-checklist.md",
+      "target": "rules/complete-delivery-checklist.md",
+      "sourceSha256": "373ab10ee09a03d30e0dd866a3b79750ed52fcab2438da31dc746146c5ce950f"
+    },
+    {
+      "source": "skill/rules/cover-style-defaults.json",
+      "target": "rules/cover-style-defaults.json",
+      "sourceSha256": "e937df25e69df6ec48f29ed66d70deaab5ed6fc4a7342ddc81248ff2f9892799"
+    },
+    {
+      "source": "tools/video-generation/kokoro_breath_master.py",
+      "target": "runtime/video-generation/kokoro_breath_master.py",
+      "sourceSha256": "6f42891c76c9b38ec8c8d4d739688fc8a2ae0e54f70d211caeb08ab84793cfe9"
+    },
+    {
+      "source": "tools/video-generation/kokoro_segments.py",
+      "target": "runtime/video-generation/kokoro_segments.py",
+      "sourceSha256": "38263ea95bc87a2f3a607dfce5811750f6b96f82e66f7e67cf4ba696187725b8"
+    },
+    {
+      "source": "tools/video-generation/kokoro_native_clock.py",
+      "target": "runtime/video-generation/kokoro_native_clock.py",
+      "sourceSha256": "7d061e898d54ebe94c8692a9e482511d9382a41cb409b9a275b59f936b7cccc0"
+    },
+    {
+      "source": "tools/video-generation/pronunciation_preflight.py",
+      "target": "runtime/video-generation/pronunciation_preflight.py",
+      "sourceSha256": "017d548c7a089fc11f886d300bab116da9c670efbc466dffc2ccfc365ba84f32"
+    },
+    {
+      "source": "tools/video-generation/breath_boundary_preflight.py",
+      "target": "runtime/video-generation/breath_boundary_preflight.py",
+      "sourceSha256": "12f59c4bff59e9f7207049950d1b6a12b43facae5dbf3dcba69e67b1e57b43aa"
+    },
+    {
+      "source": "tools/video-generation/chinese-pronunciation-overrides.json",
+      "target": "runtime/video-generation/chinese-pronunciation-overrides.json",
+      "sourceSha256": "b88942da4496efedf65e410bc5df41f0e59f6de582bd7e6520c85d2c6ff95a3b"
+    },
+    {
+      "source": "tools/video-generation/detect_single_frame_flashes.py",
+      "target": "runtime/video-generation/detect_single_frame_flashes.py",
+      "sourceSha256": "ea1ea5ae039a03c490eda294897539e91434aadf511c1626ce24aa53ced232b2"
+    },
+    {
+      "source": "tools/video-generation/remux_frozen_audio.py",
+      "target": "runtime/video-generation/remux_frozen_audio.py",
+      "sourceSha256": "a649bb23bd971b6f26787cd64d00dd7fbb4920bdbd6d38f652af417ec5ca3f16"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_original_region.py",
+      "target": "runtime/local-viseme-compositor/extract_original_region.py",
+      "sourceSha256": "2710c07fd6caee7836212d9ef64b620d30d7aa0161b3c3606101b9cee116b9db"
+    },
+    {
+      "source": "tools/local-viseme-compositor/prepare_bare_shot.py",
+      "target": "runtime/local-viseme-compositor/prepare_bare_shot.py",
+      "sourceSha256": "8900f92fcb32493d9cbee70b12b7cfe384a67321c768a3b349ae609242b89e8b"
+    },
+    {
+      "source": "tools/local-viseme-compositor/package_grid_feature_library.py",
+      "target": "runtime/local-viseme-compositor/package_grid_feature_library.py",
+      "sourceSha256": "f1aebb7ff88cc7e0a429a4993cc44db58f18bca2468754b49765a553ff7bd959"
+    },
+    {
+      "source": "tools/local-viseme-compositor/make_scene_feature_contact.py",
+      "target": "runtime/local-viseme-compositor/make_scene_feature_contact.py",
+      "sourceSha256": "f4ddc0d06e28c3167e21f69e2d547bf70961a50b48210148a3414930562198a7"
+    },
+    {
+      "source": "tools/local-viseme-compositor/plan_float_wav_blinks.py",
+      "target": "runtime/local-viseme-compositor/plan_float_wav_blinks.py",
+      "sourceSha256": "6207e200f227c813f748864621385c2d5137f8f2aa88a1d7c59b9b90f60868fb"
+    },
+    {
+      "source": "tools/local-viseme-compositor/test_mandarin_phone_shape.py",
+      "target": "runtime/local-viseme-compositor/test_mandarin_phone_shape.py",
+      "sourceSha256": "73664d5f9a5fe383e087b6b083a8391d36cc1c99b3948f80c021d1274e92e13d"
+    },
+    {
+      "source": "tools/local-viseme-compositor/register_scene_features.py",
+      "target": "runtime/local-viseme-compositor/register_scene_features.py",
+      "sourceSha256": "3cc74734eeb2be46cf3b1750a9a03137796911ddc0fe929ab6a7bb29a240598c"
+    },
+    {
+      "source": "tools/local-viseme-compositor/package_master_locked_feature_cels.py",
+      "target": "runtime/local-viseme-compositor/package_master_locked_feature_cels.py",
+      "sourceSha256": "5135bda19587a3026fb5085771f5c633f3c24fc8294a35798fa4178eb488e208"
+    },
+    {
+      "source": "tools/local-viseme-compositor/derive_rounded_mouth_from_rest.py",
+      "target": "runtime/local-viseme-compositor/derive_rounded_mouth_from_rest.py",
+      "sourceSha256": "51305080913994b2aa9cb000cb025e85f7d34b6bb549d15e02066bc300c6d879"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_associated_hair.py",
+      "target": "runtime/local-viseme-compositor/extract_associated_hair.py",
+      "sourceSha256": "31751787357bf14144d1f212da9ff34def3ae539351140edf14bd9e49489b83d"
+    },
+    {
+      "source": "tools/local-viseme-compositor/build_mouth_geometry.py",
+      "target": "runtime/local-viseme-compositor/build_mouth_geometry.py",
+      "sourceSha256": "380b62663989887bd63cd7b3ca0cb069d2c18d41b9a82569c25754db9887f216"
+    },
+    {
+      "source": "tools/local-viseme-compositor/viseme_hysteresis.py",
+      "target": "runtime/local-viseme-compositor/viseme_hysteresis.py",
+      "sourceSha256": "40e6cdb42df2fd3fcd092c946a510d9d6117b576aadfca0da8e64d2e93acf771"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_eye_features.py",
+      "target": "runtime/local-viseme-compositor/extract_eye_features.py",
+      "sourceSha256": "9d00320980195f92d29366628e7a36386ee36890f72b7ddfba710ba42ab675e2"
+    },
+    {
+      "source": "tools/local-viseme-compositor/verify_extracted_feature_coverage.py",
+      "target": "runtime/local-viseme-compositor/verify_extracted_feature_coverage.py",
+      "sourceSha256": "660fc1dcd070f1161347369fe5b032a6a08b2244834dc15b745807e1078e3a67"
+    },
+    {
+      "source": "tools/local-viseme-compositor/verify_reference_region.py",
+      "target": "runtime/local-viseme-compositor/verify_reference_region.py",
+      "sourceSha256": "a08f08192fcd5617d0e2ac730af543d2d6de6a2c365b7eba73f65113f9aa6b2f"
+    },
+    {
+      "source": "tools/local-viseme-compositor/composite_mouth_states.py",
+      "target": "runtime/local-viseme-compositor/composite_mouth_states.py",
+      "sourceSha256": "c3c2c4a2e2e3ccce5eff7d7cb57d552d905bdeb6c837b3c24a474f83b8a13fd3"
+    },
+    {
+      "source": "tools/local-viseme-compositor/fit_mouth_from_rest.py",
+      "target": "runtime/local-viseme-compositor/fit_mouth_from_rest.py",
+      "sourceSha256": "156896dc7a519f34a604a151f5b62fceec0667a698523c7f68f729d4f5a25e43"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_eye_difference.py",
+      "target": "runtime/local-viseme-compositor/extract_eye_difference.py",
+      "sourceSha256": "d83150f4049500968c03ef90b5fc2719959b2c40caa5572c6a0b8a8d342d17ab"
+    },
+    {
+      "source": "tools/local-viseme-compositor/register_eye_corners.py",
+      "target": "runtime/local-viseme-compositor/register_eye_corners.py",
+      "sourceSha256": "107164d50c735bb44d367516a0144930d218c8da5fa32229eba732488d005b32"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_head_mouth_cels.py",
+      "target": "runtime/local-viseme-compositor/extract_head_mouth_cels.py",
+      "sourceSha256": "13c23a66447a2b582ee9ad83744bd23ae1b23628a8f7ed51abc7340107abb50d"
+    },
+    {
+      "source": "tools/local-viseme-compositor/opaque_blink.py",
+      "target": "runtime/local-viseme-compositor/opaque_blink.py",
+      "sourceSha256": "710650439ecc5b972ad23c6b7f222ab36aec4018a87104b09e626031985ff216"
+    },
+    {
+      "source": "tools/local-viseme-compositor/register_scene_eyes.py",
+      "target": "runtime/local-viseme-compositor/register_scene_eyes.py",
+      "sourceSha256": "dcf63be7d10e824dd02844a15a8066c025a5632860ca7b832606537f13c002f0"
+    },
+    {
+      "source": "tools/local-viseme-compositor/skin_surface_inpaint.py",
+      "target": "runtime/local-viseme-compositor/skin_surface_inpaint.py",
+      "sourceSha256": "6ef83c6f9a24630cd881eaced01def62fa87f0bd6a8068689ea13d991b1ad77e"
+    },
+    {
+      "source": "tools/local-viseme-compositor/proof_registered_eye_pair.py",
+      "target": "runtime/local-viseme-compositor/proof_registered_eye_pair.py",
+      "sourceSha256": "049d615b81a8bd143d773f918a584699340c48b64e481b0b9f9e14a1bcabba81"
+    },
+    {
+      "source": "tools/local-viseme-compositor/prepare_shot_manifest.py",
+      "target": "runtime/local-viseme-compositor/prepare_shot_manifest.py",
+      "sourceSha256": "0b015fa3eb503fe83d7ce35689233e41b0d11228bcc7b7be2d674b28a45d4751"
+    },
+    {
+      "source": "tools/local-viseme-compositor/mandarin_phone_shape.py",
+      "target": "runtime/local-viseme-compositor/mandarin_phone_shape.py",
+      "sourceSha256": "8356ea20c56be30aae121aed894a4689b413098a177e8cca7a44e51bfcec7adb"
+    },
+    {
+      "source": "tools/local-viseme-compositor/verify_body_shot_identity.py",
+      "target": "runtime/local-viseme-compositor/verify_body_shot_identity.py",
+      "sourceSha256": "55ae1e1d92896443a83a0d41f0616a5e38afdbd855b682aae055638a5b9f7b89"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_registered_eye_ink.py",
+      "target": "runtime/local-viseme-compositor/extract_registered_eye_ink.py",
+      "sourceSha256": "833640964f5a70dce0be44d98092bf40f265c8215d50266492457d0baf995a05"
+    },
+    {
+      "source": "tools/local-viseme-compositor/smooth_local_warp.py",
+      "target": "runtime/local-viseme-compositor/smooth_local_warp.py",
+      "sourceSha256": "efe095a11bc46900933894df6df0a2daed167368ca0cb83974ff1309dea94cca"
+    },
+    {
+      "source": "tools/local-viseme-compositor/test_opaque_blink.py",
+      "target": "runtime/local-viseme-compositor/test_opaque_blink.py",
+      "sourceSha256": "2f6cbd024506e88df57ca25e1dc75214bcd44c7c48da21799192175a4492eedf"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_feature_ink.py",
+      "target": "runtime/local-viseme-compositor/extract_feature_ink.py",
+      "sourceSha256": "3fc321e389f7d60e4c89635e8b12ce8d386c1613692811a5a3b006c3d7bd9e2d"
+    },
+    {
+      "source": "tools/local-viseme-compositor/derive_blink_cels_from_open.py",
+      "target": "runtime/local-viseme-compositor/derive_blink_cels_from_open.py",
+      "sourceSha256": "7f7b5ba70dea61b8f86a96579ee6e065714cb4bb8609be75561ad1496f5febd2"
+    },
+    {
+      "source": "tools/local-viseme-compositor/opaque_blink_v1.py",
+      "target": "runtime/local-viseme-compositor/opaque_blink_v1.py",
+      "sourceSha256": "e1fdec2fbe5fb3d490da328129bc10808aa371d5450440beded29995632aa085"
+    },
+    {
+      "source": "tools/local-viseme-compositor/build_face_binding.py",
+      "target": "runtime/local-viseme-compositor/build_face_binding.py",
+      "sourceSha256": "c1528e4b33095f67b9154f781b91fde6de166fdbf3c16fa775a26efad49e3783"
+    },
+    {
+      "source": "tools/local-viseme-compositor/place_feature_scene_layer.py",
+      "target": "runtime/local-viseme-compositor/place_feature_scene_layer.py",
+      "sourceSha256": "106774bd6af5b7905b63c68010b460cdd52c9f6ab3b3653cbf31b3dc000b097a"
+    },
+    {
+      "source": "tools/local-viseme-compositor/split_imagegen_atlas.py",
+      "target": "runtime/local-viseme-compositor/split_imagegen_atlas.py",
+      "sourceSha256": "3d51b51d1b398f94a585951679c8424eeb6ef2d9eec0be5b59c78beff518a419"
+    },
+    {
+      "source": "tools/local-viseme-compositor/proof_registered_mouth.py",
+      "target": "runtime/local-viseme-compositor/proof_registered_mouth.py",
+      "sourceSha256": "66e61552ecb027ea2c60feb821f113a8e3f51583bad96b3a8387a8c402dfe9d8"
+    },
+    {
+      "source": "tools/local-viseme-compositor/extract_mouth_difference.py",
+      "target": "runtime/local-viseme-compositor/extract_mouth_difference.py",
+      "sourceSha256": "36abaf4b35cfe00540b91910a7a547706d1f31d73d665dc0c1cb6df68016732d"
+    },
+    {
+      "source": "tools/local-viseme-compositor/test_viseme_hysteresis.py",
+      "target": "runtime/local-viseme-compositor/test_viseme_hysteresis.py",
+      "sourceSha256": "bbb01f53d17a3e9a2130f8ada6101feb9f5450282c267095b552cd30391e0a02"
+    },
+    {
+      "source": "tools/local-viseme-compositor/native_audio_timeline.py",
+      "target": "runtime/local-viseme-compositor/native_audio_timeline.py",
+      "sourceSha256": "e8e141cc7d669fc6c6f86864f821c53bdd4968549227c7a86584c06bcbdc98da"
+    },
+    {
+      "source": "tools/local-viseme-compositor/compare_anatomy_landmarks.py",
+      "target": "runtime/local-viseme-compositor/compare_anatomy_landmarks.py",
+      "sourceSha256": "d6ff980a6033e1f7a6b2026b8fb544809f9ed040b569005baec6a407bfb8fc66"
+    },
+    {
+      "source": "tools/local-viseme-compositor/composite_feature_layers.py",
+      "target": "runtime/local-viseme-compositor/composite_feature_layers.py",
+      "sourceSha256": "cf008b6f79631aadc8d5a322830e413c61206fe8100a3f2507816854c4fb2bbc"
+    },
+    {
+      "source": "tools/local-viseme-compositor/entry_blink_override.py",
+      "target": "runtime/local-viseme-compositor/entry_blink_override.py",
+      "sourceSha256": "1505232641ce4d80e50cf15171603cac073eecad2cd8dece73525cb1ef7949ae"
+    },
+    {
+      "source": "tools/local-viseme-compositor/split_registered_bands.py",
+      "target": "runtime/local-viseme-compositor/split_registered_bands.py",
+      "sourceSha256": "547345cc5d353b584cbceaeec4b079c52d5435d7606a604229eda753487154fd"
+    },
+    {
+      "source": "tools/local-viseme-compositor/verify_exported_viseme_states.py",
+      "target": "runtime/local-viseme-compositor/verify_exported_viseme_states.py",
+      "sourceSha256": "ba5d97be04d237950625d2992de9876af1aeead66940c78a9cd83303499d3249"
+    },
+    {
+      "source": "tools/comic-release/doctor.py",
+      "target": "runtime/doctor.py",
+      "sourceSha256": "4d9709236799d24ae08b5ac6b9b91df63183fa5022b622f83bd603e25f30fc67"
+    },
+    {
+      "source": "tools/comic-release/run_audio.py",
+      "target": "runtime/run_audio.py",
+      "sourceSha256": "9bebe11b52a3f30dca8e2098447c57e29eb7de1fe537ec88204174def60a9087"
+    },
+    {
+      "source": "tools/comic-release/template/README.md",
+      "target": "examples/remotion/README.md",
+      "sourceSha256": "983850590ea4018b8a0271e819954788572afa8356db1f9f764469ef0d30d7bc"
+    },
+    {
+      "source": "tools/comic-release/template/timeline.json",
+      "target": "examples/remotion/timeline.json",
+      "sourceSha256": "5e9dcc538ab7ccc4de50ab6ff582a8d093d7d7ffcd9b4c565fccb97e2b2827d8"
+    },
+    {
+      "source": "tools/comic-release/template/index.jsx",
+      "target": "examples/remotion/index.jsx",
+      "sourceSha256": "279c8e6c9830de6df5f30fa7936bf168c73e60319d3e17da834162a62b477f75"
+    },
+    {
+      "source": "assets/characters/CHARACTER-LICENSE.md",
+      "target": "assets/characters/CHARACTER-LICENSE.md",
+      "sourceSha256": "c06ea27bfa32e614547faa3e7e8efe12190bd458d5f6f67e651463fcdca44d6b"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/manifest.json",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/manifest.json",
+      "sourceSha256": "5740051246671b053aa1085768d8851d1aa605b4d9ff7b69dd6734af4004c653"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/manifest.json",
+      "target": "assets/characters/victor/head-derived-features/front/manifest.json",
+      "sourceSha256": "be47822991fc14d4c4871ce53d7040d0bf541a1dd5fcf701c82bc3f5b287c90b"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/geometry.json",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/geometry.json",
+      "sourceSha256": "12698e3aeb0eb86644deb56ce2f5f56981e483dbd2031f3af5f9a80ded9984f1"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/O.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/O.png",
+      "sourceSha256": "9d31a311c2e24d7fe237f35bb2f4eda051e46ac4f6f5ad9ca4301de9bdcc1849"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/EE.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/EE.png",
+      "sourceSha256": "23e7fb53a543b7b00e9a0a958f32ab124560de34b8d21b3be19eff4b3f3350b0"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/manifest.json",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/manifest.json",
+      "sourceSha256": "4148d28ae7dcf2d85b50e1529a4fb4feb5eaa4057d0eeb088a8b97d8e027a2f1"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/MBP.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/MBP.png",
+      "sourceSha256": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/U.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/U.png",
+      "sourceSha256": "6535ce0c448702f5fbf809cc509f3c43ccc365ccfcd609d21f3a6aacfb2d0cbd"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/extraction.json",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/extraction.json",
+      "sourceSha256": "d8d78c58fca884279c47275617660b2372f5155cd50af77474b5be7e1af0abb4"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/REST.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/REST.png",
+      "sourceSha256": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/mouth/AH.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/mouth/AH.png",
+      "sourceSha256": "c8604e2983abc623f7387ecaaa8c2635208d6a2efceb0fb58c8d3300f14fa0aa"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/eyes/CLOSED.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/eyes/CLOSED.png",
+      "sourceSha256": "287caec31f732ec5904170f10b6af10dba266ed5837763393a63618c24c5c088"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/eyes/HALF.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/eyes/HALF.png",
+      "sourceSha256": "8a353708280f669fa616ab3c449f6fc03357db565badce6062df73b9c0241bf5"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/eyes/extraction.json",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/eyes/extraction.json",
+      "sourceSha256": "1f2db9c99bd56454a0f174bdd946dbf5b681c0d911c45a9256182af3c6dc31e2"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/three-quarter/eyes/OPEN.png",
+      "target": "assets/characters/victor/head-derived-features/three-quarter/eyes/OPEN.png",
+      "sourceSha256": "6a47769821014140bc3d1175cc10ff273ed9ae2d1116d57986c95bf868a55d58"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/geometry.json",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/geometry.json",
+      "sourceSha256": "fd7e733d128c33243f9f9a5494f151e63776918c68b89ad087845a0ea3c31c8d"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/O.png",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/O.png",
+      "sourceSha256": "f948c80fb5fa198d13874df373a3a2e1d5bd2c889b7bed095cb8f69526bb47ca"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/EE.png",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/EE.png",
+      "sourceSha256": "634b41ca9a307c76570696ec31143c04614d36a07e700fff60db0ad9dd13d4bf"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/MBP.png",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/MBP.png",
+      "sourceSha256": "8b19f08d940d3ac20a44e5d40178b21d1c414c9ef8bf268c9128989bb40965ef"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/U.png",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/U.png",
+      "sourceSha256": "1dbdc5639f01e75217108945ec6d0394b54b03530d67160a1b9218bb0433043a"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/extraction.json",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/extraction.json",
+      "sourceSha256": "63e03f4c0a349a29e9f7338cca9bc92dbd957a6864cc5ba2426e77fc4dde6804"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/REST.png",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/REST.png",
+      "sourceSha256": "8b19f08d940d3ac20a44e5d40178b21d1c414c9ef8bf268c9128989bb40965ef"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/mouth/AH.png",
+      "target": "assets/characters/victor/head-derived-features/front/mouth/AH.png",
+      "sourceSha256": "aca686abd8ff398b9d0c118f9d6ebdce13eb77f9e1a02cc539a325590c094455"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/eyes/CLOSED.png",
+      "target": "assets/characters/victor/head-derived-features/front/eyes/CLOSED.png",
+      "sourceSha256": "318c86027464e9dcaaff5176a2bd9b4ffbd6bd59d9850312d6edef4acc0b8995"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/eyes/HALF.png",
+      "target": "assets/characters/victor/head-derived-features/front/eyes/HALF.png",
+      "sourceSha256": "a745fc9fe13cb50b53b51f402114c100165bdefc46ec8266347dd5350501b65f"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/eyes/extraction.json",
+      "target": "assets/characters/victor/head-derived-features/front/eyes/extraction.json",
+      "sourceSha256": "50da1fb02b7b4368fb2c066c5ddc2b150f5bd08f41328781c25dddda41d0fb54"
+    },
+    {
+      "source": "assets/characters/victor/head-derived-features/front/eyes/OPEN.png",
+      "target": "assets/characters/victor/head-derived-features/front/eyes/OPEN.png",
+      "sourceSha256": "3a011ddba150a4a744756d92623ecb0bc908c8adfcabd1955aab6017c578b37d"
+    },
+    {
+      "source": "assets/characters/victor/Victor母版提示词.md",
+      "target": "assets/characters/victor/Victor母版提示词.md",
+      "sourceSha256": "d39469883bc2c7ff149b49bf9a3ee8f3adc4f805e5526afef69a7b00d0569861"
+    },
+    {
+      "source": "assets/characters/victor/Victor角色母版_v4.0_日漫风格.png",
+      "target": "assets/characters/victor/Victor角色母版_v4.0_日漫风格.png",
+      "sourceSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4"
+    },
+    {
+      "source": "assets/characters/victor/Victor_角色卡_v1.3.md",
+      "target": "assets/characters/victor/Victor_角色卡_v1.3.md",
+      "sourceSha256": "40c114e89058031a38fe505bdbb0959e14682641405aec8b277787ef616e532b"
+    },
+    {
+      "source": "assets/characters/victor/measurements/face-proportions.json",
+      "target": "assets/characters/victor/measurements/face-proportions.json",
+      "sourceSha256": "56846b198fbf9bb5ab949b0bcb892b244c9aa03352fd3879ea3cee0acaf7f3e8"
+    },
+    {
+      "source": "assets/characters/victor/measurements/performance.json",
+      "target": "assets/characters/victor/measurements/performance.json",
+      "sourceSha256": "b21c2ea8043c4c97a3f4412c246870bee7f9ad99440589947e99efba5b38ff8d"
+    },
+    {
+      "source": "assets/characters/victor/measurements/landmark-source.json",
+      "target": "assets/characters/victor/measurements/landmark-source.json",
+      "sourceSha256": "d6d4d4bc92cbce47a5776c52afb0cd5a75b224c0a6ce4c8f48d093c873e6da29"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/manifest.json",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/manifest.json",
+      "sourceSha256": "807c60615bd51a041b3a994e412c91c35cc41cff288e052596776eb93a600f94"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/manifest.json",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/manifest.json",
+      "sourceSha256": "ca5947ebb2826a596a8e6884ef158968409726fd879623985fe3661342659b9f"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/geometry.json",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/geometry.json",
+      "sourceSha256": "edda29f7cc04d4d0759130a62fb252799487dd8a555ce28f489533afc952abc1"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/O.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/O.png",
+      "sourceSha256": "ece4d887431a7417138e9dd0cd970ab2629fc93d796d106f2f54c2fec381ce52"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/EE.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/EE.png",
+      "sourceSha256": "23977d1636c288879a303524cb931e9664be6f5d67f02c670def95c18c695067"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/MBP.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/MBP.png",
+      "sourceSha256": "73d41f35e37a14ff79a12054a8ff7eeaac2d420b1e1e974793b457abd0e07562"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/U.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/U.png",
+      "sourceSha256": "5145c0c59539a4d102f90fdd8ba390619f74869065f89dead0d5ee0c347ac3e5"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/REST.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/REST.png",
+      "sourceSha256": "6c39f21dce57b41a7efdf1bae59b910257cef6142ab7d3fefa5c54d46e38d503"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/AH.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/AH.png",
+      "sourceSha256": "485d619512963f80a3b1dbeae5598f1711885d95f9e42b33959790ffa2739c35"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/geometry.json",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/geometry.json",
+      "sourceSha256": "84aa18e388f8e84fa9cedce97e158c461df2bef62405b577b6e5e76a95367876"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/O.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/O.png",
+      "sourceSha256": "35c4d11cfc345f58423c5568b6442363268138f5231454a491af6bab64fd4b5a"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/EE.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/EE.png",
+      "sourceSha256": "911406e968b85195aa163022bb0c1d51cccba2232cbf9dc6524fc91abac9f728"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/MBP.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/MBP.png",
+      "sourceSha256": "c90becb2d322cdbc42f3c44b73f8cf47963657f582b08f18b2004dcac5625be0"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/U.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/U.png",
+      "sourceSha256": "37803a1991622d194785fb9c967782c9702b66f8188a68c758b694228750a7d2"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/REST.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/REST.png",
+      "sourceSha256": "b2861a714e113a4453f0a4def8b1eaa2101798162d783ac4d3e2c9bf8055484e"
+    },
+    {
+      "source": "assets/characters/li-principal/facial-features-v2.0/front/mouth/AH.png",
+      "target": "assets/characters/li-principal/facial-features-v2.0/front/mouth/AH.png",
+      "sourceSha256": "c1fe016e392d45e65b557d4894dd4d41692f0d85abbb6020ec61fa34d344a1d9"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/three-quarter/manifest.json",
+      "target": "assets/characters/li-principal/eye-library-v1.0/three-quarter/manifest.json",
+      "sourceSha256": "8ae70168b50f0f8876717d3f828a980107679bc3e57af4bf18126f32b51a18a8"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/front/manifest.json",
+      "target": "assets/characters/li-principal/eye-library-v1.0/front/manifest.json",
+      "sourceSha256": "7548f885f99a9a32bb3afdf001e2c9943a0d41716c408505fb4f1720df6494e3"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/CLOSED.png",
+      "target": "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/CLOSED.png",
+      "sourceSha256": "808134bf377af2fcee8369fb7844c3119d3311e9d1a74b28cb7dd35276283523"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/HALF.png",
+      "target": "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/HALF.png",
+      "sourceSha256": "bad19aa0f6fa467cfc7fefaad84f3ea96a21b1a30d78a141d3cd89a78fcda7db"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/OPEN.png",
+      "target": "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/OPEN.png",
+      "sourceSha256": "7436800ee7290650ffd1c5fb169c59d8adde2974876f4e2481a648ff0468aff1"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/front/eyes/CLOSED.png",
+      "target": "assets/characters/li-principal/eye-library-v1.0/front/eyes/CLOSED.png",
+      "sourceSha256": "3a99f7b59d429762b1d6d1d3840972f74c6f2bda3f40cdaa52aca74c6f4604dd"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/front/eyes/HALF.png",
+      "target": "assets/characters/li-principal/eye-library-v1.0/front/eyes/HALF.png",
+      "sourceSha256": "082dc30143d761d2fa51d6867adb2c35e5bac2a9861846923a4148253cbce416"
+    },
+    {
+      "source": "assets/characters/li-principal/eye-library-v1.0/front/eyes/OPEN.png",
+      "target": "assets/characters/li-principal/eye-library-v1.0/front/eyes/OPEN.png",
+      "sourceSha256": "0e6a2e31e8e71acfdc8de525578a0f769009e7f56a28774aebc9e30034aa4eb8"
+    },
+    {
+      "source": "assets/characters/li-principal/李校长_角色卡_v1.0.md",
+      "target": "assets/characters/li-principal/李校长_角色卡_v1.0.md",
+      "sourceSha256": "841c2c64972763e57f292bdc94bf4ca3b8166742c5335dc2cb6ed92d0ff7acdc"
+    },
+    {
+      "source": "assets/characters/li-principal/李校长_角色母版_v1.0_日漫风格.png",
+      "target": "assets/characters/li-principal/李校长_角色母版_v1.0_日漫风格.png",
+      "sourceSha256": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7"
+    },
+    {
+      "source": "assets/characters/li-principal/measurements/face-proportions.json",
+      "target": "assets/characters/li-principal/measurements/face-proportions.json",
+      "sourceSha256": "e935eeb60838fa02cc71a6de267dd730d57c014c491fd777e93d8efccb2b2eeb"
+    },
+    {
+      "source": "assets/characters/li-principal/measurements/performance.json",
+      "target": "assets/characters/li-principal/measurements/performance.json",
+      "sourceSha256": "83f841c71708f0cba1b151c0fb1e4b86cc66624e30fff8ba71093523eeb6801b"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/approval.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/approval.json",
+      "sourceSha256": "628af15fa8d19ae0f663228295decd5327cda3150ee72fbaa7e3f911a2a633ec"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/manifest.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/manifest.json",
+      "sourceSha256": "58ae13475845c7059b8e01a612de96a131bbb37e1159bcc8046c3efca221a124"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/manifest.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/manifest.json",
+      "sourceSha256": "84cd4102967904012e0c88b77ee5fd3eb48a75d7bc6c3f1f5e53f868a893ada4"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/geometry.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/geometry.json",
+      "sourceSha256": "5ff6081c02b88c6bedd0e1769fa52393ce56320892927a60f6a3e25777fc26bc"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/O.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/O.png",
+      "sourceSha256": "bd15e045ce1c086089d1063cb219277d908ffebba38099e44e1942f2e792b41a"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/EE.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/EE.png",
+      "sourceSha256": "912d9c0e8395d3623326fa91930435427f02d198d3a6ecaae9bccb4993e7e40f"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/MBP.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/MBP.png",
+      "sourceSha256": "5e5e43705d9d0e200cbe2f9306bb69a5e6efd6a03193379c5fe4b22941f4bc57"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/U.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/U.png",
+      "sourceSha256": "013943e38e6aa087254385531ee98578ee36461777463aa65c42b59db009b049"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/extraction.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/extraction.json",
+      "sourceSha256": "96aa72b5e5224c033d80bca0c336a3b14c9a69bff4d08428dd423d1afea622e3"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/REST.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/REST.png",
+      "sourceSha256": "6465b7a0ff3c238a9ff2ebf21858022f6baba04e5322294a3a6f491f3464e91a"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/AH.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/AH.png",
+      "sourceSha256": "2a061428c82f7631f92f84a7d4cd3b495a2d15e9fcf7025ecbbdafa71b1f0929"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/CLOSED.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/CLOSED.png",
+      "sourceSha256": "ec43d22cbf42e3fbead58d1a612ba35c9c223023571178e106e67a7556c89e4b"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/HALF.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/HALF.png",
+      "sourceSha256": "28539674338ea5abe55504e6ee201868ed6e6773071201dcc332826471183acf"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/extraction.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/extraction.json",
+      "sourceSha256": "b6dca537f0c86c5867987ab10dfad899ae46f23128464207f8521a5141cca4ba"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/OPEN.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/OPEN.png",
+      "sourceSha256": "12242e6997fc0ee427216987ffc561d17a1583d17e350503dbaad6e61e9d1180"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/geometry.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/geometry.json",
+      "sourceSha256": "ea3baae4e6317695eceac9d45e60d851a01ab369bdf319af8cab29e6e5bacbc2"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/O.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/O.png",
+      "sourceSha256": "dbb7d27bb7f46357bef59ac89263d397bae971829108280abfd3b8733f73351d"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/EE.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/EE.png",
+      "sourceSha256": "497d285ceea8f207dea8aa8780f0512bed11cd18abe0ffb866b767b1226fdfdf"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/MBP.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/MBP.png",
+      "sourceSha256": "abcc96f97ce5e7a44fb9680f35e1012de3c7f4e777a818c1a58225e1f92bb822"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/U.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/U.png",
+      "sourceSha256": "b4e3bbb88e5417362f6285b4a621d57172b3fb87af791699002cd2e3b489145f"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/extraction.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/extraction.json",
+      "sourceSha256": "58bad0855f84f927b4b43554569e15d36d3829054cd7bfb518b3acc372ab6936"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/REST.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/REST.png",
+      "sourceSha256": "9562fc8079ae602dd093d272773f8f88b40f7b0cc9828f41cd059afacceafb46"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/AH.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/AH.png",
+      "sourceSha256": "9d8393fed0bba84bc775273b2fdb8cac9dea6507b93b19d04940cb43bd642035"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/CLOSED.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/CLOSED.png",
+      "sourceSha256": "014715f30b04892742095f11e6d8485f9179beb2236589dd23258e28a67f0948"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/HALF.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/HALF.png",
+      "sourceSha256": "48e4222f9ed15e7237b5414871d7d217b9ee89090f41b98b49e0f655bfa037f8"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/extraction.json",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/extraction.json",
+      "sourceSha256": "1cb840c215ec7dc61c5c686e507bf5758223f952459b8b65c85f12a2e08414dd"
+    },
+    {
+      "source": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/OPEN.png",
+      "target": "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/OPEN.png",
+      "sourceSha256": "77e598124ebdee81964ab6ac6132cdb143b32cfd10fa3ca9fed9a1514f6a26c5"
+    },
+    {
+      "source": "assets/characters/guo-teacher/郭老师_角色卡_v1.0.md",
+      "target": "assets/characters/guo-teacher/郭老师_角色卡_v1.0.md",
+      "sourceSha256": "9007211768d0673f17cbd9e07f7b6881bad05ff8c48ef7c634a6adbfda6642ba"
+    },
+    {
+      "source": "assets/characters/guo-teacher/郭老师_角色母版_v1.0_日漫风格.png",
+      "target": "assets/characters/guo-teacher/郭老师_角色母版_v1.0_日漫风格.png",
+      "sourceSha256": "690948c4f88c4b3358ee8323d2d1b3d20d510866c99554989ced15fc81848059"
+    },
+    {
+      "source": "assets/characters/guo-teacher/measurements/face-proportions.json",
+      "target": "assets/characters/guo-teacher/measurements/face-proportions.json",
+      "sourceSha256": "b29c14ace1958a66ac57d0679ab02bbf60c34803f35ed59d0d3bfb874ab0608c"
+    },
+    {
+      "source": "assets/characters/guo-teacher/measurements/performance.json",
+      "target": "assets/characters/guo-teacher/measurements/performance.json",
+      "sourceSha256": "2476aacd1bf90b8611ee765c5d30fc250c694375dd8750b8def6063aa42ec34f"
+    },
+    {
+      "source": "assets/characters/guo-teacher/measurements/landmark-source.json",
+      "target": "assets/characters/guo-teacher/measurements/landmark-source.json",
+      "sourceSha256": "743e4aca2e07d07a4777b8856b678b94790dee42b595cd5ea2380d93351ae061"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/manifest.json",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/manifest.json",
+      "sourceSha256": "f0650af8dac7d3d3df92775bdc33fe39cb9fcbce4e9e47361d4e6f7d2f6d0037"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/manifest.json",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/manifest.json",
+      "sourceSha256": "2ae90de9f4b90d8b5633036cfcb22624ab049e30a87dab1546ada59ec9609bbc"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/geometry.json",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/geometry.json",
+      "sourceSha256": "9389fb3f54d598e6f5bc668948c13e7e2b6079deb0b374d9adb43b5607d90bfb"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/O.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/O.png",
+      "sourceSha256": "117ee1d3adeb8351f2f2e8950c841f7587dba55973c12b5608b14adb44833eae"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/EE.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/EE.png",
+      "sourceSha256": "874deba34a4c9b6503f1d6cbb00499a240ca1bc660beae06f453deb722e64099"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/MBP.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/MBP.png",
+      "sourceSha256": "5012526cc067fc0e8aa6bc0dc2308fc0b69eddec693a2f533f31371d89d6e7cb"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/U.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/U.png",
+      "sourceSha256": "74317a8b6a53b631eac0d550ab40fa7c9a26ff1002a1241ba795bf72e9c6b3e7"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/REST.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/REST.png",
+      "sourceSha256": "36959f0d5ae1a218261601e12a505d4a94bd45c0bdd02d9cfb8663d29f83bf58"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/AH.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/AH.png",
+      "sourceSha256": "8facfeae88645517d3d4f312ea6865d5667d595f929f387c65b8e6625ec033ab"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/geometry.json",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/geometry.json",
+      "sourceSha256": "4d63fdab11a1b881a3dc3502638b8d9b63c0f1092284a9fd528150523fbc912d"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/O.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/O.png",
+      "sourceSha256": "22b7dcd7af47318f42ee8a793f531e2896f8645e6ad8de4ce0dc8bd752a2d59c"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/EE.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/EE.png",
+      "sourceSha256": "12962c29c06d54a7b0cda10d9f5afce00d07f8f44fe373028097243c0f844b76"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/MBP.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/MBP.png",
+      "sourceSha256": "50a2199b5e7fb8b6c51eaa8646b920a4ec50acbf220a3d208b1cf4e2fda0b0c3"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/U.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/U.png",
+      "sourceSha256": "dbac1f43fbd786b6eb29fa9eddb28bd908dc24735ae3bdc0e9e258bb9a535461"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/REST.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/REST.png",
+      "sourceSha256": "fa1ba94e17b9a53975ab8bcb99581b0ec1948f936bc488924c538769434d229e"
+    },
+    {
+      "source": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/AH.png",
+      "target": "assets/characters/chen-manager/facial-features-v3.0/front/mouth/AH.png",
+      "sourceSha256": "4c31675290e0653941da0cf15c145e0292b23ceaa3dcd13709b39de26317fdce"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/manifest.json",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/manifest.json",
+      "sourceSha256": "4c11ad74c9af3a40ea863c37599a4eea49535d16252e008ebdb572cff6409375"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/front/manifest.json",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/front/manifest.json",
+      "sourceSha256": "b901c4c0acd102d1716189d704ae9dccd8a860c7f59643f989583e395b446f7b"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/CLOSED.png",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/CLOSED.png",
+      "sourceSha256": "4e425dd99cb4898a075409eeca990e768cc6f5cd538878c386c9594c28348bee"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/HALF.png",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/HALF.png",
+      "sourceSha256": "ecf051ccccdb51f4e8e2b9f2769b7ef1e93a358900403d4cff9fbbf5f8cc4626"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/OPEN.png",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/OPEN.png",
+      "sourceSha256": "bebb8535136056c93fa74d845b68cee21132ea449f1e0ca433a9a4aa8d240cfd"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/front/eyes/CLOSED.png",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/front/eyes/CLOSED.png",
+      "sourceSha256": "ef46fe9ddc58a2cbc09c9000adff82f2c3ad28218c50db2ef807884ca4ef917c"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/front/eyes/HALF.png",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/front/eyes/HALF.png",
+      "sourceSha256": "868f61953af5fb9fdb858b7793103c09fa29754095051c63c96311365c42adc1"
+    },
+    {
+      "source": "assets/characters/chen-manager/eye-library-v1.0/front/eyes/OPEN.png",
+      "target": "assets/characters/chen-manager/eye-library-v1.0/front/eyes/OPEN.png",
+      "sourceSha256": "9439fe9707aeb0871dc1adbd7e322df753a0cdc6d5c81b506fd7d81147710b59"
+    },
+    {
+      "source": "assets/characters/chen-manager/陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "target": "assets/characters/chen-manager/陈经理_角色母版_v1.2_发福鱼尾纹.png",
+      "sourceSha256": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce"
+    },
+    {
+      "source": "assets/characters/chen-manager/陈经理_角色卡_v1.2.1.md",
+      "target": "assets/characters/chen-manager/陈经理_角色卡_v1.2.1.md",
+      "sourceSha256": "050ba671b5f20fc616f06de3c6080e17191f80e67b8a96ddf1ebb37c10aabdb6"
+    },
+    {
+      "source": "assets/characters/chen-manager/measurements/face-proportions.json",
+      "target": "assets/characters/chen-manager/measurements/face-proportions.json",
+      "sourceSha256": "f65253daaa05658c9bdfc8608eae4cf6af0cf94138d2f144bf99ee4858354df4"
+    },
+    {
+      "source": "assets/characters/chen-manager/measurements/performance.json",
+      "target": "assets/characters/chen-manager/measurements/performance.json",
+      "sourceSha256": "3487911a84617adb2465a7d4d67657d3b52bfc24bf10d429573bd4e07ef47a5b"
+    }
+  ],
+  "files": {
+    ".gitignore": "d4a905d1c41dfc2824b3d0d2e62ce40da627dcbeb2c703c476d6438493de6d2d",
+    "LICENSE": "08673165a959867ea7acb7db26c090406d9a71e08128cfa0773b789825aee557",
+    "README.md": "22c8a1dd084f81dd80aed41bb7795e8725fe204c01f9eedd750fa38d5d67bc27",
+    "SKILL.md": "bfc30699e77d3f3273310988c5fbf44b0528992bdad2fe80388bafc1cb5ff995",
+    "agents/openai.yaml": "11e8ab36a4c5fecb17d93f12411723c54bc114d9ea2cce6434635c3ef8ff46d3",
+    "assets/characters/CHARACTER-LICENSE.md": "c06ea27bfa32e614547faa3e7e8efe12190bd458d5f6f67e651463fcdca44d6b",
+    "assets/characters/catalog.json": "db342ae28fbe3008c949e74dfbfa427b9559b6f11f3d0998ec3fb23f7621d901",
+    "assets/characters/chen-manager/eye-library-v1.0/front/eyes/CLOSED.png": "ef46fe9ddc58a2cbc09c9000adff82f2c3ad28218c50db2ef807884ca4ef917c",
+    "assets/characters/chen-manager/eye-library-v1.0/front/eyes/HALF.png": "868f61953af5fb9fdb858b7793103c09fa29754095051c63c96311365c42adc1",
+    "assets/characters/chen-manager/eye-library-v1.0/front/eyes/OPEN.png": "9439fe9707aeb0871dc1adbd7e322df753a0cdc6d5c81b506fd7d81147710b59",
+    "assets/characters/chen-manager/eye-library-v1.0/front/manifest.json": "ebe3bda30cecfca3cc6108dd07f6c74b496380aaff622a7a52a1fa8d9ddd6847",
+    "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/CLOSED.png": "4e425dd99cb4898a075409eeca990e768cc6f5cd538878c386c9594c28348bee",
+    "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/HALF.png": "ecf051ccccdb51f4e8e2b9f2769b7ef1e93a358900403d4cff9fbbf5f8cc4626",
+    "assets/characters/chen-manager/eye-library-v1.0/three-quarter/eyes/OPEN.png": "bebb8535136056c93fa74d845b68cee21132ea449f1e0ca433a9a4aa8d240cfd",
+    "assets/characters/chen-manager/eye-library-v1.0/three-quarter/manifest.json": "0b8b805281efed4220c61b14f458d43ce654722c049fdcf63bce16720b35a844",
+    "assets/characters/chen-manager/facial-features-v3.0/front/manifest.json": "5fbb55ad5cb5ad50ec32e1dd279264c86efbf6a0c3361bbddc128b3178e43f1b",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/AH.png": "4c31675290e0653941da0cf15c145e0292b23ceaa3dcd13709b39de26317fdce",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/EE.png": "12962c29c06d54a7b0cda10d9f5afce00d07f8f44fe373028097243c0f844b76",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/MBP.png": "50a2199b5e7fb8b6c51eaa8646b920a4ec50acbf220a3d208b1cf4e2fda0b0c3",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/O.png": "22b7dcd7af47318f42ee8a793f531e2896f8645e6ad8de4ce0dc8bd752a2d59c",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/REST.png": "fa1ba94e17b9a53975ab8bcb99581b0ec1948f936bc488924c538769434d229e",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/U.png": "dbac1f43fbd786b6eb29fa9eddb28bd908dc24735ae3bdc0e9e258bb9a535461",
+    "assets/characters/chen-manager/facial-features-v3.0/front/mouth/geometry.json": "1399e03b6cc783d3e17f3b260c06f9a37c3a951e1ba1dc37be6f6d3e3c1e9f9a",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/manifest.json": "2bcbbf262ed38c6a2b403ca047573a8673afd958ebf0aef97df26533ed45bbda",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/AH.png": "8facfeae88645517d3d4f312ea6865d5667d595f929f387c65b8e6625ec033ab",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/EE.png": "874deba34a4c9b6503f1d6cbb00499a240ca1bc660beae06f453deb722e64099",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/MBP.png": "5012526cc067fc0e8aa6bc0dc2308fc0b69eddec693a2f533f31371d89d6e7cb",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/O.png": "117ee1d3adeb8351f2f2e8950c841f7587dba55973c12b5608b14adb44833eae",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/REST.png": "36959f0d5ae1a218261601e12a505d4a94bd45c0bdd02d9cfb8663d29f83bf58",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/U.png": "74317a8b6a53b631eac0d550ab40fa7c9a26ff1002a1241ba795bf72e9c6b3e7",
+    "assets/characters/chen-manager/facial-features-v3.0/three-quarter/mouth/geometry.json": "ee175078e51c9faa1abf79bbbd3ede2c3d397310ea09008439b6a693793f8faf",
+    "assets/characters/chen-manager/measurements/face-proportions.json": "df661179253a19fbe3db123b23a419fb2dbc11326741009970893b193815c9fb",
+    "assets/characters/chen-manager/measurements/performance.json": "befdfeeb3858ac327891eceb39150e9420e64b4d5dc53c9d727ee684228c3a7c",
+    "assets/characters/chen-manager/陈经理_角色卡_v1.2.1.md": "5496d5d88fe7ce3ec17a560c7397d43450f66d0c915d3c0619f0007ba40416ec",
+    "assets/characters/chen-manager/陈经理_角色母版_v1.2_发福鱼尾纹.png": "b4fc3114853fbefcd97d97e330a913fd7d430c8dac70146baf41c8643bf2e6ce",
+    "assets/characters/guo-teacher/facial-features-v3.0/approval.json": "67b2c3f3ba575e6d79782b71d8a9c8c1054554ffd3cd709853c2fbd2e5307b06",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/CLOSED.png": "014715f30b04892742095f11e6d8485f9179beb2236589dd23258e28a67f0948",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/HALF.png": "48e4222f9ed15e7237b5414871d7d217b9ee89090f41b98b49e0f655bfa037f8",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/OPEN.png": "77e598124ebdee81964ab6ac6132cdb143b32cfd10fa3ca9fed9a1514f6a26c5",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/eyes/extraction.json": "a53a0b28d20ffd143b42e77c1c90819c17fd2c79c23c0f41668c519b9d88bc8b",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/manifest.json": "c55c5196d7daee8693dba4d043cad2b9a877b3adfc9d512ee127cbafbb7e9511",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/AH.png": "9d8393fed0bba84bc775273b2fdb8cac9dea6507b93b19d04940cb43bd642035",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/EE.png": "497d285ceea8f207dea8aa8780f0512bed11cd18abe0ffb866b767b1226fdfdf",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/MBP.png": "abcc96f97ce5e7a44fb9680f35e1012de3c7f4e777a818c1a58225e1f92bb822",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/O.png": "dbb7d27bb7f46357bef59ac89263d397bae971829108280abfd3b8733f73351d",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/REST.png": "9562fc8079ae602dd093d272773f8f88b40f7b0cc9828f41cd059afacceafb46",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/U.png": "b4e3bbb88e5417362f6285b4a621d57172b3fb87af791699002cd2e3b489145f",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/extraction.json": "835097f321439355de2918c45229d30d2394c5072a6711dfe67524372bad800b",
+    "assets/characters/guo-teacher/facial-features-v3.0/front/mouth/geometry.json": "de9c72b1f5f2e336368ddabc0f1d38bec65175661b96a4a67f823db0cbc6d44f",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/CLOSED.png": "ec43d22cbf42e3fbead58d1a612ba35c9c223023571178e106e67a7556c89e4b",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/HALF.png": "28539674338ea5abe55504e6ee201868ed6e6773071201dcc332826471183acf",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/OPEN.png": "12242e6997fc0ee427216987ffc561d17a1583d17e350503dbaad6e61e9d1180",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/eyes/extraction.json": "6ebfcfd391262c2afd2479f313a6a92ac33e79d24c4d6d645c01550cd2a745d0",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/manifest.json": "41503f6f1134325f1024a5dfd525f761aa034319e7a73f493f6813383d45bf63",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/AH.png": "2a061428c82f7631f92f84a7d4cd3b495a2d15e9fcf7025ecbbdafa71b1f0929",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/EE.png": "912d9c0e8395d3623326fa91930435427f02d198d3a6ecaae9bccb4993e7e40f",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/MBP.png": "5e5e43705d9d0e200cbe2f9306bb69a5e6efd6a03193379c5fe4b22941f4bc57",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/O.png": "bd15e045ce1c086089d1063cb219277d908ffebba38099e44e1942f2e792b41a",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/REST.png": "6465b7a0ff3c238a9ff2ebf21858022f6baba04e5322294a3a6f491f3464e91a",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/U.png": "013943e38e6aa087254385531ee98578ee36461777463aa65c42b59db009b049",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/extraction.json": "8b85ed6931b87126b25b2330deeb4b83a4a461ff6dbc24d4f7b5aeae5d0983bc",
+    "assets/characters/guo-teacher/facial-features-v3.0/three-quarter/mouth/geometry.json": "57b51ff8cae619a8729d42627bc0bc78c94ce1805350610636b7a7ba9d319109",
+    "assets/characters/guo-teacher/measurements/face-proportions.json": "2255f4c5e8b86090462139caa8ddd8cc9b3e27359115f0b4a7508af3d67c508c",
+    "assets/characters/guo-teacher/measurements/landmark-source.json": "35c549f5dff06aab5b7b476d6436fab553afbfc33b8b5a2f72b61653c330f917",
+    "assets/characters/guo-teacher/measurements/performance.json": "8b145a0133c8348d791de1d84d166e57644c449a54eea25e407dfc2eefe01c50",
+    "assets/characters/guo-teacher/郭老师_角色卡_v1.0.md": "baeddaf296e7249bc0994f954de5dba09b4c1b50eff0eb474341897028d627e6",
+    "assets/characters/guo-teacher/郭老师_角色母版_v1.0_日漫风格.png": "690948c4f88c4b3358ee8323d2d1b3d20d510866c99554989ced15fc81848059",
+    "assets/characters/li-principal/eye-library-v1.0/front/eyes/CLOSED.png": "3a99f7b59d429762b1d6d1d3840972f74c6f2bda3f40cdaa52aca74c6f4604dd",
+    "assets/characters/li-principal/eye-library-v1.0/front/eyes/HALF.png": "082dc30143d761d2fa51d6867adb2c35e5bac2a9861846923a4148253cbce416",
+    "assets/characters/li-principal/eye-library-v1.0/front/eyes/OPEN.png": "0e6a2e31e8e71acfdc8de525578a0f769009e7f56a28774aebc9e30034aa4eb8",
+    "assets/characters/li-principal/eye-library-v1.0/front/manifest.json": "f91d04d5fc150a8c5bcb7638c561fb36fb33811a8624be710b3aa03d66af24e6",
+    "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/CLOSED.png": "808134bf377af2fcee8369fb7844c3119d3311e9d1a74b28cb7dd35276283523",
+    "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/HALF.png": "bad19aa0f6fa467cfc7fefaad84f3ea96a21b1a30d78a141d3cd89a78fcda7db",
+    "assets/characters/li-principal/eye-library-v1.0/three-quarter/eyes/OPEN.png": "7436800ee7290650ffd1c5fb169c59d8adde2974876f4e2481a648ff0468aff1",
+    "assets/characters/li-principal/eye-library-v1.0/three-quarter/manifest.json": "dbbe8025ac13b2defe674a2421aa1c68c02b7b6be711f217c28e5522d5dea8df",
+    "assets/characters/li-principal/facial-features-v2.0/front/manifest.json": "a9f1178fadd4126b4935db85723f41d8703470dcf39a68543a8b63a9dd22ed15",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/AH.png": "c1fe016e392d45e65b557d4894dd4d41692f0d85abbb6020ec61fa34d344a1d9",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/EE.png": "911406e968b85195aa163022bb0c1d51cccba2232cbf9dc6524fc91abac9f728",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/MBP.png": "c90becb2d322cdbc42f3c44b73f8cf47963657f582b08f18b2004dcac5625be0",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/O.png": "35c4d11cfc345f58423c5568b6442363268138f5231454a491af6bab64fd4b5a",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/REST.png": "b2861a714e113a4453f0a4def8b1eaa2101798162d783ac4d3e2c9bf8055484e",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/U.png": "37803a1991622d194785fb9c967782c9702b66f8188a68c758b694228750a7d2",
+    "assets/characters/li-principal/facial-features-v2.0/front/mouth/geometry.json": "5f1a32a7de472c75cdf347f49498ee3aa2222eaebf31b1d2eb136c0a46bd50fe",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/manifest.json": "3730c8350804f4bd911bb38f212d0700120f61ce934684d9f80c546c46b18562",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/AH.png": "485d619512963f80a3b1dbeae5598f1711885d95f9e42b33959790ffa2739c35",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/EE.png": "23977d1636c288879a303524cb931e9664be6f5d67f02c670def95c18c695067",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/MBP.png": "73d41f35e37a14ff79a12054a8ff7eeaac2d420b1e1e974793b457abd0e07562",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/O.png": "ece4d887431a7417138e9dd0cd970ab2629fc93d796d106f2f54c2fec381ce52",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/REST.png": "6c39f21dce57b41a7efdf1bae59b910257cef6142ab7d3fefa5c54d46e38d503",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/U.png": "5145c0c59539a4d102f90fdd8ba390619f74869065f89dead0d5ee0c347ac3e5",
+    "assets/characters/li-principal/facial-features-v2.0/three-quarter/mouth/geometry.json": "b3464212e1fca9c823941f965c4ffccd0245df7b8bda1a7d3678fd833119b2a6",
+    "assets/characters/li-principal/measurements/face-proportions.json": "35f83aa0f802b9cefd5821515846b2e7d7a5ebcf1d298af192a37fde91c1cad0",
+    "assets/characters/li-principal/measurements/performance.json": "bd639618db07af76c84287c8d5ce1613ef90d7a351cb8b62a63ed551f93e888a",
+    "assets/characters/li-principal/李校长_角色卡_v1.0.md": "017801effa91cf828b8b141c7fa1455cbf56263403ff7086a7fb44d51f742cee",
+    "assets/characters/li-principal/李校长_角色母版_v1.0_日漫风格.png": "552fafb9271a4a2acfc29f4a6c90afa361a0e39b24ecd69aa99e08acf3ffadc7",
+    "assets/characters/victor/Victor_角色卡_v1.3.md": "6f7e1980124720dd13458ffc0819f9cb6d0a3996784ae755b07ba95937f38e02",
+    "assets/characters/victor/Victor母版提示词.md": "d39469883bc2c7ff149b49bf9a3ee8f3adc4f805e5526afef69a7b00d0569861",
+    "assets/characters/victor/Victor角色母版_v4.0_日漫风格.png": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+    "assets/characters/victor/head-derived-features/front/eyes/CLOSED.png": "318c86027464e9dcaaff5176a2bd9b4ffbd6bd59d9850312d6edef4acc0b8995",
+    "assets/characters/victor/head-derived-features/front/eyes/HALF.png": "a745fc9fe13cb50b53b51f402114c100165bdefc46ec8266347dd5350501b65f",
+    "assets/characters/victor/head-derived-features/front/eyes/OPEN.png": "3a011ddba150a4a744756d92623ecb0bc908c8adfcabd1955aab6017c578b37d",
+    "assets/characters/victor/head-derived-features/front/eyes/extraction.json": "d5140af822ec3bbe3b0a09677efb789e8ed2a5e81d63ef813d3825bdb6cf8b0c",
+    "assets/characters/victor/head-derived-features/front/manifest.json": "f9f4c9b31cea1a83eade06a2ecc41b64f828aec37c8bc71a17a1340538ab24dd",
+    "assets/characters/victor/head-derived-features/front/mouth/AH.png": "aca686abd8ff398b9d0c118f9d6ebdce13eb77f9e1a02cc539a325590c094455",
+    "assets/characters/victor/head-derived-features/front/mouth/EE.png": "634b41ca9a307c76570696ec31143c04614d36a07e700fff60db0ad9dd13d4bf",
+    "assets/characters/victor/head-derived-features/front/mouth/MBP.png": "8b19f08d940d3ac20a44e5d40178b21d1c414c9ef8bf268c9128989bb40965ef",
+    "assets/characters/victor/head-derived-features/front/mouth/O.png": "f948c80fb5fa198d13874df373a3a2e1d5bd2c889b7bed095cb8f69526bb47ca",
+    "assets/characters/victor/head-derived-features/front/mouth/REST.png": "8b19f08d940d3ac20a44e5d40178b21d1c414c9ef8bf268c9128989bb40965ef",
+    "assets/characters/victor/head-derived-features/front/mouth/U.png": "1dbdc5639f01e75217108945ec6d0394b54b03530d67160a1b9218bb0433043a",
+    "assets/characters/victor/head-derived-features/front/mouth/extraction.json": "2d7f85d001e9baaa9270f7159e32999e32dc705980cde613ef09c84684d32fe8",
+    "assets/characters/victor/head-derived-features/front/mouth/geometry.json": "6e4d048299daab1e53a6e13e064b29744f889279d13554a0b5336d85f530bc0c",
+    "assets/characters/victor/head-derived-features/three-quarter/eyes/CLOSED.png": "287caec31f732ec5904170f10b6af10dba266ed5837763393a63618c24c5c088",
+    "assets/characters/victor/head-derived-features/three-quarter/eyes/HALF.png": "8a353708280f669fa616ab3c449f6fc03357db565badce6062df73b9c0241bf5",
+    "assets/characters/victor/head-derived-features/three-quarter/eyes/OPEN.png": "6a47769821014140bc3d1175cc10ff273ed9ae2d1116d57986c95bf868a55d58",
+    "assets/characters/victor/head-derived-features/three-quarter/eyes/extraction.json": "c7e38783f09cd4d0f9b00f88ee2e5968980c130343579f4414ffad597747ca9e",
+    "assets/characters/victor/head-derived-features/three-quarter/manifest.json": "454566dd7e192938409c3a6732de7303e4dc3965efa8ef0cecd0c9742f106bca",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/AH.png": "c8604e2983abc623f7387ecaaa8c2635208d6a2efceb0fb58c8d3300f14fa0aa",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/EE.png": "23e7fb53a543b7b00e9a0a958f32ab124560de34b8d21b3be19eff4b3f3350b0",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/MBP.png": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/O.png": "9d31a311c2e24d7fe237f35bb2f4eda051e46ac4f6f5ad9ca4301de9bdcc1849",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/REST.png": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/U.png": "6535ce0c448702f5fbf809cc509f3c43ccc365ccfcd609d21f3a6aacfb2d0cbd",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/extraction.json": "f6d1880ea6bee9cda50e2c4e4155f1c1f5c9e5d63159da4c1eae7fed2caf51da",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/geometry.json": "05a1390837cb349e66b94814b3318038ce3c61fdc888fe832f2b4cfe0764011d",
+    "assets/characters/victor/head-derived-features/three-quarter/mouth/manifest.json": "94c402e14d88e034ef34bac6ebb958b6ed21c75f2660efb3aec1ff1abf80fde8",
+    "assets/characters/victor/measurements/face-proportions.json": "69762d3f74be42455f933d4fa529f6cc7e887be86c2c5d88980184b86b32e275",
+    "assets/characters/victor/measurements/landmark-source.json": "f4cafd4acfbffdd9269eec8523315d0382d7348d3e2ef89bbaa3a7d5391a482e",
+    "assets/characters/victor/measurements/performance.json": "7e9a4046d61b9e726c62cf119fe3a03793c374db10a2fe0a955bc4d7af2e7a5b",
+    "examples/remotion/README.md": "983850590ea4018b8a0271e819954788572afa8356db1f9f764469ef0d30d7bc",
+    "examples/remotion/index.jsx": "279c8e6c9830de6df5f30fa7936bf168c73e60319d3e17da834162a62b477f75",
+    "examples/remotion/package.json": "1db35cb1480f5321c99ec5035598526b86912feb582396a33c052f05a390a652",
+    "examples/remotion/timeline.json": "5e9dcc538ab7ccc4de50ab6ff582a8d093d7d7ffcd9b4c565fccb97e2b2827d8",
+    "references/comic-research.md": "36dd7e884c248aa0532e1084ebc5e4d0b53f1d944c85bb0239160c935fdd4488",
+    "references/hook-research.md": "adce42a9b39edc1fee5d049b0fbf05936d187b358fef708a53a326f667a201c5",
+    "references/standalone.md": "7130fd91bad151b09f603674ccb3fdadc10e432e8a4f085706ff24c3716e424f",
+    "rules/audio-authority.md": "9ca79fc4e0cc5b1e3e4874955aca68808d1bb27249052f39ae2a208f5146c7ec",
+    "rules/caption-panel-geometry.md": "a5c95a9c6c33340fecc94f11e17e426659df2fcbdd4992faebad9a6528b7367e",
+    "rules/caption-segmentation.md": "cb8e0c63e2053e290af2f73f4ad66f99545aba5103a16ef0192866143f1e265d",
+    "rules/character-design.md": "65ae49a47003211c60bf6d8528acd6bdbfc3ef8c95e50cadcc144b854da586a8",
+    "rules/character-viseme-eyeline-standard.md": "e9f3b37b10a63ef39c691c7f6e51c0c11ec5e8be07fe3b5f38b71aa827774f98",
+    "rules/comic-layout-and-delivery.md": "6b35689d4d0268cf052466d33664ab1daa26d9bb33cd1a755a2176cb227e5b34",
+    "rules/complete-delivery-checklist.md": "373ab10ee09a03d30e0dd866a3b79750ed52fcab2438da31dc746146c5ce950f",
+    "rules/cover-delivery.md": "f25db09862a5dca5a65c8c28eae14fd0aa73b1ebe3c664198ed49c32bc31afda",
+    "rules/cover-publishing.md": "523d9cffd14154abccabe400f5d4b659f0dd2113fd80a2d568a24b9defbc4256",
+    "rules/cover-style-defaults.json": "e937df25e69df6ec48f29ed66d70deaab5ed6fc4a7342ddc81248ff2f9892799",
+    "rules/decision-lock.md": "970ff75d1966854ed2585c16471b4babf40903e8a4fdfa81d39a68b67d9e3f9c",
+    "rules/design-template.md": "539637750881a4a551ac515524a3483d662be9954116385f8f62aeb029f928ae",
+    "rules/dialogue-oralization.md": "1a514fc5988a94389386a46885b10dc27e0f82eb2e1783fa7cf4710e6b65326a",
+    "rules/editing-motion.md": "c9c2aae60d94250e33dbfde34823e668b708b5f9066187508497a7683e3315ec",
+    "rules/execution-contract.md": "e396dbbbf4a4ed796244da63d37380610e7df0d00c1e76083a54315e75327995",
+    "rules/facial-library-usage.md": "d20ffad2d5cd6910202de839f11b10e044be60574d253506b6ec31c179302c49",
+    "rules/facial-performance-defaults.json": "b2238d34fdac9610513bfc568a69ac0d71e8751195dd4b84ee74a7df1ae91129",
+    "rules/hook-design.md": "78f6a1e306e5b2f2ae154507446fd54c63f6e97c6db343ee893f6e1788cb46ec",
+    "rules/index.md": "49fc9fa719dbaa25a3a444e5425a7afe274ada5385d9d70fa355abbbd13ae598",
+    "rules/kokoro-english-policy.md": "3d8c14979e4225c15be1465cfaa5c6954df93ac10286db8cd97db953715d6825",
+    "rules/local-viseme-shortfilm.md": "8ef5c80a5362d4326c87a8d31ccadd68fa1066041635c6f3405ec4a10ad5f3a7",
+    "rules/module-contract.md": "18c46b368289fe0c6b3b7a847e7f1bf162b9958bdee2148efb65a8e735d1c02c",
+    "rules/pronunciation-standard.md": "82178cd2a64ba173ccc3ecf16c78ce1a69aeaf2dd8c10d2f9da71a21955fbbf2",
+    "rules/registry.json": "3f5d653ef3345de501bad37e06e4c4e8adf5997e12dbc32784e43ac9d22652e6",
+    "rules/render-verification.md": "72df67855c324ba82f0557aa2e65c062342c50737a4fdfa70ae5e097e67ad8a2",
+    "rules/scene-blocking-continuity.md": "d35c490cf5cf50e13e7c5e0206557cfcbbea21e3878279353abd2a88e9776b38",
+    "rules/scene-continuity.md": "cf442401046b6bf0538a4def95f99a334875aaea85d6dedadfb189193e0d385a",
+    "rules/speech-breath-design.md": "7a9d414631dd9e3ca28d4d9a4bfb11b487f46144df58f869436ff39a2ea65409",
+    "rules/story-design.md": "8496d084c5b21daa46b2afe2aab8d63189fd4b8c341d4f53f9ab30d183ed3ba2",
+    "rules/text-safe-area.md": "4fb62cf9fa2760444562a35c8ad21d07602719a03f423d185b624e7f21ca872c",
+    "rules/text-typography.md": "dea5670604f8a9eb074148be501cc886e82959f92a4207f3b8b36e103e117963",
+    "rules/workflow.md": "624a491a1746e1c277d6ee8121eaad6c973355dd2a957504bf1af023d9e736a7",
+    "rules/xiaohongshu-taboo.md": "629c755f7af314718778bc81f56345a97b9d46a3456d31273434287fbd56ece7",
+    "runtime/doctor.py": "4d9709236799d24ae08b5ac6b9b91df63183fa5022b622f83bd603e25f30fc67",
+    "runtime/local-viseme-compositor/build_face_binding.py": "c1528e4b33095f67b9154f781b91fde6de166fdbf3c16fa775a26efad49e3783",
+    "runtime/local-viseme-compositor/build_mouth_geometry.py": "380b62663989887bd63cd7b3ca0cb069d2c18d41b9a82569c25754db9887f216",
+    "runtime/local-viseme-compositor/compare_anatomy_landmarks.py": "d6ff980a6033e1f7a6b2026b8fb544809f9ed040b569005baec6a407bfb8fc66",
+    "runtime/local-viseme-compositor/composite_feature_layers.py": "cf008b6f79631aadc8d5a322830e413c61206fe8100a3f2507816854c4fb2bbc",
+    "runtime/local-viseme-compositor/composite_mouth_states.py": "c3c2c4a2e2e3ccce5eff7d7cb57d552d905bdeb6c837b3c24a474f83b8a13fd3",
+    "runtime/local-viseme-compositor/derive_blink_cels_from_open.py": "7f7b5ba70dea61b8f86a96579ee6e065714cb4bb8609be75561ad1496f5febd2",
+    "runtime/local-viseme-compositor/derive_rounded_mouth_from_rest.py": "51305080913994b2aa9cb000cb025e85f7d34b6bb549d15e02066bc300c6d879",
+    "runtime/local-viseme-compositor/entry_blink_override.py": "1505232641ce4d80e50cf15171603cac073eecad2cd8dece73525cb1ef7949ae",
+    "runtime/local-viseme-compositor/extract_associated_hair.py": "31751787357bf14144d1f212da9ff34def3ae539351140edf14bd9e49489b83d",
+    "runtime/local-viseme-compositor/extract_eye_difference.py": "d83150f4049500968c03ef90b5fc2719959b2c40caa5572c6a0b8a8d342d17ab",
+    "runtime/local-viseme-compositor/extract_eye_features.py": "9d00320980195f92d29366628e7a36386ee36890f72b7ddfba710ba42ab675e2",
+    "runtime/local-viseme-compositor/extract_feature_ink.py": "3fc321e389f7d60e4c89635e8b12ce8d386c1613692811a5a3b006c3d7bd9e2d",
+    "runtime/local-viseme-compositor/extract_head_mouth_cels.py": "13c23a66447a2b582ee9ad83744bd23ae1b23628a8f7ed51abc7340107abb50d",
+    "runtime/local-viseme-compositor/extract_mouth_difference.py": "36abaf4b35cfe00540b91910a7a547706d1f31d73d665dc0c1cb6df68016732d",
+    "runtime/local-viseme-compositor/extract_original_region.py": "2710c07fd6caee7836212d9ef64b620d30d7aa0161b3c3606101b9cee116b9db",
+    "runtime/local-viseme-compositor/extract_registered_eye_ink.py": "833640964f5a70dce0be44d98092bf40f265c8215d50266492457d0baf995a05",
+    "runtime/local-viseme-compositor/fit_mouth_from_rest.py": "156896dc7a519f34a604a151f5b62fceec0667a698523c7f68f729d4f5a25e43",
+    "runtime/local-viseme-compositor/make_scene_feature_contact.py": "f4ddc0d06e28c3167e21f69e2d547bf70961a50b48210148a3414930562198a7",
+    "runtime/local-viseme-compositor/mandarin_phone_shape.py": "8356ea20c56be30aae121aed894a4689b413098a177e8cca7a44e51bfcec7adb",
+    "runtime/local-viseme-compositor/native_audio_timeline.py": "863b5f46373e0609903b547307d525d87e4c0b1d54d57dd2fc40f8a024f9fab0",
+    "runtime/local-viseme-compositor/opaque_blink.py": "710650439ecc5b972ad23c6b7f222ab36aec4018a87104b09e626031985ff216",
+    "runtime/local-viseme-compositor/opaque_blink_v1.py": "e1fdec2fbe5fb3d490da328129bc10808aa371d5450440beded29995632aa085",
+    "runtime/local-viseme-compositor/package_grid_feature_library.py": "f1aebb7ff88cc7e0a429a4993cc44db58f18bca2468754b49765a553ff7bd959",
+    "runtime/local-viseme-compositor/package_master_locked_feature_cels.py": "5135bda19587a3026fb5085771f5c633f3c24fc8294a35798fa4178eb488e208",
+    "runtime/local-viseme-compositor/place_feature_scene_layer.py": "106774bd6af5b7905b63c68010b460cdd52c9f6ab3b3653cbf31b3dc000b097a",
+    "runtime/local-viseme-compositor/plan_float_wav_blinks.py": "6207e200f227c813f748864621385c2d5137f8f2aa88a1d7c59b9b90f60868fb",
+    "runtime/local-viseme-compositor/prepare_bare_shot.py": "8900f92fcb32493d9cbee70b12b7cfe384a67321c768a3b349ae609242b89e8b",
+    "runtime/local-viseme-compositor/prepare_shot_manifest.py": "0b015fa3eb503fe83d7ce35689233e41b0d11228bcc7b7be2d674b28a45d4751",
+    "runtime/local-viseme-compositor/proof_registered_eye_pair.py": "049d615b81a8bd143d773f918a584699340c48b64e481b0b9f9e14a1bcabba81",
+    "runtime/local-viseme-compositor/proof_registered_mouth.py": "66e61552ecb027ea2c60feb821f113a8e3f51583bad96b3a8387a8c402dfe9d8",
+    "runtime/local-viseme-compositor/register_eye_corners.py": "107164d50c735bb44d367516a0144930d218c8da5fa32229eba732488d005b32",
+    "runtime/local-viseme-compositor/register_scene_eyes.py": "dcf63be7d10e824dd02844a15a8066c025a5632860ca7b832606537f13c002f0",
+    "runtime/local-viseme-compositor/register_scene_features.py": "3cc74734eeb2be46cf3b1750a9a03137796911ddc0fe929ab6a7bb29a240598c",
+    "runtime/local-viseme-compositor/skin_surface_inpaint.py": "6ef83c6f9a24630cd881eaced01def62fa87f0bd6a8068689ea13d991b1ad77e",
+    "runtime/local-viseme-compositor/smooth_local_warp.py": "efe095a11bc46900933894df6df0a2daed167368ca0cb83974ff1309dea94cca",
+    "runtime/local-viseme-compositor/split_imagegen_atlas.py": "3d51b51d1b398f94a585951679c8424eeb6ef2d9eec0be5b59c78beff518a419",
+    "runtime/local-viseme-compositor/split_registered_bands.py": "547345cc5d353b584cbceaeec4b079c52d5435d7606a604229eda753487154fd",
+    "runtime/local-viseme-compositor/test_mandarin_phone_shape.py": "73664d5f9a5fe383e087b6b083a8391d36cc1c99b3948f80c021d1274e92e13d",
+    "runtime/local-viseme-compositor/test_opaque_blink.py": "2f6cbd024506e88df57ca25e1dc75214bcd44c7c48da21799192175a4492eedf",
+    "runtime/local-viseme-compositor/test_viseme_hysteresis.py": "bbb01f53d17a3e9a2130f8ada6101feb9f5450282c267095b552cd30391e0a02",
+    "runtime/local-viseme-compositor/verify_body_shot_identity.py": "55ae1e1d92896443a83a0d41f0616a5e38afdbd855b682aae055638a5b9f7b89",
+    "runtime/local-viseme-compositor/verify_exported_viseme_states.py": "ba5d97be04d237950625d2992de9876af1aeead66940c78a9cd83303499d3249",
+    "runtime/local-viseme-compositor/verify_extracted_feature_coverage.py": "660fc1dcd070f1161347369fe5b032a6a08b2244834dc15b745807e1078e3a67",
+    "runtime/local-viseme-compositor/verify_reference_region.py": "a08f08192fcd5617d0e2ac730af543d2d6de6a2c365b7eba73f65113f9aa6b2f",
+    "runtime/local-viseme-compositor/viseme_hysteresis.py": "40e6cdb42df2fd3fcd092c946a510d9d6117b576aadfca0da8e64d2e93acf771",
+    "runtime/run_audio.py": "9bebe11b52a3f30dca8e2098447c57e29eb7de1fe537ec88204174def60a9087",
+    "runtime/video-generation/breath_boundary_preflight.py": "12f59c4bff59e9f7207049950d1b6a12b43facae5dbf3dcba69e67b1e57b43aa",
+    "runtime/video-generation/chinese-pronunciation-overrides.json": "b88942da4496efedf65e410bc5df41f0e59f6de582bd7e6520c85d2c6ff95a3b",
+    "runtime/video-generation/detect_single_frame_flashes.py": "ea1ea5ae039a03c490eda294897539e91434aadf511c1626ce24aa53ced232b2",
+    "runtime/video-generation/kokoro_breath_master.py": "6f42891c76c9b38ec8c8d4d739688fc8a2ae0e54f70d211caeb08ab84793cfe9",
+    "runtime/video-generation/kokoro_native_clock.py": "7d061e898d54ebe94c8692a9e482511d9382a41cb409b9a275b59f936b7cccc0",
+    "runtime/video-generation/kokoro_segments.py": "38263ea95bc87a2f3a607dfce5811750f6b96f82e66f7e67cf4ba696187725b8",
+    "runtime/video-generation/pronunciation_preflight.py": "017d548c7a089fc11f886d300bab116da9c670efbc466dffc2ccfc365ba84f32",
+    "runtime/video-generation/remux_frozen_audio.py": "5d0da7846c0fbc8209e669474037d1d8296e9f12143680f776d37a53c21616a2",
+    "scripts/caption-policy.mjs": "1469d0402bda4fcf9825618e975c99eb4371b8b18d75752502b9f98c62053826",
+    "scripts/check_text_lock.py": "5223433280d976207b92e799045959f4dd35454f02651fdb6baad5d60389c81f",
+    "scripts/eye-state-at-frame.mjs": "fdb32f5f1f842b776f3af2d12fd5530b0fcd4ec26755dd8adc0607861acc880b",
+    "scripts/init-rule-execution.mjs": "c8753747eae0617e3ab1a0f4bb06a978cdbd30f5603ff1b85a0cdc710d24a605",
+    "scripts/plan-character-blinks.py": "a7648bc04ce2d7bb2fc92d7fc74182ca83c712e12d6a19500f4173d8c1ecc8b9",
+    "scripts/self-test-blink-continuity.py": "c4b73827efe2f99bf87aee7fb4d8ffda499f5326e88d484089506ec374e6341a",
+    "scripts/self-test-caption-policy.mjs": "3e99feebc786759d76761ab87dc08a4ab17f99263b8eba1d95a59cb11dd56ecd",
+    "scripts/self-test-cover-panels.mjs": "a162b479975563ca656e57b2f4e5a497b9d2e7c5042825507532476e9f9cef57",
+    "scripts/self-test-dialogue-breath.mjs": "4f129a3fe212d404d20231505bc4e5ff92d0b7a5cd84f22ca11649e31b39035f",
+    "scripts/self-test-rule-execution.mjs": "5de854d088f331d573c4fb59b4ed687caf55a5c9071831779fda254713f00a75",
+    "scripts/self-test-shot-durations.mjs": "00a537ac2cb4a23894bc233274cca194ab8236911a584601fb57ce1c6cef512e",
+    "scripts/validate-cover-panels.mjs": "ca8f9802a5bfe1ca0f1a751df59dde6bbf3d655a96a7f055ca4061e03d440254",
+    "scripts/validate-dialogue-breath.mjs": "0519e6b291dadb24bae33860bc6095f35f81f63d4502da16fe65c1d97d739d8a",
+    "scripts/validate-facial-library-contract.mjs": "5cb45cdf6e2952a3b3449262e4a79ca73368016413026bdfc3f54749ada893f6",
+    "scripts/validate-rule-execution.mjs": "14d944cc5e21fdd8186dd2b4c4858f11dc95e419bed3fbc41df2006f5d17de5a",
+    "scripts/validate-shot-durations.mjs": "4397b82d3e53b7fe5bc08d2ff5802771e512d552c215e1985d38910fbbd0aced",
+    "scripts/validate-speaking-cuts.mjs": "54c1084456bbb3d2c91f6d7d2438e9dccbcaeb1110d6a4470309dc0cf2334da6"
+  }
+}

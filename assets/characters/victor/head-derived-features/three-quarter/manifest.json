@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "role": "victor",
+  "view": "three-quarter",
+  "assetType": "independent-transparent-facial-features",
+  "status": "static-hair-corrected-unified-cel-scene-proof-required",
+  "master": "../../Victor角色母版_v4.0_日漫风格.png",
+  "masterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+  "sourceHeadPreserved": true,
+  "canvas": [
+    1254,
+    1254
+  ],
+  "registration": "Native source canvas shared by all states. Do not independently recenter bounding boxes. Scene transform applies once to both features.",
+  "frontCanonicalization": {
+    "method": "Whole-pair rigid rotation only; never move one eye independently",
+    "sourceToCanonicalDegrees": 0,
+    "canonicalToSourceDegrees": 0,
+    "center": [
+      630,
+      660
+    ]
+  },
+  "states": {
+    "mouth": {
+      "REST": {
+        "path": "mouth/REST.png",
+        "sha256": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          606,
+          828,
+          909,
+          932
+        ],
+        "source": "mouth/REST.png",
+        "sourceSha256": "35909169e5c799d691936cf1977dc2b76dfb789a0c26b2772576ff8454888cbe",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "763fcc64deffda6e5fc9f1b8a45c4d9d0cb73a593591f39dd23cf7b000552daf",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+        "includesAssociatedHair": true
+      },
+      "MBP": {
+        "path": "mouth/MBP.png",
+        "sha256": "77ac45a4bf75b363e7cca1197bf1799104081930bd0ce1742a1c363e256a4633",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          606,
+          828,
+          909,
+          932
+        ],
+        "source": "mouth/MBP.png",
+        "sourceSha256": "35909169e5c799d691936cf1977dc2b76dfb789a0c26b2772576ff8454888cbe",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "763fcc64deffda6e5fc9f1b8a45c4d9d0cb73a593591f39dd23cf7b000552daf",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+        "includesAssociatedHair": true
+      },
+      "AH": {
+        "path": "mouth/AH.png",
+        "sha256": "c8604e2983abc623f7387ecaaa8c2635208d6a2efceb0fb58c8d3300f14fa0aa",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          615,
+          828,
+          909,
+          968
+        ],
+        "source": "mouth/AH.png",
+        "sourceSha256": "cb5fd780ebe5fb4b8e3bd6e4d4e7c79e73284917cec76b3172c7dcd1a1defda5",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "755872640d728fad21920b423f5d8d544a84beed18394c3ddcb180ef9389601f",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+        "includesAssociatedHair": true
+      },
+      "EE": {
+        "path": "mouth/EE.png",
+        "sha256": "23e7fb53a543b7b00e9a0a958f32ab124560de34b8d21b3be19eff4b3f3350b0",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          606,
+          828,
+          909,
+          945
+        ],
+        "source": "mouth/EE.png",
+        "sourceSha256": "2ff9e5aa2f6716a6dcb32637ee9c07ad6935b48c1186829c96bcd3278bb08bf1",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "f192d74099d8048104447247b154967a1f09a72a8894f2cec20495a1f498e787",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+        "includesAssociatedHair": true
+      },
+      "O": {
+        "path": "mouth/O.png",
+        "sha256": "9d31a311c2e24d7fe237f35bb2f4eda051e46ac4f6f5ad9ca4301de9bdcc1849",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          643,
+          828,
+          884,
+          976
+        ],
+        "source": "mouth/O.png",
+        "sourceSha256": "9a562cf19b9aee7c55c6d1032ee695395bdb60e1be8174467ae54beefc2d157d",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "0b62a3bc474c62e20929cd8b35acdc93309721c577e37e21268ee6d3e48ba853",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+        "includesAssociatedHair": true
+      },
+      "U": {
+        "path": "mouth/U.png",
+        "sha256": "6535ce0c448702f5fbf809cc509f3c43ccc365ccfcd609d21f3a6aacfb2d0cbd",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          638,
+          828,
+          908,
+          962
+        ],
+        "source": "mouth/U.png",
+        "sourceSha256": "4c87a3ed8a84c631c24ceabc5cf3c4cffada7ed4114b32f6fd262ca8b7b1dfa7",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "5d4ea2fc7d0f443a42c01eb7e046a68aefc807c7dac8e48bfa5430776e0e7c49",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4",
+        "includesAssociatedHair": true
+      }
+    },
+    "eyes": {
+      "OPEN": {
+        "path": "eyes/OPEN.png",
+        "sha256": "6a47769821014140bc3d1175cc10ff273ed9ae2d1116d57986c95bf868a55d58",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          544,
+          603,
+          949,
+          669
+        ],
+        "source": "not-distributed-provenance",
+        "sourceSha256": "6a47769821014140bc3d1175cc10ff273ed9ae2d1116d57986c95bf868a55d58",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "763fcc64deffda6e5fc9f1b8a45c4d9d0cb73a593591f39dd23cf7b000552daf",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4"
+      },
+      "HALF": {
+        "path": "eyes/HALF.png",
+        "sha256": "8a353708280f669fa616ab3c449f6fc03357db565badce6062df73b9c0241bf5",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          546,
+          624,
+          951,
+          671
+        ],
+        "source": "not-distributed-provenance",
+        "sourceSha256": "8a353708280f669fa616ab3c449f6fc03357db565badce6062df73b9c0241bf5",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "a9e4498dafab534c698f34488ebd589374c91edd5dd1b06e10d8c8c46db2a52e",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4"
+      },
+      "CLOSED": {
+        "path": "eyes/CLOSED.png",
+        "sha256": "287caec31f732ec5904170f10b6af10dba266ed5837763393a63618c24c5c088",
+        "canvas": [
+          1254,
+          1254
+        ],
+        "bounds": [
+          552,
+          632,
+          955,
+          669
+        ],
+        "source": "not-distributed-provenance",
+        "sourceSha256": "287caec31f732ec5904170f10b6af10dba266ed5837763393a63618c24c5c088",
+        "offsetBakedOnce": true,
+        "sourceHead": "not-distributed-provenance",
+        "sourceHeadSha256": "c5a68485e9e2467ca5fffcbd14597658cf4b3ae7340a1bf2c3c20526904c4d4a",
+        "sourceMaster": "../../Victor角色母版_v4.0_日漫风格.png",
+        "sourceMasterSha256": "ef983a5efc09c72079bf85764b7d7dd6e98c4452081906f414ba0f917658d3c4"
+      }
+    }
+  },
+  "scope": "Asset static only; every actual scene needs registered bare face and C1 when speaking.",
+  "checkedScope": "Transparent static feature states, master static mouth/eye fit where changed; no new audio/C1 or full-film approval",
+  "qaRecord": "not-distributed-provenance",
+  "author": "Victor使用Codex制作",
+  "actualStaticContact": "not-distributed-provenance",
+  "mouthRuntimeMode": "single-cel",
+  "userCorrection": "All mouth states include complete moustache and sublabial tuft; one anchor/transform. Prior hair static acceptance revoked and replaced by correction check.",
+  "mouthRuntimeContract": "Read only mouth/STATE.png; lips and associated hair share one anchor and one transform. No separate hair transform.",
+  "mouthGeometry": {
+    "path": "mouth/geometry.json",
+    "sha256": "0f15e79805148370dceed274940579c46dfb0e6e3896245052f30d4011605f0a",
+    "referenceState": "REST",
+    "sameTransformForAllStates": true,
+    "offsetsAlreadyBaked": true
+  },
+  "masterProportions": {
+    "path": "../../measurements/face-proportions.json",
+    "sha256": "69762d3f74be42455f933d4fa529f6cc7e887be86c2c5d88980184b86b32e275"
+  },
+  "eyeUsage": {
+    "referenceState": "OPEN",
+    "rule": "Pair-wide one matrix, unchanged for OPEN/HALF/CLOSED. Anatomical source/target references must be recorded in each shot, never inferred from lash/crease extrema or bbox center."
+  },
+  "usageRule": "rules/facial-library-usage.md"
+}

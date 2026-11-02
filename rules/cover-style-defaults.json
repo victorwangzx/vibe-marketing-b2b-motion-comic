@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "scope": "future-covers-without-explicit-style-override",
+  "authority": "用户2026-10-29明确指定：以后的封面，都默认黑字+半透明白底（30%）；关键词用红色。",
+  "textColor": "#111111",
+  "keywordColor": "#761C16",
+  "keywordColorNote": "默认沿用本次已选棕红；用户明确指定其他红色时覆盖。",
+  "backingColor": "#FFFFFF",
+  "backingAlpha": 0.3,
+  "backingRGBA8": [255, 255, 255, 77],
+  "alphaQuantization": "8-bit alpha77 approximates0.30; the canvas and text remain opaque.",
+  "keywordOnly": true,
+  "applyBackingTo": ["title", "support"],
+  "textStroke": "none",
+  "textShadow": "none",
+  "retroactiveChange": false,
+  "explicitUserStyleOverridesDefault": true
+}

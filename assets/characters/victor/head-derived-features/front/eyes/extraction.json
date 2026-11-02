@@ -1,0 +1,147 @@
+{
+  "role": "victor",
+  "view": "front",
+  "status": "candidate-native-eye-extraction-visual-and-scene-QA-pending",
+  "canvas": [
+    1254,
+    1254
+  ],
+  "anchor": {
+    "type": "source-canvas-origin",
+    "pixels": [
+      0,
+      0
+    ]
+  },
+  "registration": "Original source coordinates; no per-state recentering or resizing",
+  "polygons": [
+    [
+      [
+        407,
+        646
+      ],
+      [
+        432,
+        631
+      ],
+      [
+        474,
+        626
+      ],
+      [
+        521,
+        632
+      ],
+      [
+        549,
+        651
+      ],
+      [
+        562,
+        686
+      ],
+      [
+        524,
+        694
+      ],
+      [
+        465,
+        695
+      ],
+      [
+        425,
+        685
+      ],
+      [
+        407,
+        671
+      ]
+    ],
+    [
+      [
+        713,
+        639
+      ],
+      [
+        738,
+        620
+      ],
+      [
+        786,
+        615
+      ],
+      [
+        828,
+        621
+      ],
+      [
+        857,
+        644
+      ],
+      [
+        854,
+        672
+      ],
+      [
+        817,
+        683
+      ],
+      [
+        764,
+        686
+      ],
+      [
+        718,
+        678
+      ]
+    ]
+  ],
+  "fixedLayersExcluded": [
+    "glasses",
+    "brows"
+  ],
+  "states": [
+    {
+      "state": "OPEN",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "ff5037230719fd62d467067c0f8f908523ff32198f2c06f825d3bbd795e4abfe",
+      "path": "OPEN.png",
+      "sha256": "9000f5ed386aba45cc1fdb85b896d3b52356c04f72f2dda3ffe080772e07e104",
+      "alphaBounds": [
+        414,
+        621,
+        858,
+        683
+      ],
+      "RGBUnchanged": true
+    },
+    {
+      "state": "HALF",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "1ccb3ad0e97ba5c12821173e9edf09dc5c8340fe24bc796e52c0ac66a4b6687a",
+      "path": "HALF.png",
+      "sha256": "8bcfbc94375f2ddbd6830db42c2ce24690574dd4af68e0a9d0fcf49bc7a0bfd0",
+      "alphaBounds": [
+        412,
+        641,
+        857,
+        684
+      ],
+      "RGBUnchanged": true
+    },
+    {
+      "state": "CLOSED",
+      "source": "not-distributed-provenance",
+      "sourceSha256": "95184349b57e6a0b3e0fc147e189e80e869854769253e55e4121d45c57633cb0",
+      "path": "CLOSED.png",
+      "sha256": "aed6ad34e5819f8335dd1603f73f9ceff7fdee79b789a9c3bf6fef0244fdbbd2",
+      "alphaBounds": [
+        415,
+        652,
+        856,
+        684
+      ],
+      "RGBUnchanged": true
+    }
+  ]
+}
