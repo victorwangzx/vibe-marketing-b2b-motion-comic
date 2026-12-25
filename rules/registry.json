@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "skill": "vibe-marketing-b2b-motion-comic",
-  "version": "3.9.0",
+  "version": "10.6.9",
   "scopes": [
     "design",
     "copy",
@@ -13,7 +13,16 @@
     "render",
     "delivery",
     "server",
-    "recovery"
+    "recovery",
+    "phase-planning",
+    "phase-script",
+    "phase-audio",
+    "phase-scene",
+    "phase-animation",
+    "phase-video-delivery",
+    "phase-copy-cover",
+    "phase-delivery",
+    "phase-repair"
   ],
   "rules": [
     {
@@ -24,10 +33,133 @@
       ],
       "requires": [
         "pronunciation-standard",
-        "speech-breath-design"
+        "speech-breath-design",
+        "kokoro-acoustic-padding",
+        "role-voice-profile",
+        "character-python-speech"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "9ca79fc4e0cc5b1e3e4874955aca68808d1bb27249052f39ae2a208f5146c7ec"
+      "sha256": "5481d15e9f8075c2e9557cbe7b9515240cd301ea5acdcfb74dcb721967c8e55b"
+    },
+    {
+      "id": "camera-placement-and-framing-principles",
+      "file": "rules/camera-placement-and-framing-principles.md",
+      "scopes": [
+        "scene"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "b6462d115b1e024ff2f2ab55f614f9694ae033b332a9df4fc77ca4e30acb1359"
+    },
+    {
+      "id": "capsule-animation",
+      "file": "rules/capsules/animation.md",
+      "scopes": [
+        "phase-animation"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "6272098826c72ffb4564ee36bf8a14102bc671a34cd6c1983b5cd1ee57b2148d"
+    },
+    {
+      "id": "capsule-audio",
+      "file": "rules/capsules/audio.md",
+      "scopes": [
+        "phase-audio"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "7950da37f9a62d54529247d560ee39e164cf6b53aab0715b3de2d6d3b4ad98b0"
+    },
+    {
+      "id": "capsule-copy-cover",
+      "file": "rules/capsules/copy-cover.md",
+      "scopes": [
+        "phase-copy-cover"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "814ad049bb801fd04148ed6938d9cc07725128ffb482b53e7b5a5002300d94db"
+    },
+    {
+      "id": "capsule-delivery",
+      "file": "rules/capsules/delivery.md",
+      "scopes": [
+        "phase-delivery"
+      ],
+      "requires": [
+        "phase-router",
+        "goal-efficiency"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "ddaab7280e19f8b549a35743364c5392c90a6504102d1ef5bc08291b0c184a62"
+    },
+    {
+      "id": "capsule-planning",
+      "file": "rules/capsules/planning.md",
+      "scopes": [
+        "phase-planning"
+      ],
+      "requires": [
+        "phase-router",
+        "goal-efficiency"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "ef6d6ea8a1357b3df8971267bce80d556c236bb19f825102eba4c4f9e964e8da"
+    },
+    {
+      "id": "capsule-repair",
+      "file": "rules/capsules/repair.md",
+      "scopes": [
+        "phase-repair"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "260d69a315b42e20d0ecea5bb163cbc6cc0b0248726e69c7ce84f4c19618ad8c"
+    },
+    {
+      "id": "capsule-scene",
+      "file": "rules/capsules/scene.md",
+      "scopes": [
+        "phase-scene"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "0a3e8b395a61ed70e48e592de44f2159a4d57bfa3eab81aa91753161de18aa8f"
+    },
+    {
+      "id": "capsule-script",
+      "file": "rules/capsules/script.md",
+      "scopes": [
+        "phase-script"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "922a641a2f925d7928d82a6a2d7d60f3752cac139c33ce81e325b9e0244538d3"
+    },
+    {
+      "id": "capsule-video-delivery",
+      "file": "rules/capsules/video-delivery.md",
+      "scopes": [
+        "phase-video-delivery"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "94f439db6007c9068a25c2299dbb3fa432c846c5e54674a20c586c28d71b1f07"
     },
     {
       "id": "caption-panel-geometry",
@@ -40,7 +172,7 @@
         "text-safe-area"
       ],
       "owner": "vibe-marketing-b2b",
-      "sha256": "a5c95a9c6c33340fecc94f11e17e426659df2fcbdd4992faebad9a6528b7367e"
+      "sha256": "4f5ab65ce46739a4eebf0605f8cda3c1edf26aa909b3d7df689f7572a303b619"
     },
     {
       "id": "caption-segmentation",
@@ -52,7 +184,7 @@
         "text-safe-area"
       ],
       "owner": "vibe-marketing-b2b",
-      "sha256": "cb8e0c63e2053e290af2f73f4ad66f99545aba5103a16ef0192866143f1e265d"
+      "sha256": "87944e340bace8f7c3cdd8a335dd4c76c881eb86b976378284acd7c9dbfff122"
     },
     {
       "id": "character-design",
@@ -63,7 +195,18 @@
       ],
       "requires": [],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "65ae49a47003211c60bf6d8528acd6bdbfc3ef8c95e50cadcc144b854da586a8"
+      "sha256": "8b57937153c326458ceba4f3109cdf4fdd4e840e2b1e2d0358de3a7b17a36f5a"
+    },
+    {
+      "id": "character-python-speech",
+      "file": "rules/character-python-speech.md",
+      "scopes": [
+        "audio",
+        "phase-audio"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "d439e47294b05114ea77961e91baefd443cc068e25cf249ab7962f76e1b3ccb9"
     },
     {
       "id": "character-viseme-eyeline-standard",
@@ -79,7 +222,7 @@
         "facial-performance-defaults"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "e9f3b37b10a63ef39c691c7f6e51c0c11ec5e8be07fe3b5f38b71aa827774f98"
+      "sha256": "3a2d47d482040408f40c99250b963435ba9eea21c792c78bade65c7362e54b93"
     },
     {
       "id": "comic-layout-and-delivery",
@@ -92,6 +235,16 @@
       "sha256": "6b35689d4d0268cf052466d33664ab1daa26d9bb33cd1a755a2176cb227e5b34"
     },
     {
+      "id": "complete-delivery-checklist",
+      "file": "rules/complete-delivery-checklist.md",
+      "scopes": [
+        "delivery"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "7717d89aa729c31d38852e6122bec90eb7b4a4fdca9d320cb7356b6f9622407a"
+    },
+    {
       "id": "cover-delivery",
       "file": "rules/cover-delivery.md",
       "scopes": [
@@ -101,7 +254,7 @@
         "cover-style-defaults"
       ],
       "owner": "vibe-marketing-b2b",
-      "sha256": "f25db09862a5dca5a65c8c28eae14fd0aa73b1ebe3c664198ed49c32bc31afda"
+      "sha256": "e8b80de6fd9cd55d87c1867fd3be3503b7510bb0f9ac56f6b7f78f37910ebf66"
     },
     {
       "id": "cover-publishing",
@@ -115,13 +268,25 @@
         "cover-delivery"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "523d9cffd14154abccabe400f5d4b659f0dd2113fd80a2d568a24b9defbc4256"
+      "sha256": "b6379d8f89961c93dfedcf7a9f41002fbb87da7bd84d0bd3257657ec85fa4bd2"
+    },
+    {
+      "id": "cover-style-defaults",
+      "file": "rules/cover-style-defaults.json",
+      "scopes": [
+        "cover"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "e937df25e69df6ec48f29ed66d70deaab5ed6fc4a7342ddc81248ff2f9892799"
     },
     {
       "id": "decision-lock",
       "file": "rules/decision-lock.md",
       "scopes": [
-        "all"
+        "design",
+        "copy",
+        "repair"
       ],
       "requires": [],
       "owner": "vibe-marketing-b2b-motion-comic",
@@ -135,10 +300,26 @@
       ],
       "requires": [
         "dialogue-oralization",
-        "scene-blocking-continuity"
+        "scene-blocking-continuity",
+        "video-design-shot-language",
+        "environment-hero-sequence"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "539637750881a4a551ac515524a3483d662be9954116385f8f62aeb029f928ae"
+      "sha256": "5c7a8154cf613bce4d012abc7deaf38e2b7911986cfcefd9f4aaaffec758d2fd"
+    },
+    {
+      "id": "dialogue-oralization",
+      "file": "rules/dialogue-oralization.md",
+      "scopes": [
+        "design",
+        "copy"
+      ],
+      "requires": [
+        "decision-lock",
+        "natural-dialogue-template"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "43978ee8fdae9e6d1efd513e49e2bba23493a1f8da8fff15338e157c86edbf4b"
     },
     {
       "id": "editing-motion",
@@ -148,17 +329,86 @@
       ],
       "requires": [],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "c9c2aae60d94250e33dbfde34823e668b708b5f9066187508497a7683e3315ec"
+      "sha256": "c4fb8b305999b123c808bf9d94add2d5b081b00f18007e414a81c4daa25dd5e6"
+    },
+    {
+      "id": "environment-hero-sequence",
+      "file": "rules/environment-hero-sequence.md",
+      "scopes": [
+        "design",
+        "scene",
+        "phase-planning",
+        "phase-scene"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "2ce548c1515ea8abb476543eab558f31c25ea38c3d8e44398b700ec1032b4d2f"
     },
     {
       "id": "execution-contract",
       "file": "rules/execution-contract.md",
       "scopes": [
-        "all"
+        "recovery",
+        "delivery"
       ],
       "requires": [],
       "owner": "vibe-marketing-b2b",
-      "sha256": "e396dbbbf4a4ed796244da63d37380610e7df0d00c1e76083a54315e75327995"
+      "sha256": "631b7e62872c6fa3eb1a616e0543162da1f1849d3a53206d9cc51f4eb992b948"
+    },
+    {
+      "id": "facial-library-usage",
+      "file": "rules/facial-library-usage.md",
+      "scopes": [
+        "character",
+        "scene",
+        "edit"
+      ],
+      "requires": [
+        "character-design",
+        "decision-lock",
+        "module-contract",
+        "facial-performance-defaults",
+        "flat-skin-base"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "68b59675c7d695d159c9ff34cd3868da8942af7f15ed9e389abb6a6039ddbf48"
+    },
+    {
+      "id": "facial-performance-defaults",
+      "file": "rules/facial-performance-defaults.json",
+      "scopes": [
+        "character",
+        "scene",
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "f5c3dd329101bddb9a4cbb3228627aac0dafe08c9d9f4fd85fbd217395c54e17"
+    },
+    {
+      "id": "flat-skin-base",
+      "file": "rules/flat-skin-base.md",
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "scopes": [
+        "phase-animation",
+        "phase-repair",
+        "render"
+      ],
+      "requires": [],
+      "sha256": "4d73ddef87cbf9e7d2bf47c2e39b0c75f8c594d4f81a6a2bed21252594773637"
+    },
+    {
+      "id": "goal-efficiency",
+      "file": "rules/goal-efficiency.md",
+      "scopes": [
+        "phase-planning",
+        "phase-delivery"
+      ],
+      "requires": [
+        "phase-router"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "068ba3cc4d26859521798fa36ec572f1a57650244e0c62a172c4497b82e6fba4"
     },
     {
       "id": "hook-design",
@@ -174,6 +424,60 @@
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
       "sha256": "78f6a1e306e5b2f2ae154507446fd54c63f6e97c6db343ee893f6e1788cb46ec"
+    },
+    {
+      "id": "image-regeneration-policy",
+      "file": "rules/image-regeneration-policy.md",
+      "scopes": [
+        "cover",
+        "character",
+        "scene"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "54269bf1184296306fb8e9529de0ddae1702402f2ee748244cc28bd206994fff"
+    },
+    {
+      "id": "independent-clean-plate",
+      "file": "rules/independent-clean-plate.md",
+      "scopes": [
+        "scene",
+        "edit",
+        "render"
+      ],
+      "sha256": "2f7e572b23a6ad15fb22a7badcd93446aa001598a9ff8290fd022f09c870ea3c",
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "requires": [
+        "scene-continuity",
+        "image-regeneration-policy"
+      ],
+      "when": "exposesOccludedBackground"
+    },
+    {
+      "id": "independent-cover-generation",
+      "file": "rules/independent-cover-generation.md",
+      "scopes": [
+        "cover",
+        "phase-copy-cover"
+      ],
+      "requires": [
+        "cover-delivery"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "4598d7b30f5919488e5932958a93c3abf7344c930e55207a27290702a1e50e8c"
+    },
+    {
+      "id": "kokoro-acoustic-padding",
+      "file": "rules/kokoro-acoustic-padding.md",
+      "scopes": [
+        "audio"
+      ],
+      "requires": [
+        "speech-breath-design",
+        "decision-lock"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "648f0b246fc8932b7ccca7199bd878eb3be44e91a3b03cbd0a4e762e91cf8ff5"
     },
     {
       "id": "kokoro-english-policy",
@@ -193,20 +497,70 @@
       ],
       "requires": [],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "8ef5c80a5362d4326c87a8d31ccadd68fa1066041635c6f3405ec4a10ad5f3a7"
+      "sha256": "a2d3dc43742e914ed79931a830e24597ff6eb8825fff3c825e032c05ffb99edd"
     },
     {
       "id": "module-contract",
       "file": "rules/module-contract.md",
       "scopes": [
-        "all"
+        "recovery"
       ],
       "requires": [
         "dialogue-oralization",
         "complete-delivery-checklist"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "18c46b368289fe0c6b3b7a847e7f1bf162b9958bdee2148efb65a8e735d1c02c"
+      "sha256": "36117ea451fbdaafa0abf2e10bb5ff1f9198cee3071f9644e3e97687c5e8f8de"
+    },
+    {
+      "id": "module-timing",
+      "file": "rules/module-timing.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "2805b095e54284be9320a65898dca4cc41ffef9c912cf821976f573e1f6c4304"
+    },
+    {
+      "id": "natural-dialogue-template",
+      "file": "rules/natural-dialogue-template.md",
+      "scopes": [
+        "copy",
+        "design",
+        "audio"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "18a1265860ceb3c72e3b22ce5987175d8d7877ddad57589fd3fb15290304be40"
+    },
+    {
+      "id": "phase-router",
+      "file": "rules/phase-router.md",
+      "scopes": [
+        "all"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "0d0400589e70fdbf5d9a144f05197368aabea2202c09f18e7f7ce7526f261186"
+    },
+    {
+      "id": "production-workflow",
+      "file": "rules/production-workflow.md",
+      "scopes": [
+        "phase-planning",
+        "phase-script",
+        "phase-audio",
+        "phase-scene",
+        "phase-animation",
+        "phase-video-delivery",
+        "phase-copy-cover",
+        "phase-delivery",
+        "phase-repair"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "0a7b6e19f2f04e2d9d51124b8f02cad0649fef05ba8250d0dbf4bbd861f9e858"
     },
     {
       "id": "pronunciation-standard",
@@ -219,7 +573,24 @@
         "dialogue-oralization"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "82178cd2a64ba173ccc3ecf16c78ce1a69aeaf2dd8c10d2f9da71a21955fbbf2"
+      "sha256": "c9fbe303eecc528197642ee1e1977e4df20890fd26e1615b50a9b16784148e4a"
+    },
+    {
+      "id": "qa-acceptance",
+      "file": "rules/qa-acceptance.md",
+      "scopes": [
+        "scene",
+        "audio",
+        "animation",
+        "delivery",
+        "phase-video-delivery",
+        "phase-copy-cover"
+      ],
+      "requires": [
+        "production-workflow"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "7f74b3f3bf9c27de053caef4d1b512437a30af282733c2804871a2012acf9cc9"
     },
     {
       "id": "render-verification",
@@ -233,7 +604,34 @@
         "complete-delivery-checklist"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "72df67855c324ba82f0557aa2e65c062342c50737a4fdfa70ae5e097e67ad8a2"
+      "sha256": "b612a999726bf002c01e3825a79e4379f94ed862e0579e858c87167afdc31f7f"
+    },
+    {
+      "id": "role-voice-profile",
+      "file": "rules/role-voice-profile.md",
+      "scopes": [
+        "character",
+        "audio",
+        "design"
+      ],
+      "requires": [
+        "decision-lock",
+        "speech-breath-design",
+        "character-python-speech"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "4f5efbba6500c5a392167059381514575e903f269061af933f741c75594292ea"
+    },
+    {
+      "id": "scene-blocking-continuity",
+      "file": "rules/scene-blocking-continuity.md",
+      "scopes": [
+        "scene",
+        "edit"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "db97c9f831d7b3663cf95dcbf8a369e58ade9737f4a4a49444de438ccdbb41f4"
     },
     {
       "id": "scene-continuity",
@@ -247,10 +645,56 @@
         "character-viseme-eyeline-standard",
         "text-typography",
         "text-safe-area",
-        "scene-blocking-continuity"
+        "scene-blocking-continuity",
+        "environment-hero-sequence"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "cf442401046b6bf0538a4def95f99a334875aaea85d6dedadfb189193e0d385a"
+      "sha256": "2d4f46801f83c51970e1d0a9fcb43e033feb857e6a8b8ca1a0401131f9ea84c9"
+    },
+    {
+      "id": "scene-layout-enforcement",
+      "file": "rules/scene-layout-enforcement.md",
+      "scopes": [
+        "scene",
+        "character",
+        "edit",
+        "render"
+      ],
+      "requires": [
+        "scene-blocking-continuity",
+        "scene-continuity",
+        "decision-lock",
+        "environment-hero-sequence"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "d7e9c6723fadacf17706fd99049a7ccbeca210062b8a590dc4420b86bdac7896"
+    },
+    {
+      "id": "set-camera-seating",
+      "file": "rules/set-camera-seating.md",
+      "scopes": [
+        "scene",
+        "phase-scene"
+      ],
+      "requires": [
+        "character-design"
+      ],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "b0199d42d303101749393fba3b99f514c5c809aa2b2cfb16f6bf16d06fd230f6"
+    },
+    {
+      "id": "shot-images",
+      "file": "rules/shot-images.md",
+      "scopes": [
+        "design",
+        "scene",
+        "edit",
+        "render",
+        "delivery"
+      ],
+      "requires": [],
+      "owner": "vibe-marketing-b2b-motion-comic",
+      "sha256": "81ba62c59bf84898ba5a7484ebacdd2b6a76fb042d0ced167f39c026642f38d3"
     },
     {
       "id": "speech-breath-design",
@@ -258,9 +702,11 @@
       "scopes": [
         "audio"
       ],
-      "requires": [],
+      "requires": [
+        "natural-dialogue-template"
+      ],
       "owner": "vibe-marketing-b2b",
-      "sha256": "7a9d414631dd9e3ca28d4d9a4bfb11b487f46144df58f869436ff39a2ea65409"
+      "sha256": "3d6f0037f65b0a955c79986e4ea336f6ccc84cc1798f9bd215d89dc6fc05f3af"
     },
     {
       "id": "story-design",
@@ -273,44 +719,21 @@
         "dialogue-oralization"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "8496d084c5b21daa46b2afe2aab8d63189fd4b8c341d4f53f9ab30d183ed3ba2"
+      "sha256": "0584f7ad83b807a1f83344ee09302ad2563d65673a06d8241468bfb9374fb4c7"
     },
     {
-      "id": "text-typography",
-      "file": "rules/text-typography.md",
+      "id": "swift-pm-continuity",
+      "file": "rules/swift-pm-continuity.md",
       "scopes": [
-        "cover",
-        "edit"
+        "scene"
       ],
       "requires": [
-        "text-safe-area"
+        "scene-blocking-continuity",
+        "scene-layout-enforcement",
+        "video-design-shot-language"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "dea5670604f8a9eb074148be501cc886e82959f92a4207f3b8b36e103e117963"
-    },
-    {
-      "id": "workflow",
-      "file": "rules/workflow.md",
-      "scopes": [
-        "all"
-      ],
-      "requires": [
-        "complete-delivery-checklist"
-      ],
-      "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "624a491a1746e1c277d6ee8121eaad6c973355dd2a957504bf1af023d9e736a7"
-    },
-    {
-      "id": "xiaohongshu-taboo",
-      "file": "rules/xiaohongshu-taboo.md",
-      "scopes": [
-        "copy",
-        "cover",
-        "design"
-      ],
-      "requires": [],
-      "owner": "vibe-marketing-b2b",
-      "sha256": "629c755f7af314718778bc81f56345a97b9d46a3456d31273434287fbd56ece7"
+      "sha256": "0d34a63fd434cc7a8bc7bc32e0713a36b565c30f4e7bbef06def6e5f7d6bb7b2"
     },
     {
       "id": "text-safe-area",
@@ -326,80 +749,57 @@
         "execution-contract"
       ],
       "owner": "vibe-marketing-b2b",
-      "sha256": "4fb62cf9fa2760444562a35c8ad21d07602719a03f423d185b624e7f21ca872c"
+      "sha256": "9cba15fe8605e793520fc4eb16504fa591408245520ec73dbdb5def0c8718b5c"
     },
     {
-      "id": "facial-library-usage",
-      "file": "rules/facial-library-usage.md",
+      "id": "text-typography",
+      "file": "rules/text-typography.md",
       "scopes": [
-        "character",
-        "scene",
+        "cover",
         "edit"
       ],
       "requires": [
-        "character-design",
-        "decision-lock",
-        "module-contract",
-        "facial-performance-defaults"
+        "text-safe-area"
       ],
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "d20ffad2d5cd6910202de839f11b10e044be60574d253506b6ec31c179302c49"
+      "sha256": "8330b0e7e761241e94021ebc7dbc10e232a9c8caa1fe6ac8b73ac84cd37f23df"
     },
     {
-      "id": "facial-performance-defaults",
-      "file": "rules/facial-performance-defaults.json",
+      "id": "top-view-blocking",
+      "file": "rules/top-view-blocking.md",
       "scopes": [
-        "character",
         "scene",
-        "edit"
+        "phase-scene"
       ],
-      "requires": [],
-      "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "b2238d34fdac9610513bfc568a69ac0d71e8751195dd4b84ee74a7df1ae91129"
+      "requires": [
+        "camera-placement-and-framing-principles"
+      ],
+      "sha256": "284a3fa811285cd1611ef848ba4b691a1cf5619ee217d3fbf9ef7f7cd0472bf3"
     },
     {
-      "id": "cover-style-defaults",
-      "file": "rules/cover-style-defaults.json",
-      "scopes": [
-        "cover"
-      ],
-      "requires": [],
-      "owner": "vibe-marketing-b2b",
-      "sha256": "e937df25e69df6ec48f29ed66d70deaab5ed6fc4a7342ddc81248ff2f9892799"
-    },
-    {
-      "id": "dialogue-oralization",
-      "file": "rules/dialogue-oralization.md",
+      "id": "video-design-shot-language",
+      "file": "rules/video-design-shot-language.md",
       "scopes": [
         "design",
-        "copy"
+        "scene"
       ],
       "requires": [
-        "decision-lock"
+        "environment-hero-sequence"
       ],
-      "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "1a514fc5988a94389386a46885b10dc27e0f82eb2e1783fa7cf4710e6b65326a"
+      "owner": "vibe-marketing-b2b",
+      "sha256": "eb256aaf8309c4e4f4cdd2ac6ad57b8f989067266050f18496fb2ea8be973296"
     },
     {
-      "id": "scene-blocking-continuity",
-      "file": "rules/scene-blocking-continuity.md",
+      "id": "xiaohongshu-taboo",
+      "file": "rules/xiaohongshu-taboo.md",
       "scopes": [
-        "scene",
-        "edit"
+        "copy",
+        "cover",
+        "design"
       ],
       "requires": [],
       "owner": "vibe-marketing-b2b",
-      "sha256": "d35c490cf5cf50e13e7c5e0206557cfcbbea21e3878279353abd2a88e9776b38"
-    },
-    {
-      "id": "complete-delivery-checklist",
-      "file": "rules/complete-delivery-checklist.md",
-      "scopes": [
-        "all"
-      ],
-      "requires": [],
-      "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "373ab10ee09a03d30e0dd866a3b79750ed52fcab2438da31dc746146c5ce950f"
+      "sha256": "3c1b489acc7ed6f5c42e7edd2ee696a5efa974eee278efd73996d7c2cfaf77ab"
     }
   ],
   "legacyPaths": {
@@ -431,7 +831,7 @@
     {
       "file": "scripts/validate-rule-execution.mjs",
       "owner": "vibe-marketing-b2b",
-      "sha256": "14d944cc5e21fdd8186dd2b4c4858f11dc95e419bed3fbc41df2006f5d17de5a"
+      "sha256": "5faf6396f300f93e0d3ef6ca036c72c2059ef12a542f9ee933b3e06debea5b51"
     },
     {
       "file": "scripts/init-rule-execution.mjs",
@@ -446,7 +846,7 @@
     {
       "file": "scripts/validate-dialogue-breath.mjs",
       "owner": "vibe-marketing-b2b",
-      "sha256": "0519e6b291dadb24bae33860bc6095f35f81f63d4502da16fe65c1d97d739d8a"
+      "sha256": "af3521bb8370a99dfdd88773c91b30aef74ebd9b6ecac09a5d9aee2fec4a4650"
     },
     {
       "file": "scripts/self-test-dialogue-breath.mjs",
@@ -466,12 +866,12 @@
     {
       "file": "scripts/validate-shot-durations.mjs",
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "4397b82d3e53b7fe5bc08d2ff5802771e512d552c215e1985d38910fbbd0aced"
+      "sha256": "bb90f5596de9622210c0c9cb1fc455edab4e7aa486f60656cdd5008cf47ceab6"
     },
     {
       "file": "scripts/self-test-shot-durations.mjs",
       "owner": "vibe-marketing-b2b-motion-comic",
-      "sha256": "fe8f8af2a3da0cd4f3f9d2a2a8bb216bc8e689abcaf6efd3962df34727f38f36"
+      "sha256": "00a537ac2cb4a23894bc233274cca194ab8236911a584601fb57ce1c6cef512e"
     },
     {
       "file": "scripts/validate-cover-panels.mjs",
@@ -482,6 +882,455 @@
       "file": "scripts/self-test-cover-panels.mjs",
       "owner": "vibe-marketing-b2b",
       "sha256": "a162b479975563ca656e57b2f4e5a497b9d2e7c5042825507532476e9f9cef57"
+    },
+    {
+      "file": "scripts/audio_operation_guard.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "24b8ceba3fc35badae9b764eb771f0c7ec7c1773842f4b05a3fb1f02eac3bd61"
+    },
+    {
+      "file": "scripts/audio_calibration_gate.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "67af7a32b558fc738b43cf2efd7c679b0616b7fd9c2f557d1a350909460322a0"
+    },
+    {
+      "file": "scripts/verify_pcm_pause_edit.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "1db360cfe4b00b6d84ab2d29b86c3625228c8c4343df8fbad1d75ea07478c2ae"
+    },
+    {
+      "file": "scripts/test_audio_repair_contract.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "90bb08edb93e27a2377402113b34ee32763df61aa5ea1fe2f1c51350753ef4f7"
+    },
+    {
+      "file": "scripts/test_audio_calibration_gate.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "83118323f41a3d5b90349a3a3295dbaefd1b878d14db28b13b71e37621c25c4b"
+    },
+    {
+      "file": "scripts/feature_source_lineage.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "sha256": "c0e25d30de9de2dbc760e3b40c467a0b78556b799093a0561ba6aa18061cee0a"
+    }
+  ],
+  "scripts": [
+    {
+      "id": "validate-generation-references",
+      "file": "scripts/validate-generation-references.py",
+      "scopes": [
+        "scene",
+        "phase-scene"
+      ],
+      "sha256": "5b547d2318cd1872253a6ac82d1f13b78f021cd27e6f70d40af47b8e9646856f"
+    },
+    {
+      "id": "self-test-generation-references",
+      "file": "scripts/self-test-generation-references.mjs",
+      "scopes": [
+        "scene",
+        "phase-scene"
+      ],
+      "sha256": "b644bfbc17c2e447161a3529ddd8fa9feb6c24d505c1336663d356477a327ccb"
+    },
+    {
+      "id": "cover-generation-request",
+      "file": "scripts/cover-generation-request.mjs",
+      "scopes": [
+        "cover",
+        "phase-copy-cover"
+      ],
+      "sha256": "731fb7111da36487cb8daf604de775f87d8b7088f64e8328f73fc53bb445f640"
+    },
+    {
+      "id": "self-test-cover-generation",
+      "file": "scripts/self-test-cover-generation.mjs",
+      "scopes": [
+        "cover",
+        "phase-copy-cover"
+      ],
+      "sha256": "e019f0a693a8f366c655cdedbe21ccc6e5399f02d3d39b5174a63b34202dd6c5"
+    },
+    {
+      "id": "feature-source-lineage",
+      "file": "scripts/feature_source_lineage.py",
+      "scopes": [
+        "character",
+        "scene",
+        "render",
+        "phase-scene",
+        "phase-animation",
+        "phase-delivery"
+      ],
+      "sha256": "c0e25d30de9de2dbc760e3b40c467a0b78556b799093a0561ba6aa18061cee0a"
+    },
+    {
+      "id": "validate-scene-anatomy",
+      "file": "scripts/validate-scene-anatomy.py",
+      "scopes": [
+        "character",
+        "scene",
+        "render",
+        "phase-scene",
+        "phase-animation",
+        "phase-delivery"
+      ],
+      "sha256": "0bdbfadef0e36f9aee582f61c2cb11b5c1aae2b11be9b59386c8065d5bbb899f"
+    },
+    {
+      "id": "production-workflow",
+      "file": "scripts/production-workflow.mjs",
+      "scopes": [
+        "phase-scene",
+        "phase-delivery"
+      ],
+      "sha256": "682b0ef2ea3423c00e059c82f4b406851d46ccc25b5dea73541907b523c8fd30"
+    },
+    {
+      "id": "record-production-output",
+      "file": "scripts/record-production-output.mjs",
+      "scopes": [
+        "phase-scene",
+        "phase-delivery"
+      ],
+      "sha256": "a9b3af866839927876c45c793a8ba46c02cca9a92804894d6eafc41b1f759938"
+    },
+    {
+      "id": "story-scene-request",
+      "file": "scripts/story-scene-request.mjs",
+      "scopes": [
+        "phase-scene",
+        "phase-delivery"
+      ],
+      "sha256": "b738691356c6e97c50318f00a11dcca5e797378846692c65d70320d71d7aafcf"
+    },
+    {
+      "id": "self-test-story-production",
+      "file": "scripts/self-test-story-production.mjs",
+      "scopes": [
+        "phase-scene",
+        "phase-delivery"
+      ],
+      "sha256": "a5d29858bb9012d95603797bb898119e27feb36970c675b683f0eed197f2e073"
+    },
+    {
+      "id": "self-test-story-scene",
+      "file": "scripts/self-test-story-scene.py",
+      "scopes": [
+        "phase-scene",
+        "phase-delivery"
+      ],
+      "sha256": "d618aeb42dc667eb241c0859dfcae8e0c171698a4df22fab93a9acda1314c997"
+    },
+    {
+      "file": "scripts/mouth_orientation.py",
+      "sha256": "1d07b55cdee0263f0dc2a1cfdfd5c7468c56ec5ccdd53aee6958975fc0746388",
+      "scope": "Signed mouth perspective binding"
+    },
+    {
+      "file": "scripts/frontal-speaker-gaze.mjs",
+      "sha256": "0a97ba797b27010bde562286ee9d7e78dd55e046002a12b0a7b4dbaf7c1fa8c8",
+      "scope": "Frontal camera gaze production prompt guard"
+    },
+    {
+      "id": "matching-strategy",
+      "file": "scripts/matching_strategy.py",
+      "scopes": [
+        "character",
+        "phase-animation",
+        "recovery"
+      ],
+      "sha256": "6aaf592cde1327465159b42ad1a8bb4df163f550af93c9c3abe7c6075da0e504"
+    },
+    {
+      "id": "test-matching-strategy",
+      "file": "scripts/test_matching_strategy.py",
+      "scopes": [
+        "character",
+        "phase-animation",
+        "recovery"
+      ],
+      "sha256": "d3cad45594d0dfa81b22df377932993b5e9669115695f93159db042909afd13e"
+    },
+    {
+      "id": "self-test-blink-frame-clock",
+      "file": "scripts/self-test-blink-frame-clock.py",
+      "scopes": [
+        "phase-animation",
+        "phase-delivery"
+      ],
+      "sha256": "66f39ca55b89edc81e7e520eb6f3e2c4dfc89f1849578f55a71053d6b912e595"
+    },
+    {
+      "file": "scripts/work-item-clock.mjs",
+      "sha256": "aceb5668db169a9ccd9116834dff35f19e7e917c2dd9251227edff595e8047db"
+    },
+    {
+      "id": "work-item-clock",
+      "file": "scripts/work-item-clock.mjs",
+      "scopes": [
+        "all"
+      ],
+      "owner": "vibe-marketing-b2b",
+      "sha256": "aceb5668db169a9ccd9116834dff35f19e7e917c2dd9251227edff595e8047db"
+    },
+    {
+      "file": "scripts/speaker_recording_plan.py",
+      "sha256": "e2ca17919b3bec15f2d66f1716e2743c9bdccc0c74fc34448345cc14108284a5",
+      "owner": "workspace/tools/video-generation",
+      "scope": "same-speaker recording preflight; no speech-quality claim"
+    },
+    {
+      "file": "scripts/test_speaker_recording_plan.py",
+      "sha256": "221c63aced857de785bb8c40ab66f108240cc87eeeb1ac17b54bf204038ce468",
+      "owner": "workspace/tools/video-generation",
+      "scope": "same-speaker recording preflight; no speech-quality claim"
+    },
+    {
+      "file": "scripts/breath_notation.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "full visible pause notation; not measured audio",
+      "sha256": "b44d865fedaf9d9164307a37169ac422c13775d051bff65188cc1b774c08caf6"
+    },
+    {
+      "file": "scripts/kokoro_effective_reading.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "effective P0 consumption; no listening claim",
+      "sha256": "e3494686b759bf542b82846621d4a84d36f395f6d66ef1221e25bbdf1e784658"
+    },
+    {
+      "file": "scripts/test_kokoro_effective_reading.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "effective P0 consumption; no listening claim",
+      "sha256": "44d0102a5a443581ae19d9ede8a29e0473681b16fe7022de9b3474608948bb48"
+    },
+    {
+      "id": "self-test-blink-entry-capacity",
+      "file": "scripts/self-test-blink-entry-capacity.py",
+      "scopes": [
+        "edit"
+      ],
+      "sha256": "4b24ab3da7157f94efc5be94e9ac704d4ba3801730fd3f8abf9b70daa09851c2"
+    },
+    {
+      "id": "set-camera-seating",
+      "file": "scripts/set-camera-seating.mjs",
+      "scopes": [
+        "scene",
+        "phase-scene"
+      ],
+      "sha256": "4d39efd643a09ed2c4773a5c47be50d5490abb20af2dc93c9f35d6823f34b97a"
+    },
+    {
+      "id": "flat-skin-fill",
+      "file": "scripts/flat_skin_fill.py",
+      "scopes": [
+        "phase-animation",
+        "phase-repair"
+      ],
+      "sha256": "8d24add229d5806274f0b0c6ef4efbb63ed15dad69e61329f142685895e39265"
+    },
+    {
+      "id": "select-mouth-eyes",
+      "file": "scripts/select_mouth_eyes.py",
+      "scopes": [
+        "phase-animation",
+        "phase-repair"
+      ],
+      "sha256": "dde03689464f19f5df98754dc1ab609c766731afa616dd4043b7a2999d66154a"
+    }
+  ],
+  "sharedRuntimeSources": [
+    {
+      "source": "tools/local-viseme-compositor/native_master_eye_library.py",
+      "target": "runtime/local-viseme-compositor/native_master_eye_library.py",
+      "sha256": "31c36b91d566aef63b901f7e89afd8043eb338df0c87c18c06409358caae87af",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "runtime source binding; distribution-manifest verifies actual copy"
+    },
+    {
+      "source": "tools/local-viseme-compositor/resolve_verified_library.py",
+      "target": "runtime/local-viseme-compositor/resolve_verified_library.py",
+      "sha256": "b7bb1d9a77d6bb87b96c439bb90101f2a31dc47d7daf649fd12cf712897b4292",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "runtime source binding; distribution-manifest verifies actual copy"
+    },
+    {
+      "source": "tools/local-viseme-compositor/verify_feature_asset_record.py",
+      "target": "runtime/local-viseme-compositor/verify_feature_asset_record.py",
+      "sha256": "79805c57c66a839575c112ae855fde2aad29b606565a8e8544eaa073ff0353b1",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "runtime source binding; distribution-manifest verifies actual copy"
+    },
+    {
+      "source": "tools/scene-layout/local_feature_metadata_refresh.py",
+      "target": "runtime/scene-layout/local_feature_metadata_refresh.py",
+      "sha256": "591e2942bd9694096a5e34003bbf0c2c1fcca7f6389ae07dca13fc814a5b882b",
+      "owner": "workspace/tools/scene-layout",
+      "scope": "runtime source binding; distribution-manifest verifies actual copy"
+    },
+    {
+      "source": "tools/scene-layout/layout_contract.py",
+      "target": "runtime/scene-layout/layout_contract.py",
+      "sha256": "4b136161b4fd1e1f0111f19d814fba93366ff1affc7b077da99515b90f02cea4",
+      "owner": "workspace/tools/scene-layout",
+      "scope": "runtime source binding; distribution-manifest verifies actual copy"
+    },
+    {
+      "source": "tools/video-generation/kokoro_breath_master.py",
+      "target": "runtime/video-generation/kokoro_breath_master.py",
+      "sha256": "8a4df294818d44ed72f1487287e4265b30d9f4531d70732cd18dd497117a2a63",
+      "owner": "workspace/tools/video-generation",
+      "scope": "actual reread/cache consumer and its behavior regression; not listening quality"
+    },
+    {
+      "source": "tools/video-generation/test_reread_cache_bypass.py",
+      "target": "runtime/video-generation/test_reread_cache_bypass.py",
+      "sha256": "0034fe1d0c8260c1fe74d92bc24c054154665bce5c3396cc35b19d0e49ebd802",
+      "owner": "workspace/tools/video-generation",
+      "scope": "actual reread/cache consumer and its behavior regression; not listening quality"
+    },
+    {
+      "source": "tools/video-typography/render_annotation_layers.py",
+      "target": "runtime/video-typography/render_annotation_layers.py",
+      "owner": "workspace/tools/video-typography",
+      "scope": "Future copyright/authorship real producer and negative regression",
+      "sha256": "f756b2b30cfa93ad361324798a7fee748ea74c9eece19f1552f5116fe297a626"
+    },
+    {
+      "source": "tools/video-typography/test_attribution_placement.py",
+      "target": "runtime/video-typography/test_attribution_placement.py",
+      "owner": "workspace/tools/video-typography",
+      "scope": "Future copyright/authorship real producer and negative regression",
+      "sha256": "2f003c3802ccf815305bb849b523bd9b0624fd12b3fbfa6c57ca404150c5d9a7"
+    },
+    {
+      "source": "tools/local-viseme-compositor/fixed_source_mask.py",
+      "target": "runtime/local-viseme-compositor/fixed_source_mask.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-pixel protection or bounded patch consumer; not visual approval.",
+      "sha256": "0d111bc5b2dc924f4d2641a85025bcc0af27f02c06cef3645dfa5f1829386ba3"
+    },
+    {
+      "source": "tools/local-viseme-compositor/eye_clearance_points.py",
+      "target": "runtime/local-viseme-compositor/eye_clearance_points.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-pixel protection or bounded patch consumer; not visual approval.",
+      "sha256": "7fa12c7b7e242cb24253c6b977ec8b5da22946199be2bf3e5bcae645b845dad9"
+    },
+    {
+      "source": "tools/local-viseme-compositor/register_scene_features.py",
+      "target": "runtime/local-viseme-compositor/register_scene_features.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-pixel protection or bounded patch consumer; not visual approval.",
+      "sha256": "96f3e1b434cbd3116f9406e4a0c77e9c9769926a6a5457d120755feb04d2a022"
+    },
+    {
+      "source": "tools/local-viseme-compositor/rim_boundary.py",
+      "target": "runtime/local-viseme-compositor/rim_boundary.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-pixel protection or bounded patch consumer; not visual approval.",
+      "sha256": "55dd566c2b819347703a6539be598296ef031a4ddfde7cee171e34d724410926"
+    },
+    {
+      "source": "tools/video-generation/bounded_patch_overlay.py",
+      "target": "runtime/video-generation/bounded_patch_overlay.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "Actual source-pixel protection or bounded patch consumer; not visual approval.",
+      "sha256": "c708c37afa051b402991cb736cbd3b132241f432f053d6f46df993071fc77504"
+    },
+    {
+      "source": "tools/local-viseme-compositor/mouth_orientation.py",
+      "target": "runtime/local-viseme-compositor/mouth_orientation.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-bound orientation consumer and regression",
+      "sha256": "4edfcd833c8be3eb7cdcbef7e27f9bbd1416bc1a70dde019e4325dab9ea0e08f"
+    },
+    {
+      "source": "tools/local-viseme-compositor/test_mouth_orientation.py",
+      "target": "runtime/local-viseme-compositor/test_mouth_orientation.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-bound orientation consumer and regression",
+      "sha256": "6f1edc2f1e8313a6fe8b039430aa13982f11bf4aaf9ade98313e566fb2125d88"
+    },
+    {
+      "source": "tools/local-viseme-compositor/fit_mouth_from_rest.py",
+      "target": "runtime/local-viseme-compositor/fit_mouth_from_rest.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-bound orientation consumer and regression",
+      "sha256": "e8d955c950def6c2f1d401503b297bc087f9ef6fb5e21b2a01ce701243384fb5"
+    },
+    {
+      "source": "tools/local-viseme-compositor/original_reference_guides.py",
+      "target": "runtime/local-viseme-compositor/original_reference_guides.py",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Actual source-bound orientation consumer and regression",
+      "sha256": "01f43ad2af837b8b2dcf54792724b8162eb4efe540a48c169ca2796dc6555b19"
+    },
+    {
+      "source": "tools/local-viseme-compositor/frontal_gaze_policy.py",
+      "target": "runtime/local-viseme-compositor/frontal_gaze_policy.py",
+      "sha256": "7f63b74dbab3808ca5d1a94c25474a973858adfc647e15834effea45ad74fa41",
+      "owner": "workspace/tools/local-viseme-compositor",
+      "scope": "Runtime source selection guard; not visual QA"
+    },
+    {
+      "source": "tools/local-viseme-compositor/matching_strategy.py",
+      "target": "runtime/local-viseme-compositor/matching_strategy.py",
+      "sha256": "6aaf592cde1327465159b42ad1a8bb4df163f550af93c9c3abe7c6075da0e504",
+      "owner": "skill/scripts/matching_strategy.py; workspace runtime alias",
+      "scope": "matching strategy protocol; input evidence only"
+    },
+    {
+      "source": "tools/video-generation/speaker_recording_plan.py",
+      "target": "runtime/video-generation/speaker_recording_plan.py",
+      "sha256": "9e68210ee33d33078fdf9194f70afe96e7b99bdfd2bf54c56cc419a9709dc414",
+      "owner": "workspace/tools/video-generation"
+    },
+    {
+      "source": "tools/video-generation/test_speaker_recording_plan.py",
+      "target": "runtime/video-generation/test_speaker_recording_plan.py",
+      "sha256": "221c63aced857de785bb8c40ab66f108240cc87eeeb1ac17b54bf204038ce468",
+      "owner": "workspace/tools/video-generation"
+    },
+    {
+      "source": "tools/video-generation/breath_notation.py",
+      "target": "runtime/video-generation/breath_notation.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "b44d865fedaf9d9164307a37169ac422c13775d051bff65188cc1b774c08caf6"
+    },
+    {
+      "source": "tools/video-generation/kokoro_effective_reading.py",
+      "target": "runtime/video-generation/kokoro_effective_reading.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "e3494686b759bf542b82846621d4a84d36f395f6d66ef1221e25bbdf1e784658"
+    },
+    {
+      "source": "tools/video-generation/test_kokoro_effective_reading.py",
+      "target": "runtime/video-generation/test_kokoro_effective_reading.py",
+      "owner": "workspace/tools/video-generation",
+      "sha256": "44d0102a5a443581ae19d9ede8a29e0473681b16fe7022de9b3474608948bb48"
+    },
+    {
+      "source": "tools/video-generation/character_speech_driver.py",
+      "target": "runtime/video-generation/character_speech_driver.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "Single speech Markdown compilation and actual synthesis-source guards; no voice QA.",
+      "sha256": "86306dff7eddc4c8aa467037d119378fb4a99f13ee62c39714f3846d5ec4acf0"
+    },
+    {
+      "source": "tools/video-generation/speech_markdown.py",
+      "target": "runtime/video-generation/speech_markdown.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "Single speech Markdown compilation and actual synthesis-source guards; no voice QA.",
+      "sha256": "5aad18aa4d195132cf8956f06074271871c4f0b8a6ac86b5d53bd72965f55be9"
+    },
+    {
+      "source": "tools/video-generation/test_speech_markdown.py",
+      "target": "runtime/video-generation/test_speech_markdown.py",
+      "owner": "workspace/tools/video-generation",
+      "scope": "Single speech Markdown compilation and actual synthesis-source guards; no voice QA.",
+      "sha256": "7eb26ebcb750fe388a0fd52991466a9e84c7c5219937a80cd62b67050ab2c8c0"
     }
   ]
 }

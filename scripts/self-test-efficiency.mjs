@@ -1,0 +1,51 @@
+#!/usr/bin/env node
+import {spatialTestFixture} from './spatial-test-fixture.mjs';
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {PRODUCTION_PHASES,OUTPUTS} from './production-workflow.mjs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+
+const skill=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
+const wi=process.argv.indexOf('--workdir');const tmp=wi>=0?path.resolve(process.argv[wi+1]):fs.mkdtempSync(path.join(os.tmpdir(),'comic-efficiency-'));fs.mkdirSync(tmp,{recursive:true});
+const project=path.join(tmp,'project');fs.mkdirSync(project,{recursive:true});
+const run=(script,args,expect=0)=>{const r=spawnSync(process.execPath,[path.join(skill,'scripts',script),...args],{encoding:'utf8'});if(r.status!==expect) throw new Error(`${script} status ${r.status}, expected ${expect}\n${r.stdout}\n${r.stderr}`);return r};
+run('init-execution-state.mjs',['--project',project,'--phase','scene']);
+run('validate-execution-state.mjs',['--state',path.join(project,'notes','execution-state.json')]);
+const proxy=path.join(tmp,'proxy.jpg');fs.writeFileSync(proxy,Buffer.alloc(220000,1));
+const design=path.join(tmp,'design.md'),designLock=path.join(tmp,'video-design-shot-lock.json');
+fs.writeFileSync(design,`# 测试\n- 全片发言角色：victor\n\n## 场景总锁\n\n### 场景 S01\n- 场景ID：S01\n- 环境母版/世界ID：room-v1\n- 空间结构与固定锚点：桌、窗、门固定\n- 人物初始位置：Victor在右侧\n- 主轴/允许机位半区：同侧机位\n- 时间/光线/画风：午后窗光，日漫\n\n### 等轴测房间规划\n- 母版文件：source/isometric.png\n- SWIFT.S：Synthetic planning fixture S\n- SWIFT.W：Synthetic planning fixture W\n- SWIFT.I：Synthetic planning fixture I\n- SWIFT.F：等轴测剖视\n- SWIFT.T：Synthetic planning fixture T\n- SWIFT.P：Synthetic planning fixture P\n- SWIFT.M：Synthetic planning fixture M\n\n### Hero shot规划\n- 母版文件：assets/scenes/S01T01.png\n- 关联镜头：S01T01\n- SWIFT.S：Synthetic planning fixture S\n- SWIFT.W：Synthetic planning fixture W\n- SWIFT.I：Synthetic planning fixture I\n- SWIFT.F：Synthetic planning fixture F\n- SWIFT.T：Synthetic planning fixture T\n- SWIFT.P：Synthetic planning fixture P\n- SWIFT.M：Synthetic planning fixture M\n\n## 逐镜头设计\n\n### 镜头 S01T01\n- 出镜角色：victor\n- 母版类型：正常透视人物关系母版\n- 方法：SWIFT PM\n- 场景锁：S01\n- 叙事目的：Victor向听众提出问题\n- 时长：3秒估计\n- 景别/机位：平视中景\n- 可见/画外角色：Victor可见\n- 人物位置/视线：Victor原位看听众\n- 动作起点→变化→结束：抬眼→提问→等待\n- 环境锚点/禁止变化：桌窗门不变\n- 前后镜承接：后接听众反应\n- 资产交接：生成关键帧\n- SWIFT.S：Victor\n- SWIFT.W：room-v1\n- SWIFT.I：提出问题\n- SWIFT.F：平视中景\n- SWIFT.T：同日下午\n- SWIFT.P：固定窗光\n- SWIFT.M：批准日漫画风\n`);
+run('validate-video-design-shots.mjs',['--design',design,'--lock',designLock]);
+const base={...spatialTestFixture(tmp),shotId:'S01T01',videoDesignLock:path.basename(designLock),canvas:'1080x1920',camera:{shotSize:'medium',angle:'eye-level'},prompt:'固定室内世界，当前镜头为中景和平视机位。角色面向明确受话人，保持身份、发型、服装、座位、家具尺度、时间和光线一致。人物表情自然，眼神落点明确，身体姿态承接上一镜头，双手结构完整。画面中不生成任何文字、标识或字幕，所有字幕与说明文字均由后期确定性叠加。',visibleRoles:['victor'],references:[{role:'victor',path:proxy,kind:'proxy'}]};
+const request=path.join(tmp,'request.json'),compiled=path.join(tmp,'compiled.json');fs.writeFileSync(request,JSON.stringify(base));
+run('compile-generation-request.mjs',['--input',request,'--output',compiled]);
+base.references.push({role:'ghost',path:proxy,kind:'proxy'});fs.writeFileSync(request,JSON.stringify(base));
+run('compile-generation-request.mjs',['--input',request,'--output',compiled],1);
+base.references=base.references.slice(0,1);base.attempts=[{errorClass:'eyeline',status:'failed'},{errorClass:'eyeline',status:'failed'}];fs.writeFileSync(request,JSON.stringify(base));
+run('compile-generation-request.mjs',['--input',request,'--output',compiled],1);
+const fullProject=path.join(tmp,'full-video');fs.mkdirSync(fullProject,{recursive:true});
+run('init-execution-state.mjs',['--project',fullProject,'--phase','planning','--workflow','full-video']);
+const fullState=path.join(fullProject,'notes','execution-state.json');
+run('record-goal-status.mjs',['--state',fullState,'--status','active','--goal-id','self-test-goal']);
+run('record-execution-pause.mjs',['--state',fullState,'--action','pause','--reason','human-qa']);
+run('record-execution-pause.mjs',['--state',fullState,'--action','resume']);
+run('advance-execution-phase.mjs',['--state',fullState,'--next','script'],1);
+const file=path.join(fullProject,'handoff.bin');fs.writeFileSync(file,'Synthetic production handoff. Not a QA verdict.');
+const fill=phase=>{for(const name of OUTPUTS[phase]){let f=file;if(name==='videoDelivery'){f=path.join(fullProject,'video-receipt.json');fs.writeFileSync(f,JSON.stringify({video:{file:path.basename(file),sha256:crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')},deliveredAt:new Date().toISOString(),shareLink:'test://synthetic-video'}));}run('record-production-output.mjs',['--state',fullState,'--name',name,'--file',f]);}};
+for(let i=0;i<PRODUCTION_PHASES.length-1;i++){
+ const phase=PRODUCTION_PHASES[i];
+ if(phase==='animation')run('advance-execution-phase.mjs',['--state',fullState,'--next','copy-cover'],1);
+ if(phase==='audio')run('advance-execution-phase.mjs',['--state',fullState,'--next','scene'],1);
+ fill(phase);run('advance-execution-phase.mjs',['--state',fullState,'--next',PRODUCTION_PHASES[i+1]]);
+ run('validate-execution-state.mjs',['--state',fullState]);
+}
+run('advance-execution-phase.mjs',['--state',fullState,'--next','repair']);
+run('advance-execution-phase.mjs',['--state',fullState,'--next','delivery']);
+fill('delivery');
+const efficiency=path.join(fullProject,'qa','efficiency-report.md');
+run('report-efficiency.mjs',['--state',fullState,'--output',efficiency]);
+run('validate-execution-state.mjs',['--state',fullState]);
+if(!fs.readFileSync(efficiency,'utf8').includes('Skill优化建议')) throw new Error('efficiency report missing optimization section');
+run('record-goal-status.mjs',['--state',fullState,'--status','complete']);
+console.log(JSON.stringify({ok:true,checks:['state-init','state-sha','video-design-shot-lock','visible-role-allowlist','same-class-circuit-breaker','goal-status','pause-resume','phase-timing','eight-phase-production-order','audio-handoff-required','video-before-copy-cover','handoff-is-not-QA','delivery-jump-rejected','repair-return','efficiency-report']},null,2));

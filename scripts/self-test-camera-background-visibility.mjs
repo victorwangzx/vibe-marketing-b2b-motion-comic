@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {inspectCameraBackgroundVisibility as inspect} from './camera-background-visibility.mjs';
+const make=()=>({backgroundWalls:{west:{start:[-3.4,-3.1],end:[-3.4,3.2]},north:{start:[-3.4,3.2],end:[3.4,3.2]}},actors:{guo:{position:[-.65,1.05]}},cameras:{Camera1:{position:[2.7,-2.2],targetRole:'guo',viewCone:{aimPoint:[0,1.05],horizontalFovDegrees:55,requiredBackgroundWalls:['west','north']}}}});
+const plan={spatialPlanningPolicyVersion:3,shots:[{visualKind:'scene',cameraId:'Camera1'}]};
+const results=[];
+inspect(plan,make());results.push('开放侧朝两面墙的示意视野通过');
+const old=make();old.cameras.Camera1.position=[-2.2,-1.8];old.cameras.Camera1.viewCone.aimPoint=[-.65,1.05];
+assert.throws(()=>inspect(plan,old),/cannot see declared background wall: west/);results.push('原错误Camera1坐标即使移除否决标记仍因看不到西背景墙而拒绝');
+const rejected=make();rejected.useStatus='rejected-do-not-produce';assert.throws(()=>inspect(plan,rejected),/Rejected spatial plan/);results.push('已否决world拒绝');
+assert.throws(()=>inspect({...plan,spatialPlanningStatus:'rejected-pending-reblocking'},make()),/Rejected spatial plan/);results.push('已否决plan拒绝');
+const off=make();off.actors.guo.position=[3.3,-2.9];assert.throws(()=>inspect(plan,off),/target outside view cone/);results.push('发言目标落在视野外拒绝');
+const missing=make();delete missing.cameras.Camera1.viewCone;assert.throws(()=>inspect(plan,missing),/needs actual view cone/);results.push('新规划缺取景范围拒绝');
+console.log(JSON.stringify({passed:true,checks:results,scope:'示意几何回归；不认证项目的新调度或实图'},null,2));

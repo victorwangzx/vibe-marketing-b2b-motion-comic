@@ -10,6 +10,15 @@
 
 ## 文案交付的强制依赖
 
-撰写、修改和交付发布文案前，必须完整阅读[xiaohongshu-taboo.md](xiaohongshu-taboo.md)的十条写作策略和适用平台规则。权威来源为[用户指定的基础营销文件](xiaohongshu-taboo.md)，本目录携带相同发行快照以支持独立使用。维护时先更新权威来源再同步核对SHA，不另写第二套文案策略。非小红书内容采用适用策略，平台限制按真实目标核验。
+撰写、修改和交付发布文案前，必须完整阅读[xiaohongshu-taboo.md](xiaohongshu-taboo.md)的十条写作策略和适用平台规则。权威来源为[用户指定的基础营销文件](/Users/admin/.codex/skills/vibe-marketing-b2b/rules/xiaohongshu-taboo.md)，本目录携带相同发行快照以支持独立使用。维护时先更新权威来源再同步核对SHA，不另写第二套文案策略。非小红书内容采用适用策略，平台限制按真实目标核验。
 
-生产配置分别记录`coverTitle`与`postTitle`，不得以同一`title`同时填充两处；另记录`titleRelationship`、`contrastMechanism`及其在视频/正文中的兑现位置。封面标题保持简洁，可用真实可兑现的噱头、反差、悬念、问题、风险或机会信号制造认知缺口；发布标题通常15—20个可见字符，补足对象、场景、机制、判断或阅读收获，硬上限20个可见字符（标点和emoji均计数）。按上述依赖规则检查同主题不同表达、规范化后不同、关系互补、反差成立和正文兑现，并人工核对实际封面文字与实际发布文本。角度和信息层次可以反差，事实结论不得矛盾。保存十条策略自检、双标题比对、事实及平台检查。既有批准冲突按决策锁处理；未配对不声称整包通过。
+生产配置分别记录`coverTitle`与`postTitle`，不得以同一`title`同时填充两处；另记录`titleRelationship`、`contrastMechanism`及其在视频/正文中的兑现位置。新闻封面标题是一句表达完整的短句，不是长句。句中带上来源专名和这条新闻的结论，用标题的说法，通常一两行能读完；不把专名和结论拆成几个词，也不写成一段说明。发布标题用白话写出下一步动作或要探讨的方向，通常15—20个可见字符，硬上限20个可见字符（标点和emoji均计数）。按上述依赖规则检查同主题不同表达、规范化后不同、关系互补、反差成立和正文兑现，并人工核对实际封面文字与实际发布文本。角度和信息层次可以反差，事实结论不得矛盾。保存十条策略自检、双标题比对、事实及平台检查。既有批准冲突按决策锁处理；未配对不声称整包通过。
+
+## 一份发布内容与实际标题交接（v6.9）
+适用平台列表不代表同时制作多个平台版本。新状态默认publishingScope.postCount:1；只有真实用户明确要求多平台/多份时才增加数量，并记录actor:user及原话。双标题仍是一份内容的封面标题与发文标题，双比例封面也不增加发文数量。
+
+新copy-cover交接绑定`publishingPackage:{file,sha256}`，由`publishing-package.mjs <package.json>`核真实文件。package含scope.postCount、titlePlan绑定、posts绑定数组、covers数组（image/layout绑定和rowId）、titleSelection及editorialReview。layout实际消费者输出titleLines（或rows中同name的titleLines），不是人工另抄一份“最终标题”。
+
+titleSelection记录basis/payoff/storyTitle；新闻再记录preferredAnchor或anchorExceptionReason，优先真实重要地名/专名，不能让次要故事切口替代新闻核心。故事名不自动当封面批准，只有真正的用户封面指定才记actor:user。editorialReview必须记录实际原尺寸/缩略与正文兑现的发现。检查器比对实际Markdown首标题、实际排字行、五标签、scope与文件数量；已有标题策略检查只是其中一环，不能代替语义判断。历史正式文件按工作区规则保留但退出当前package，不能把历史文件数量冒充本次当前发文数量。
+
+新文案实际写入使用`node scripts/write-publishing-posts.mjs --draft <JSON> --out-dir <过程目录>`；draft含scope、titlePlan绑定与posts[{filename,body}]。写入前共享requirePostScope核对数量和真实多份授权，整批校验后才写文件，不能先生成两份再靠交付清单藏掉多余稿。标题由同一titlePlan写入正文首行；现有正式文件不静默覆盖。

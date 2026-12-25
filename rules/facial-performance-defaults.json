@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "version": "1.0",
-  "scope": "restrained-2d-motion-comic-neutral-performance",
-  "authority": "Production defaults, not a universal physiological optimum. Existing explicit project approvals override these defaults.",
+  "version": "2.3",
+  "scope": "role-distinct-motion-comic-performance",
+  "authority": "User-directed production rule2026-11-13: first blink starts within1second, subsequent onset intervals2–3seconds, multiple visible actors staggered. Research informs context only, does not override this chosen rule.",
   "blink": {
-    "meanIntervalSeconds": 5.5,
+    "meanIntervalSeconds": 2.5,
     "intervalRangeSeconds": [
-      4.0,
-      7.0
+      2.0,
+      3.0
     ],
     "firstBlinkWindowSeconds": [
-      3.5,
-      5.5
+      0.65,
+      1.1
     ],
-    "shortGroupNoBlinkBelowSeconds": 4.4,
-    "headTailHoldSeconds": 0.65,
+    "shortGroupNoBlinkBelowSeconds": 1.0,
+    "headTailHoldSeconds": 0.15,
     "cutAvoidSeconds": 0.45,
     "emphasisAvoidSeconds": 0.3,
     "nominalDurationSeconds": 0.39,
     "closingSeconds": 0.12,
     "closedHoldSeconds": 0.08,
     "openingSeconds": 0.19,
-    "countFormula": "Round-half-up(visible audio-timeline duration / mean interval), capped by first-delay/minimum-gap/end-margin capacity; report audio-only count separately. Cut/word constraints can leave an unmet target; never force extra blinks near a join.",
+    "countFormula": "Round-half-up visible-duration/context mean, capped by legal visible placement capacity, with a pre-search floor from minimum coverage under unchanged first-entry,2–3second interval, cut and emphasis exclusions. Unmet constraints remain failure; never reduce target after search.",
     "clockMode": "role-global-audio-clock",
     "continuousAcrossCameraCuts": true,
     "resetAtShotStart": false,
@@ -29,10 +29,53 @@
     "preferSemanticPauses": true,
     "quantization": "Quantize absolute event boundaries to actual fps once; preserve nominal phase seconds and report actual exposure frames.",
     "rollingWindowSeconds": 10.0,
-    "maxBlinksPerRollingWindow": 2,
+    "maxBlinksPerRollingWindow": 5,
     "idealFirstWindowFraction": 0.4,
     "targetJitterAmplitudeSeconds": 0.8,
-    "lastBlinkTargetTailSeconds": 1.25
+    "lastBlinkTargetTailSeconds": 0.8,
+    "listenerFirstBlinkStartWithinSeconds": 1.0,
+    "multiActorMinimumOnsetSeparationSeconds": 0.15,
+    "minimumVisibleCoverageBudget": true
   },
-  "defaultFps": 30
+  "defaultFps": 30,
+  "defaultActivity": "conversation",
+  "research": {
+    "reviewedOn": "2026-11-13",
+    "primarySources": [
+      "https://doi.org/10.1002/mds.870120629",
+      "https://doi.org/10.1016/0165-1781(81)90070-6",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9927758/"
+    ],
+    "rateConversion": "60 / blinks-per-minute is only equivalent uniform average spacing, not the study-measured mean interblink interval.",
+    "firstBlink": "First-second listener requirement is user-directed staging, not a physiological finding.",
+    "duration": "Existing approved0.39second slow blink unchanged; frequency research does not validate duration."
+  },
+  "roleCadences": {
+    "guo-teacher": {
+      "meanIntervalSeconds": 2.3,
+      "intervalJitterSeconds": 0.18
+    },
+    "li-principal": {
+      "meanIntervalSeconds": 2.65,
+      "intervalJitterSeconds": 0.16
+    },
+    "victor": {
+      "meanIntervalSeconds": 2.85,
+      "intervalJitterSeconds": 0.12
+    },
+    "chen-manager": {
+      "meanIntervalSeconds": 2.1,
+      "intervalJitterSeconds": 0.08
+    }
+  },
+  "roleCadencePolicy": {
+    "stablePerRole": true,
+    "minimumDifferentMeanSeconds": 0.12,
+    "unknownRole": "Stable role-id hash derives a2.15–2.85second baseline; if a visible coactor baseline is too close, require an explicit distinct role profile.",
+    "notFixedLoop": true,
+    "newProductionOnly": "Current Changsha film cadence frozen by explicit user instruction; do not regenerate its shots or proofs for this Skill update.",
+    "castPlanning": "Declare coPresentRoles in a stable full cast order; allocate first-second phases on the same role-global clock, and bind previous actors plans for all subsequent events."
+  },
+  "facialAnimationScope": "active-speaker-only",
+  "scopeAuthority": "User2026-11-13: while someone speaks, process only the active visible speaker mouth and eyes. Listeners retain original scene at any angle; do not require listener facial rigs, blink plans, pose proofs or new source portraits. Preserve already approved effects."
 }

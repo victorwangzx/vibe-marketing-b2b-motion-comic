@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0",
+  "author": "Victor",
+  "engine": "Kokoro-82M",
+  "entries": [
+    {
+      "id": "ke-yi",
+      "term": "可以",
+      "risk": "短回应/起句的上声连读与字尾；不等于所有可以均读错",
+      "historicalEvidence": "/Users/admin/Documents/Codex/outputs/20261103-湾区百校行真人对白测试/notes/真人参考与Kokoro发音对比_v1.0.md",
+      "evidenceScope": "既有可以/可以的语境返修与用户拒绝记录，不外推所有声线和句型",
+      "status": "current-context-user-accepted",
+      "currentAudition": "/Users/admin/Documents/Codex/outputs/20261111-科技教育一年/qa/audio/diagnostics/科技教育一年_难词原声对照_v1.2.wav",
+      "voiceScope": [
+        "zm_yunyang"
+      ],
+      "replacementCandidates": [
+        {
+          "sourceContext": "可以看看神笔马良AI",
+          "candidate": "不妨了解一下神笔马良AI",
+          "status": "untested-candidate",
+          "meaningCheck": "保持推荐了解，不增加功效承诺；本次用户亲改稿未授权替换，先保留原句"
+        },
+        {
+          "sourceContext": "可以先选一个课题，试试它能帮上什么忙。",
+          "candidate": "不妨先选一个课题，试试它能帮上什么忙。",
+          "status": "untested-candidate",
+          "meaningCheck": "保留试用建议语气；须完整语境试听后再列为可直接用的表达"
+        }
+      ],
+      "autoReplace": false,
+      "currentEvidence": {
+        "userQuote": "两段都自然、准确",
+        "file": "/Users/admin/Documents/Codex/outputs/20261111-科技教育一年/qa/audio/diagnostics/科技教育一年_难词原声对照_v1.2.wav",
+        "sha256": "052bed77be6207609dc4121ec644746fd706b5c19413574d6d6779f3d6b23f65",
+        "scope": "D01李校长及D02Victor当前完整语境读音自然度；不代表气口毫秒校准、整片音频或画面验收"
+      },
+      "fullDialogueEvidence": {
+        "date": "2026-11-11",
+        "masterSha256": "11b71e977fafd31df086cb5745dff2e2093e8f39b441f1b224e85d37a4297bd9",
+        "method": "Executor officialQwen3.5Omni actualaudio fullquality plus11blindturn transcript responses",
+        "result": "No clear currentcontext mispronunciation; original approvedwords retained.",
+        "scope": "This exact77.5s dialogue with fixed3role references; not global correctness or humanapproval.",
+        "checkedContexts": [
+          "那就先看看，老师手边多了哪些资源。",
+          "可以参与课程开发，也能指导实践。",
+          "表达这一步，有什么工具可以试试？",
+          "想尝试的基础教育老师，可以看看神笔马良人工智能。",
+          "可以先选一个课题，试试它能帮上什么忙。"
+        ],
+        "autoReplace": false
+      }
+    },
+    {
+      "id": "kan-kan",
+      "term": "看看",
+      "risk": "叠词连读与第二字轻重/字尾表现",
+      "historicalEvidence": "/Users/admin/Documents/Codex/outputs/20261103-湾区百校行真人对白测试/source/audio/T10-kankan-plan.json",
+      "evidenceScope": "旧T10标有rejected表演状态，且该短语曾多轮诊断；未据此断言当前李校长/Victor的看看失败",
+      "status": "current-context-user-accepted",
+      "currentAudition": "/Users/admin/Documents/Codex/outputs/20261111-科技教育一年/qa/audio/diagnostics/科技教育一年_难词原声对照_v1.2.wav",
+      "voiceScope": [
+        "zm_yunxi",
+        "zm_yunyang"
+      ],
+      "replacementCandidates": [
+        {
+          "sourceContext": "那就先看看，老师手边多了哪些资源。",
+          "candidate": "那就先了解一下，老师手边多了哪些资源。",
+          "status": "untested-candidate",
+          "meaningCheck": "本句为了解资源，不把看图/看作品类看看全局替成了解"
+        },
+        {
+          "sourceContext": "可以看看神笔马良AI",
+          "candidate": "可以了解一下神笔马良AI",
+          "status": "untested-candidate",
+          "meaningCheck": "保留工具了解建议；仍含可以，若同句另一风险未解决则不能作为通过候选"
+        }
+      ],
+      "autoReplace": false,
+      "currentEvidence": {
+        "userQuote": "两段都自然、准确",
+        "file": "/Users/admin/Documents/Codex/outputs/20261111-科技教育一年/qa/audio/diagnostics/科技教育一年_难词原声对照_v1.2.wav",
+        "sha256": "052bed77be6207609dc4121ec644746fd706b5c19413574d6d6779f3d6b23f65",
+        "scope": "D01李校长及D02Victor当前完整语境读音自然度；不代表气口毫秒校准、整片音频或画面验收"
+      },
+      "fullDialogueEvidence": {
+        "date": "2026-11-11",
+        "masterSha256": "11b71e977fafd31df086cb5745dff2e2093e8f39b441f1b224e85d37a4297bd9",
+        "method": "Executor officialQwen3.5Omni actualaudio fullquality plus11blindturn transcript responses",
+        "result": "No clear currentcontext mispronunciation; original approvedwords retained.",
+        "scope": "This exact77.5s dialogue with fixed3role references; not global correctness or humanapproval.",
+        "checkedContexts": [
+          "那就先看看，老师手边多了哪些资源。",
+          "可以参与课程开发，也能指导实践。",
+          "表达这一步，有什么工具可以试试？",
+          "想尝试的基础教育老师，可以看看神笔马良人工智能。",
+          "可以先选一个课题，试试它能帮上什么忙。"
+        ],
+        "autoReplace": false
+      }
+    },
+    {
+      "id": "ke-yi-de",
+      "term": "可以的",
+      "risk": "旧项目实际反馈的轻声的过重/字尾不自然",
+      "historicalEvidence": "/Users/admin/Documents/Codex/outputs/20261103-湾区百校行真人对白测试/notes/真人参考与Kokoro发音对比_v1.0.md",
+      "evidenceScope": "旧T14可以的发音被拒绝；气口认可不等于读音认可；本稿未使用可以的",
+      "status": "historical-context-rejected",
+      "replacementCandidates": [],
+      "autoReplace": false
+    },
+    {
+      "id": "wei-shen-me",
+      "term": "为什么",
+      "risk": "轻声读音覆盖被混入高频分词注册，完整词被拆为为/什么；正确拼音表不能证明实际模型输入词界正确。",
+      "targetReading": [
+        "wei4",
+        "shen2",
+        "me5"
+      ],
+      "historicalEvidence": "/Users/admin/Documents/Codex/outputs/20261123-英德连环画美育/qa/audio/why-pronunciation-repair-v1.0/root-cause-lexical-ablation-v1.0.json",
+      "evidenceScope": "2026-11-23英德项目Kokoro/Misaki legacy Chinese G2P及jieba注册路径；已复现输入链缺陷，未独立复核声学听感，不外推所有TTS/音色均错。",
+      "status": "user-reported-pronunciation-risk; lexical-input-cause-reproduced; no-new-auditory-verdict",
+      "voiceScope": [
+        "zf_xiaoxiao",
+        "zm_yunyang"
+      ],
+      "replacementCandidates": [],
+      "autoReplace": false,
+      "keepOriginalWords": true,
+      "diagnosis": {
+        "date": "2026-11-23",
+        "reportSha256": "adeaae307bfbb924f6ed3a2f701ac77cc2434f43674b4607feba44032f01ef72",
+        "userFeedback": "为什么这么容易的发音，都能搞错；什么是为解决轻声me设置，不是用于拆开为什么。",
+        "userRequestedScope": "不再改交付物，只找原因并写入易错点",
+        "rootCause": "kokoro_breath_master.synthesize将pronunciationOverrides和protectedTerms一起交给register_pronunciation_words；什么因而被jieba以1e9高频注册。Misaki ZHG2P.legacy_call再用空格连接分词IPA，把完整为什么的模型输入从wei↘ʂə↗nmɤ变为wei↘ ʂə↗nmɤ。",
+        "lexicalScoresProof": "Fresh-process ablation reproduced original full-turn phonemes exactly in bothD05/D06; changing only什么 lexical registration restores完整为什么 while保留shen2/me5读音映射。",
+        "cases": [
+          {
+            "condition": "stock",
+            "segments": [
+              "为什么"
+            ],
+            "phonemes": "wei↘ʂə↗nmɤ",
+            "shenmePinyin": [
+              "shen2",
+              "me5"
+            ],
+            "shenmeFrequency": 59317
+          },
+          {
+            "condition": "reading-only",
+            "segments": [
+              "为什么"
+            ],
+            "phonemes": "wei↘ʂə↗nmɤ",
+            "shenmePinyin": [
+              "shen2",
+              "me5"
+            ],
+            "shenmeFrequency": 59317
+          },
+          {
+            "condition": "actual-production",
+            "segments": [
+              "为",
+              "什么"
+            ],
+            "phonemes": "wei↘ ʂə↗nmɤ",
+            "shenmePinyin": [
+              "shen2",
+              "me5"
+            ],
+            "shenmeFrequency": 1000000000
+          },
+          {
+            "condition": "actual-without-shenme-registration",
+            "segments": [
+              "为什么"
+            ],
+            "phonemes": "wei↘ʂə↗nmɤ",
+            "shenmePinyin": [
+              "shen2",
+              "me5"
+            ],
+            "shenmeFrequency": 59317
+          },
+          {
+            "condition": "actual-plus-intact-why",
+            "segments": [
+              "为什么"
+            ],
+            "phonemes": "wei↘ʂə↗nmɤ",
+            "shenmePinyin": [
+              "shen2",
+              "me5"
+            ],
+            "shenmeFrequency": 1000000000
+          },
+          {
+            "condition": "reading-plus-shenme-registration-only",
+            "segments": [
+              "为",
+              "什么"
+            ],
+            "phonemes": "wei↘ ʂə↗nmɤ",
+            "shenmePinyin": [
+              "shen2",
+              "me5"
+            ],
+            "shenmeFrequency": 1000000000
+          }
+        ],
+        "confirmed": [
+          "原默认及仅读音覆盖时为什么保持完整词",
+          "原生产配置把什么词频59317提高到1000000000，出现为/什么",
+          "只取消什么的分词注册、保留读音覆盖，即恢复完整词",
+          "另加完整为什么词级约束也可恢复词界，但这只是另一个输入层验证方法，不是已听审通过的修复配方"
+        ],
+        "notEstablished": [
+          "用户所听错读的准确声学表现与具体发生处",
+          "音素空格是否产生独立静音气口及其实际时长",
+          "该输入缺陷是否为全部听感问题的唯一原因",
+          "新音频或交付物已修复/已听审——本次没有生成或修改交付音频"
+        ],
+        "consumerSources": [
+          {
+            "file": "/Users/admin/Documents/Codex/tools/video-generation/kokoro_segments.py",
+            "sha256": "ca170664bf223e4fcdecd0165b7116dcf2afb3cd568dbed272df921edc3f0cad"
+          },
+          {
+            "file": "/Users/admin/Documents/Codex/tools/video-generation/kokoro_breath_master.py",
+            "sha256": "854102a0f19f978bf76553111e55d0df641ddf66838222d1e15d12b5755eeda6"
+          },
+          {
+            "file": "/Users/admin/Documents/Codex/tools/video-generation/.venv/lib/python3.12/site-packages/misaki/zh.py",
+            "sha256": "97d16aec581832845d2566cb24da2ba045d4552fb65a5017a6eac8feef654c81"
+          }
+        ],
+        "contexts": [
+          {
+            "turnId": "D05",
+            "voice": "zf_xiaoxiao",
+            "context": "我会先问他，家乡哪个地方让你记得最清楚？为什么想画这里？先把这个说清楚，再动笔。",
+            "audioFile": "/Users/admin/Documents/Codex/outputs/20261123-英德连环画美育/qa/audio/calibrated-r2/D05/calibrated-r2.wav",
+            "audioSha256": "f40d77f03f3cb3088e8879e9de7f6d742e752b157861cf945f22b044f9636638",
+            "metadataFile": "/Users/admin/Documents/Codex/outputs/20261123-英德连环画美育/qa/audio/calibrated-r2/D05/calibrated-source-metadata.json",
+            "metadataSha256": "9260b8629165fe371f0c57a9cadb2fa9866053235244e0c2c981395b123c5096",
+            "observation": "Both inputs share the reproduced lexical fault; user did not identify which occurrence/voice was heard wrong, so do not invent per-voice listening verdicts."
+          },
+          {
+            "turnId": "D06",
+            "voice": "zm_yunyang",
+            "context": "画完还可以摆出来，让大家听听，孩子为什么这样画。",
+            "audioFile": "/Users/admin/Documents/Codex/outputs/20261123-英德连环画美育/qa/audio/calibrated-r2/D06/calibrated-r2.wav",
+            "audioSha256": "6f70b0d04b3f78520266ecae6e604d005715f0531564d071c7c369505e76cb3b",
+            "metadataFile": "/Users/admin/Documents/Codex/outputs/20261123-英德连环画美育/qa/audio/calibrated-r2/D06/calibrated-source-metadata.json",
+            "metadataSha256": "17ae4a794a8e09b436c1bf40fe11360659fdcc9d2c6d670501ed41bb8676b741",
+            "observation": "Both inputs share the reproduced lexical fault; user did not identify which occurrence/voice was heard wrong, so do not invent per-voice listening verdicts."
+          }
+        ],
+        "deliveryFilesUnchanged": true,
+        "processMiss": {
+          "description": "项目prepare_audio.py将lazy_pinyin自动结果批量标reviewed，未形成独立逐词审查；生成前未阻止为什么被拆词。",
+          "sourceFile": "/Users/admin/Documents/Codex/outputs/20261123-英德连环画美育/scripts/prepare_audio.py",
+          "sourceSha256": "e32ff89b338ad032ff6da50319f62fabb6d50ace0ea3ee369c04db687b1c8292",
+          "scope": "This project producer defect; not evidence that all P0 reviews or all Kokoro outputs fail."
+        }
+      },
+      "prevention": [
+        "把pronunciationOverrides读音映射与完整词/语义边界约束分别记录和核查；不能因为需要轻声me就自动把什么注册成分词高频词。",
+        "对实际G2P进行完整词核对，保留pinyin/分词/真正送入模型的音素三份证据；不能只检查书面目标拼音。",
+        "为什么内部不得安排气口或插静音；同时不要把音素字符串空格直接称为实际气口。",
+        "禁止全局删除音素空格掩盖分词错误，也不擅自改成为何或别的词规避。",
+        "输入层修正和声学验收分开；这次没有用户要求的音频修改，既有文件保持不动。",
+        "自动拼音只可作为待审草稿；不得由脚本批量把自动结果标为reviewed来代替语境及实际分词核对。"
+      ]
+    },
+    {
+      "id": "context-yingzi",
+      "term": "影子",
+      "risk": "名词后缀子轻声；本项目用户指出ying2 zi3错误，标准目标ying3 zi5",
+      "status": "user-reported-context-risk",
+      "historicalEvidence": "2026-11-26虹口馆校科学教育用户纠正",
+      "replacementCandidates": [],
+      "autoReplace": false
+    },
+    {
+      "id": "context-zhaozhao",
+      "term": "找找",
+      "risk": "叠词词典本调、语流变调和轻重须按语境分开；不推成首字统一轻声",
+      "status": "user-reported-context-risk",
+      "historicalEvidence": "2026-11-26虹口馆校科学教育用户纠正",
+      "replacementCandidates": [],
+      "autoReplace": false
+    }
+  ],
+  "updatedAt": "2026-11-23",
+  "policy": "命中词仅提示对应引擎/输入路径的历史风险，不证明本轮错读，不自动替换原文。分别记录读音映射、分词词界与实际声音证据；未经听审不标声学修复成功。"
+}

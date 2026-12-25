@@ -18,7 +18,7 @@ export function inspectRules({root=ownRoot,ledger,stage='delivery'}) {
   check((data.scope??[]).every(x=>catalog.scopes.includes(x)),'unknown scope');
   const rows=data.rules??[];check(Array.isArray(rows),'rules must be an array');
   const ids=rows.map(x=>x.id);check(new Set(ids).size===ids.length,'duplicate rule row');
-  const needed=new Set(catalog.rules.filter(r=>r.scopes.includes('all')||r.scopes.some(s=>(data.scope??[]).includes(s))).map(r=>r.id));
+  const needed=new Set(catalog.rules.filter(r=>(r.scopes.includes('all')||r.scopes.some(s=>(data.scope??[]).includes(s)))&&(!r.when||data.context?.[r.when]!==false)).map(r=>r.id));
   for(let changed=true;changed;){changed=false;for(const id of [...needed])for(const dep of catalog.rules.find(r=>r.id===id)?.requires??[])if(!needed.has(dep)){needed.add(dep);changed=true}}
   for(const id of needed){
    const rule=catalog.rules.find(r=>r.id===id);const row=rows.find(r=>r.id===id);

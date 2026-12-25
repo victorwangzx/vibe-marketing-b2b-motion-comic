@@ -40,7 +40,16 @@ for (const [index, shot] of shots.entries()) {
   if (declared != null && (!Number.isFinite(declared) || Math.abs(declared - duration) > 0.001)) {
     errors.push(`${id}: durationSeconds does not match endSeconds-startSeconds`);
   }
-  if (duration < 2.5 - 1e-6) errors.push(`${id}: ${duration.toFixed(3)}s is shorter than 2.5s`);
+  if (duration < 2.5 - 1e-6) {
+    const approval = shot.durationException?.userApprovedShortfall;
+    if (approval?.authority === 'user' && typeof approval.evidence === 'string'
+        && approval.evidence.trim().length >= 10
+        && Number.isFinite(approval.minimumSeconds)
+        && approval.minimumSeconds > 0
+        && duration >= approval.minimumSeconds - 1e-6) {
+      warnings.push(`${id}: ${duration.toFixed(3)}s retained under explicit user timing correction; no silence added to satisfy the old threshold`);
+    } else errors.push(`${id}: ${duration.toFixed(3)}s is shorter than 2.5s without an applicable explicit user exception`);
+  }
   if (duration > 5.0 + 1e-6) errors.push(`${id}: ${duration.toFixed(3)}s is longer than 5.0s`);
   const size = String(shot.shotSize ?? '').trim().toLowerCase();
   if (!size) errors.push(`${id}: shotSize is required`);

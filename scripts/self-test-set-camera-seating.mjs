@@ -1,0 +1,29 @@
+import fs from 'node:fs';import path from 'node:path';import os from 'node:os';import crypto from 'node:crypto';
+import {inspectSetCameraSeating} from './set-camera-seating.mjs';
+const args=process.argv.slice(2),get=k=>args[args.indexOf('--'+k)+1],setFile=path.resolve(get('set')),out=path.resolve(get('report')),sha=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+const data=JSON.parse(fs.readFileSync(setFile)),clone=x=>structuredClone(x),bind=f=>({file:f,sha256:sha(f)}),base=path.dirname(setFile),catalogFile=path.resolve(base,'../manifest.json');
+const bound=(b,root=base)=>{if(!b?.file||!b.sha256)throw Error('Missing file/SHA');const f=path.resolve(root,b.file);if(sha(f)!==b.sha256)throw Error('Bound input drift');return f;};
+const assignments={'reception-west':'li-principal','reception-east':'victor'},actors=Object.fromEntries(Object.entries(assignments).map(([seat,role])=>[role,{position:data.seats[seat].position,bodyDirection:data.seats[seat].bodyDirection}]));
+const cameras=Object.fromEntries(Object.entries(data.cameras).map(([id,c])=>[id,{...clone(c),targetRole:assignments[c.targetSeat]??null,viewCone:{aimPoint:c.aimPoint,horizontalFovDegrees:55,requiredBackgroundWalls:c.requiredBackgroundWalls}}]));
+const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'set-staging-regression-')),resources=path.join(tmp,'resources.json');fs.writeFileSync(resources,JSON.stringify({set:{id:'office',catalog:bind(catalogFile)}}));
+const plan={setStagingRequired:true,cameraPolicy:'set-fixed-camera-v1',setStaging:bind(setFile),resourceSelection:bind(resources),spatialIntent:{situation:'principal-reception',ownerRole:'li-principal'},seatAssignments:assignments,heroShotId:'S01T01',shots:[{id:'S01T01',visualKind:'scene',speaker:'li-principal',faceView:'three-quarter',cameraId:'office-door-quarter',cameraFraming:{requiredBackgroundWalls:['west','bookcase']}},{id:'S01T02',visualKind:'scene',speaker:'victor',faceView:'front',cameraId:'office-window-main'}]},world={actors,fixedElements:clone(data.fixedElements),cameras,backgroundWalls:Object.fromEntries(Object.entries(data.walls).map(([id,w])=>[id,{start:w.start,end:w.end}]))},rows=[];
+function candidate(p,d,name){d.sourceImage.file=path.resolve(base,d.sourceImage.file);d.sourceObservationBinding.file=path.resolve(base,d.sourceObservationBinding.file);const f=path.join(tmp,name+'.json');fs.writeFileSync(f,JSON.stringify(d));p.setStaging=bind(f);const c=JSON.parse(fs.readFileSync(catalogFile)),r=c.scenes.find(x=>x.id==='office');r.image=path.resolve(path.dirname(catalogFile),r.image);r.staging={...r.staging,file:f,sha256:sha(f)};r.spatialObservation={file:d.sourceObservationBinding.file,sha256:d.sourceObservationBinding.sha256};const cf=path.join(tmp,name+'-catalog.json');fs.writeFileSync(cf,JSON.stringify(c));const rf=path.join(tmp,name+'-resources.json');fs.writeFileSync(rf,JSON.stringify({set:{id:'office',catalog:bind(cf)}}));p.resourceSelection=bind(rf);}
+function run(name,mutate,expected){const p=clone(plan),w=clone(world);mutate(p,w);try{inspectSetCameraSeating(p,w,bound,base);if(expected)throw Error('MUTATION WAS ACCEPTED');rows.push({name,passed:true});}catch(e){if(!expected||!expected.test(e.message))throw Error(name+': '+e.message);rows.push({name,passed:true,rejectedReason:e.message});}}
+try{
+ run('actual office reception owner and guest with source topology',()=>{},null);
+ run('missing set binding',(p)=>{delete p.setStaging},/Missing file/);
+ run('owner swapped into guest seat',(p)=>{p.seatAssignments={'reception-west':'victor','reception-east':'li-principal'}},/Owner role/);
+ run('host moved to fit shot',(p,w)=>{w.actors['li-principal'].position=[3.5,1.8]},/Fixed seat/);
+ run('camera moved away from fixed set',(p,w)=>{w.cameras['office-window-main'].position=[5.,1.]},/Fixed set camera changed/);
+ run('drop real opening wall to disguise angle',(p)=>{p.shots[0].cameraFraming.requiredBackgroundWalls=['door']},/Opening must use.*background/);
+ run('move reception table',(p,w)=>{w.fixedElements.meetingTable.position=[3.,4.]},/furniture changed/);
+ run('speaker in wrong target seat',(p)=>{p.shots[1].speaker='li-principal'},/not in this camera target seat/);
+ run('wrong situation',(p)=>{p.spatialIntent.situation='art-workshop'},/situation does not match/);
+ run('old wrong west door wall redrawn south',(p)=>{const d=clone(data);d.walls.door={side:'south',start:[0,0],end:[6,0],label:'南门墙'};candidate(p,d,'wrong-wall')},/wall topology differs from source/);
+ run('old reception owner at work desk',(p)=>{const d=clone(data);d.situations['principal-reception'].ownerSeat='owner-office';candidate(p,d,'wrong-owner')},/Owner seat function differs/);
+ run('camera inside bookcase material',(p)=>{const d=clone(data);d.cameras['office-window-main'].position=[1.2,5.65];candidate(p,d,'inside')},/inside fixed furniture/);
+ run('quarter position is frontal',(p)=>{const d=clone(data);d.cameras['office-door-quarter'].position=clone(d.cameras['office-door-main'].position);d.cameras['office-door-quarter'].mount=d.cameras['office-door-main'].mount;candidate(p,d,'wrong-quarter')},/quarter direction/);
+ run('guest seated against the open side',(p)=>{const d=clone(data);d.seats['reception-east'].bodyDirection=[0,1];candidate(p,d,'open-back')},/no solid wall behind/);
+ run('camera names a wall the seat does not back onto',(p)=>{const d=clone(data);d.cameras['office-window-main'].requiredBackgroundWalls=['bookcase'];candidate(p,d,'wrong-back-wall')},/not the wall behind/);
+}finally{fs.rmSync(tmp,{recursive:true,force:true});}
+fs.writeFileSync(out,JSON.stringify({passed:true,setFile,setSha256:sha(setFile),sourceObservationSha256:data.sourceObservationBinding.sha256,checks:rows,scope:'Source-observation/catalog consistency, reception ownership and mount invariants; not a six-image or mouth-fit certificate'},null,2)+'\n');console.log(JSON.stringify({passed:true,checks:rows.length,report:out}));

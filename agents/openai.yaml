@@ -1,4 +1,4 @@
 interface:
-  display_name: "Vibe Marketing B2B 动态漫画"
-  short_description: "将既有剧情改编为连续分格、角色配音与动态字幕驱动的漫画视频"
+  display_name: "Vibe Marketing B2B 动态漫画 v10.6.9"
+  short_description: "v10.6.9：独立原图锚点绑定与旧错误拦截；保留冻结库及角色配音流程"
   default_prompt: "使用 $vibe-marketing-b2b-motion-comic 将这个剧情改编为动态漫画，先提交可编辑设计稿，确认后再制作。"

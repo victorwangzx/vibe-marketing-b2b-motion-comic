@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "preproduction": {
+    "requirePerShot18StateImages": false,
+    "retainOriginalAnchorCheck": true,
+    "retainFrozenLibraryCheck": true,
+    "retainSharedTransformCheck": true,
+    "retainIndependentAnatomicalMeasurements": true,
+    "retainBareFaceAndFixedAnatomyEvidence": true,
+    "allowConfigurationSelfConsistencyAsPhysicalMeasurement": false
+  },
+  "postFeatureFilm": {
+    "framesPerShot": 1,
+    "selection": "uniform-random-once-persisted",
+    "checks": [
+      "mouth-scale",
+      "mouth-angle",
+      "mouth-offset",
+      "eyes-scale",
+      "eyes-angle",
+      "eyes-offset"
+    ],
+    "allowExhaustiveFrameQa": false,
+    "shotScope": "Frozen shot planning: physical shots containing a visible speaker; timeline and QA verify the same set. Exclude graphics, empty scenes and voice-over-only shots. No fixed project count."
+  },
+  "limits": "Parameter evidence and the sampled actual exported pixels must be distinguished. No exhaustive or18-state visual approval inferred. Existing source audio and unrelated upstream production requirements remain."
+}

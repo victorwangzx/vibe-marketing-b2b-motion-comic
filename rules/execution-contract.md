@@ -1,10 +1,10 @@
 # 强制规范执行合同
 
-本文件是所有Vibe任务的强制入口。`rules/`是适用时必须执行的规范；`references/`只放非规范性的来源、案例及历史，不能解释成“参考一下即可”。主文件、规则索引、适用规则与它们明确的前置依赖必须完整读取，不能只读摘要。文件里的示例、创意建议和历史参数不自动变成所有项目的硬要求。
+本文件保存完整执行合同，只有阶段胶囊明确触发、规则台账异常或交付证据冲突时才全文读取；日常入口是[phase-router](phase-router.md)。`rules/`是适用时必须执行的规范，`references/`只放非规范性的来源、案例及历史。阶段胶囊拥有常规路径，详细规则只在命中条件时深读，不能反向恢复成全量预读。
 
 ## 实施前
 
-1. 读取工作区AGENTS.md、当前项目持久记录、此合同及索引。用用户已批准的实际范围确定scope，不为绿色检查删掉实际工作类型；交付范围依据保存在项目记录中。静态资产或纯文案不继承无关的配音、口型和全片门槛。
+1. 读取工作区AGENTS.md、当前项目持久记录、phase-router及当前阶段胶囊。仅在胶囊触发时读取此合同和索引。用用户已批准的实际范围确定阶段与详细规则，不为绿色检查删掉实际工作类型；静态资产或纯文案不继承无关的配音、口型和全片门槛。
 2. 将每项适用要求、源文件及SHA、已批准值/拒绝项、实际消费配置、前置状态写入项目要求表。任务恢复或文件变更后重核。先读规则再生产，不以事后补“已读”代替前置执行。
 3. 冲突顺序：用户明确要求优先；已批准项目决定在其范围内保留；规范默认不覆盖已批准值。实际不可同时满足时记录冲突、先完成不受影响工作，再只问必须由用户决定的点。引用/案例不能授权改稿或变更工具。
 
@@ -16,7 +16,7 @@
 
 ## 可执行台账门槛
 
-项目建立`notes/rule-execution.json`：`schemaVersion:1`、`skill`、`skillVersion`、`registrySha256`、实际`scope`数组，以及`rules`数组。规则ID/路径/依赖由[registry.json](registry.json)给出；每行包含`id`、`ruleSha256`、ISO日期`readAt`、`applicableRequirements`。执行完成再填`status:passed`、`implementation`及`evidence:[{path,sha256}]`，证据路径相对台账文件。至少保留配置/实施位置和实际检查记录；视觉/听审报告须指明实际产物SHA、检查方法与结果。不能批量预填passed或虚构测量。
+项目先建立`notes/execution-state.json`，缓存当前阶段、胶囊SHA、已深读规则和计量；需要完整规则证据的阶段再建立`notes/rule-execution.json`。规则ID/路径/依赖由[registry.json](registry.json)给出。不能批量预填passed或虚构测量。
 
 ```bash
 node <当前Skill>/scripts/validate-rule-execution.mjs --ledger <项目>/notes/rule-execution.json --stage prepare

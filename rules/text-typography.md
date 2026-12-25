@@ -18,7 +18,7 @@
 
 Set distinct title/body/caption/note tokens; never inherit body size for captions by accident. Derive panels from measured text and actual line boxes. Bind installed font files where Chinese fidelity matters; use an actual font weight, not synthetic bold on a heavy display face.
 
-For a standard 1080×1920 B2B companion project, inherit its 120/60/40/30 pixel contract, measured 30%-white rounded panels and safe-area rules. These are that profile’s defaults, not universal comic typography or permission to override a user’s approved design.
+For a standard 1080×1920 B2B companion project, inherit its title120px / heading60px / caption40px / note30px contract, measured 30%-white rounded panels and safe-area rules. These are that profile’s defaults, not universal comic typography or permission to override a user’s approved design.
 
 If an older draft labels a typography value `pt` while clearly referring to this digital-video pixel contract, treat `pt` as a unit typo: replace only the unit with `px`, keep the number unchanged, and do **not** apply a point-to-pixel multiplier. Do not silently resize a different output canvas or an already approved composition under the pretext of correcting that typo.
 
@@ -54,7 +54,24 @@ Check visible punctuation, orphan final lines, clipping, maximum lines, contrast
 
 ## 注释与文字动效边界
 
-版权、作者、来源为注释层，须明显小于对白字幕，在安全区安静角落显示；相关素材首次出现时短暂呈现，不默认全片常驻。颜色对比须可读。对白以完整短语稳定阅读，不继承标题逐字或强调动效。文字动效参数由本板块配置，[剪辑](editing-motion.md)只安排触发时点，不另定义字号、配色或独立文字动画默认值。
+### 备注与注释不加底色
+
+来源、制作署名、版权及其他备注/注释统一只绘文字，背景透明；不继承字幕/正文的半透明底板，不加圆角色块、边框、阴影或局部底色。计划显式记录`fill:none`，消费者输出`backgroundPainted:false`。保留已批准的独立字号与Regular字重，不因去底色擅自缩字或描边。可读性不足时调整安静落点与已有文字颜色；不得静默恢复底色。
+
+实际注释生成入口在写PNG前拒绝有色/半透明背景，渲染预检绑定真实PNG/manifest并检查无底色及字体证据。用原有30%白色底板输入作负例，验证真正生成入口拒绝；仅改Markdown不能称执行已修。
+
+### 注释真实字重与消费检查
+
+- 来源、制作署名、版权分别标注`kind:source/authorship/copyright`，不通过“没有©”回避注释的字号、字重、可读性或安全区要求。版权归属/专用位置仍只由text-safe-area维护，不把署名擅自改成版权声明。
+- 字幕继续使用用户指定的普惠体3.0 75 SemiBold（本文件字体约定）；备注改Regular不得全局替换body/caption绑定、缩小字幕或修改字幕底板。
+- 注释默认单独绑定普惠体55 Regular静态文件（实际OS/2字重400），独立于字幕75 SemiBold；不得让note回落到caption/body字体。用户确有其他字重选择时记录`noteWeightApproval:{weight,evidence}`，不能由执行者补造批准。
+- `fonts.<实际note字体>.weight`须等于真实文件字重；note token显式记录`fontSynthesis:none`、`textStroke:none`。同时检查真实字体内部名称及OS/2，不只看文件名、CSS的Regular或font-weight:400。字体缺失/哈希漂移/实际半粗体均在生成PNG前阻断。
+- 工作区`tools/video-typography/render_annotation_layers.py`已调用同目录`font_contract.py`；独立发行对应`runtime/video-typography/`。其他渲染路径必须在文字生产前调用等价检查，并记录实际所用字体SHA/字重；不得只运行一个未被消费者加载的候选配置。输出manifest逐行写入`actualFontWeight`。渲染既有PNG前使用`font_contract.py --contract <实际配置> --plan <实际计划> --manifest <实际注释manifest> --report <QA.json>`检查实际消费绑定；预生成图片不能绕过字体门禁。
+- 只更新Skill时，不自动改已交付视频；发现旧输入不合格须撤销该项通过、标记待修。后续实际改字体时重测受影响字面、底板、位置和编码帧，保留未改的台词/声音/角色。
+- 回归至少使用真实半粗字体伪装为Regular、声明与实字重不符、note缺失/回退、合成加粗、SHA漂移作为负例，并让真实注释生成入口在写出任何PNG前失败；正确Regular文件走同一入口通过。字体检查不能证明最终可读或完整声画审看。
+
+
+版权、作者、来源为注释层，须明显小于对白字幕。以后新片的版权说明和制作署名位置都必须消费text-safe-area.md的“版权说明专用位置”：左下、字幕下方、左对齐并贴最终可用安全区左/下边；来源注释选择安静落点；制作署名和作者/制作者归属行不得借分类豁免左下、字幕下方的位置要求。相关内容短暂呈现，不默认全片常驻。颜色对比须可读。对白以完整短语稳定阅读，不继承标题逐字或强调动效。文字动效参数由本板块配置，[剪辑](editing-motion.md)只安排触发时点，不另定义字号、配色或独立文字动画默认值。
 
 ## 输出与检查
 
@@ -65,3 +82,10 @@ Check visible punctuation, orphan final lines, clipping, maximum lines, contrast
 本板块的片内文字边界必须服从[视频安全区规范](text-safe-area.md)；旧局部坐标不能作为安全通过依据，验收包含底色、效果和动效最外缘。
 
 底色必须从已测文字边界和批准padding推导；按text-safe-area的反算公式先约束字面，再生成底板。单行字幕用校准参考字面推导固定高度，不逐cue改变高度/基线。字体/字号/配色等token继续由本板块唯一配置拥有。
+
+
+### 来源备注不显示制作分类（v3.22.2）
+
+事实账本中的“讨论建议、角色教学判断、原新闻未提及AI”等分类保存在策划与来源记录，不机械转为观众画面上的来源备注。画面通过明确的新闻出处、角色自然的建议语气及具体事实表达归属。若用户明确要求显示某项披露，记录真实`explicitAudienceDisclosureEvidence`；不能凭内部分类默认把它贴给观众。
+
+共享注释入口在生成PNG前拒绝把这些制作分类当作`kind:source`的来源。回归使用已发生的“讨论建议｜原新闻未提及AI”输入，确认实际入口先失败且不写生产图片；真正新闻来源和制作署名沿用原字体、位置与字重。此检查不授权删掉用户要求的版权/真实出处，也不改变事实账本与新闻边界。

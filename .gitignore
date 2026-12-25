@@ -1,7 +1,4 @@
-__pycache__/
-*.pyc
-node_modules/
-.venv/
-*.mp4
-*.wav
 .DS_Store
+__pycache__/
+*.py[cod]
+node_modules/

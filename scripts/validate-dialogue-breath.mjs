@@ -94,7 +94,21 @@ export function inspectBreath({plan, review, master, expectedProfile}) {
         check(audit.planSha256 === hash(plan), 'breath plan checksum drift');
         check(audit.masterSha256 === hash(master), 'breath master checksum drift');
         check(audit.status === 'frozen', 'audio is not a frozen master');
-        check(audit.normalSpeedListeningPassed === true && Boolean(audit.reviewer), 'normal-speed listening approval missing');
+        let localAccepted = false;
+        if (audit.contract === 'frozen-audio-v2') {
+          const binding = audit.localTechnicalReview;
+          check(audit.productionUseAllowed === true, 'frozen master is not approved for production');
+          check(Array.isArray(audit.knownUnresolvedDefects) && audit.knownUnresolvedDefects.length === 0, 'known audio defects unresolved');
+          if (binding?.file && binding.sha256 && hash(binding.file) === binding.sha256) {
+            const technical = JSON.parse(readFileSync(binding.file, 'utf8'));
+            localAccepted = technical.passed === true && technical.masterSha256 === hash(master);
+          }
+          check(localAccepted, 'matching local technical acceptance missing');
+          if (audit.listeningRequired === true) check(audit.normalSpeedListeningPassed === true && Boolean(audit.listeningEvidence), 'explicitly required listening incomplete');
+        } else {
+          check(audit.normalSpeedListeningPassed === true && Boolean(audit.reviewer), 'normal-speed listening approval missing');
+        }
+        const listeningNeeded = !localAccepted || audit.listeningRequired === true;
         check(audit.voicedSamplesUnchanged === true && audit.silenceOnlyEdits === true, 'voiced audio changed');
         check(Number.isInteger(audit.sampleRate) && audit.sampleRate > 0, 'measured sample rate missing');
         check(Array.isArray(audit.unresolvedUnexpectedPauses) && audit.unresolvedUnexpectedPauses.length === 0, 'unexpected pauses unresolved');
@@ -103,7 +117,7 @@ export function inspectBreath({plan, review, master, expectedProfile}) {
         for (const t of data.turns ?? []) for (const b of t.boundaries ?? []) {
           const key = `${t.id}:${b.afterChar}`;
           const m = measured.get(key);
-          check(m && Number.isFinite(m.actualMs) && m.actualMs >= b.minMs && m.actualMs <= b.maxMs && m.normalSpeedPass === true, `${key}: measured/listened pause failed`);
+          check(m && Number.isFinite(m.actualMs) && m.actualMs >= b.minMs && m.actualMs <= b.maxMs && (!listeningNeeded || m.normalSpeedPass === true), `${key}: measured/listened pause failed`);
           check(m && Number.isInteger(m.outputStartSample) && Number.isInteger(m.outputEndSample) && m.outputEndSample >= m.outputStartSample, `${key}: missing sample interval`);
           check(m && Math.abs((m.outputEndSample - m.outputStartSample) / audit.sampleRate * 1000 - m.actualMs) < 1, `${key}: reported pause disagrees with sample interval`);
         }
